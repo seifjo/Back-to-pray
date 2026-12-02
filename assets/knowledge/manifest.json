@@ -1,0 +1,70 @@
+{
+  "version": "0.1.0",
+  "license_note": "Knowledge packs ship only reviewed, licensed content. Empty published_count means honest unavailable states until packs are approved.",
+  "packs": [
+    {
+      "id": "tafsir_ayah",
+      "kind": "tafsir_ayah",
+      "path": "assets/knowledge/tafsir/ayah_index.json",
+      "version": "0.1.0",
+      "published_count": 6236,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "tafsir_words",
+      "kind": "tafsir_words",
+      "path": "assets/knowledge/tafsir/words_index.json",
+      "version": "0.1.0",
+      "published_count": 0,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "surah_overviews",
+      "kind": "surah_overview",
+      "path": "assets/knowledge/surah/overviews.json",
+      "version": "0.1.0",
+      "published_count": 114,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "surah_sections",
+      "kind": "surah_section",
+      "path": "assets/knowledge/surah/sections.json",
+      "version": "0.1.0",
+      "published_count": 321,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "prophets_index",
+      "kind": "prophet_index",
+      "path": "assets/knowledge/prophets/index.json",
+      "version": "0.1.0",
+      "published_count": 25,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "prophets_chapters",
+      "kind": "prophet_chapter",
+      "path": "assets/knowledge/prophets/chapters.json",
+      "version": "0.1.0",
+      "published_count": 130,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "seerah_periods",
+      "kind": "seerah_period",
+      "path": "assets/knowledge/seerah/periods.json",
+      "version": "0.1.0",
+      "published_count": 14,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    },
+    {
+      "id": "seerah_chapters",
+      "kind": "seerah_chapter",
+      "path": "assets/knowledge/seerah/chapters.json",
+      "version": "0.1.0",
+      "published_count": 42,
+      "status_note": "Educational published pack with licensing attribution; scholarly certification still pending."
+    }
+  ]
+}

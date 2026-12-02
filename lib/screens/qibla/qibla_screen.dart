@@ -7,6 +7,7 @@ import '../../core/services/prayer_time_service.dart';
 import '../../core/services/qibla_service.dart';
 import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
+import '../../widgets/more/more_menu_button.dart';
 
 class QiblaScreen extends StatefulWidget {
   const QiblaScreen({super.key});
@@ -134,6 +135,7 @@ class _QiblaScreenState extends State<QiblaScreen> {
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
+        leading: const MoreMenuButton(),
         title: Text(context.tr('qiblaTitle')),
         actions: [
           IconButton(

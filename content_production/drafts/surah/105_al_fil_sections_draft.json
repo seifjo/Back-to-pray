@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_fil_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 1,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "105:sec:01",
+      "surah_id": 105,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "كيف فعل ربك بأصحاب الفيل",
+      "title_en": "How your Lord dealt with the Companions of the Elephant",
+      "body": {
+        "classical_ar": "ألم تر كيف فعل ربك بأصحاب الفيل، ألم يجعل كيدهم في تضليل، وأرسل عليهم طيرًا أبابيل ترميهم بحجارة من سجيل فجعلهم كعصف مأكول.",
+        "egyptian_ar": "ربنا بيسألنا هل عرفنا إيه اللي حصل لأصحاب الفيل.\n\nحوّل كيدهم لضياع، وأرسل طيورًا ترميهم بحجارة من طين متحجّر.\n\nوبقوا زي ورق أكلته الدواب.\n\nوده يذكّرنا إن مكة عندها تاريخ معجز في حماية البيت، قبل ما النبي ﷺ يبعث."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

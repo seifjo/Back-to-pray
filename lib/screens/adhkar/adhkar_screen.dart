@@ -6,6 +6,7 @@ import '../../data/adhkar_library.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/adhkar.dart';
 import '../../providers/adhkar_progress_provider.dart';
+import '../../widgets/more/more_menu_button.dart';
 import 'adhkar_reader_screen.dart';
 
 /// Category library for authentic Adhkar.
@@ -63,6 +64,7 @@ class _AdhkarScreenState extends State<AdhkarScreen>
 
     return Scaffold(
       appBar: AppBar(
+        leading: const MoreMenuButton(),
         title: Text(context.tr('adhkarTitle')),
         actions: [
           IconButton(

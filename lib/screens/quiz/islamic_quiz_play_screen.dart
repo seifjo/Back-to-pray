@@ -58,8 +58,16 @@ class _IslamicQuizPlayScreenState extends State<IslamicQuizPlayScreen> {
     final options = question.options(english);
     final modeLabel = switch (session.mode) {
       QuizPlayMode.practice => context.tr('quizModePractice'),
+      QuizPlayMode.quick => context.tr('quizModeQuick'),
+      QuizPlayMode.standard => context.tr('quizModeStandard'),
+      QuizPlayMode.challenge => context.tr('quizModeChallenge'),
+      QuizPlayMode.category => context.tr('quizTopics'),
+      QuizPlayMode.difficultyOnly => context.tr('quizModeDifficulty'),
+      QuizPlayMode.mixed => context.tr('quizModeMixed'),
+      QuizPlayMode.daily => context.tr('quizModeDaily'),
       QuizPlayMode.retryIncorrect => context.tr('quizRetryIncorrect'),
       QuizPlayMode.revision => context.tr('quizRevisionMode'),
+      QuizPlayMode.exam => context.tr('quizModeExam'),
     };
 
     return Scaffold(
@@ -332,6 +340,7 @@ class _QuestionBody extends StatelessWidget {
           _FeedbackPanel(
             correct: selected == correct,
             explanation: question.explanation(english),
+            takeaway: question.takeaway(english),
             source: question.source(english),
             caution: caution,
           ),
@@ -345,12 +354,14 @@ class _FeedbackPanel extends StatelessWidget {
   const _FeedbackPanel({
     required this.correct,
     required this.explanation,
+    required this.takeaway,
     required this.source,
     required this.caution,
   });
 
   final bool correct;
   final String explanation;
+  final String takeaway;
   final String source;
   final String? caution;
 
@@ -386,6 +397,21 @@ class _FeedbackPanel extends StatelessWidget {
             explanation,
             style: TextStyle(height: 1.45, color: scheme.onSurface),
           ),
+          if (takeaway.trim().isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              context.tr('quizTakeaway'),
+              style: const TextStyle(fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              takeaway,
+              style: TextStyle(
+                height: 1.4,
+                color: scheme.onSurface.withValues(alpha: 0.8),
+              ),
+            ),
+          ],
           const SizedBox(height: 10),
           Text(
             context.tr('quizSource'),

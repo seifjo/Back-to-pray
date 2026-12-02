@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "rewritten_surahs": [
+    {
+      "surah_id": 99,
+      "slug": "az_zalzalah",
+      "sections": 2
+    },
+    {
+      "surah_id": 100,
+      "slug": "al_adiyat",
+      "sections": 2
+    },
+    {
+      "surah_id": 101,
+      "slug": "al_qariah",
+      "sections": 2
+    },
+    {
+      "surah_id": 102,
+      "slug": "at_takathur",
+      "sections": 2
+    },
+    {
+      "surah_id": 104,
+      "slug": "al_humazah",
+      "sections": 2
+    },
+    {
+      "surah_id": 105,
+      "slug": "al_fil",
+      "sections": 1
+    },
+    {
+      "surah_id": 107,
+      "slug": "al_maun",
+      "sections": 2
+    },
+    {
+      "surah_id": 109,
+      "slug": "al_kafirun",
+      "sections": 2
+    },
+    {
+      "surah_id": 110,
+      "slug": "an_nasr",
+      "sections": 1
+    },
+    {
+      "surah_id": 111,
+      "slug": "al_masad",
+      "sections": 2
+    }
+  ],
+  "count": 10,
+  "status": "validation_required",
+  "scholarly_approval": "none"
+}

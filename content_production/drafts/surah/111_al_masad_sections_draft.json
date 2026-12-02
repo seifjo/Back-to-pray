@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_masad_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "111:sec:01",
+      "surah_id": 111,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "هلاك أبي لهب",
+      "title_en": "The ruin of Abu Lahab",
+      "body": {
+        "classical_ar": "تبت يدا أبي لهب وتبّ، ما أغنى عنه ماله وما كسب.",
+        "egyptian_ar": "أبو لهب اتمنى على يديه لأنه قاوم الحق.\n\nفلوسه وتجارته ما نفعوهوش قدام عذاب الله.\n\nوده درس إن المال والنسب ما ينفعوش ضد ربنا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "111:sec:02",
+      "surah_id": 111,
+      "order": 2,
+      "ayah_from": 3,
+      "ayah_to": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نار ذات لهب وامرأته حمالة الحطب",
+      "title_en": "Flaming fire and the firewood carrier",
+      "body": {
+        "classical_ar": "سيصلى نارًا ذات لهب وامرأته حمالة الحطب، في جيدها حبل من مسد.",
+        "egyptian_ar": "هيدخل نار لها لهب شديد.\n\nوزوجته اللي كانت بتساعد في الأذى هتدخل النار معاه.\n\nالسورة قصيرة لكن قوية: عداوة الدعوة في مكة كان لها ثمن، والنبي ﷺ صبر على الضغط ده."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

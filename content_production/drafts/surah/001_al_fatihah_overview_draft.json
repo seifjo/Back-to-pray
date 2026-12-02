@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_al_fatihah_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "ayah_count": 7,
+      "revelation_type": "meccan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سورة الفاتحة تُفتتح بها قراءة القرآن وتُقرأ في كل ركعة، ولذلك سُميت فاتحة الكتاب في الاستعمال الشائع عند المسلمين.\n\nالاسم يدل على موقعها الافتتاحي ومعانيها الجامعة للحمد والعبادة والهداية.",
+        "egyptian_ar": "سورة الفاتحة اسمها معروف جدًا لأننا بنبدأ بيها القرآن، وبنقرأها في كل ركعة في الصلاة.\n\nيعني هي مدخل مهم للمعاني الأساسية: الحمد لربنا، وعبادته، وطلب الهداية.\n\nإحنا مش هنخترع سبب تسمية غريب؛ المقصود العملي إنها فاتحة الكتاب وملخص معاني كبيرة في آيات قليلة."
+      },
+      "main_theme": {
+        "classical_ar": "سورة الفاتحة تدور حول توحيد الله بالحمد والربوبية والألوهية، وسؤال الهداية إلى الصراط المستقيم، مع التمييز بين طريق المنعم عليهم وطريق المغضوب عليهم والضالين.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nبتتكلم عن إن الحمد كله لله، وإنه رب العالمين، وإن العبادة والاستعانة له وحده، وإن أهم طلب نطلبه هو الهداية إلى الطريق المستقيم.\n\nوكمان بتعلّمنا إن فيه طريق صحيح نسأل ربنا إننا نمشي عليه، وفيه طرق تانية بنسأل ربنا إننا نبعد عنها."
+      },
+      "objectives": {
+        "classical_ar": "تربية قلب القارئ على الحمد، وتصحيح العبادة والاستعانة، وتعليمه الدعاء بالهداية في كل صلاة.",
+        "egyptian_ar": "أهداف السورة العملية بسيطة وواضحة:\n\nنحمد ربنا من قلبنا،\n\nونفهم إن العبادة والاستعانة لله وحده،\n\nونتعوّد نطلب الهداية كل يوم في الصلاة."
+      },
+      "historical_context": {
+        "classical_ar": "تُعد سورة الفاتحة من السور المكية في التصنيف الشائع في كثير من المناهج، مع أهمية محلها في الصلاة عند المسلمين. لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع.",
+        "egyptian_ar": "كتير من المناهج بتعتبر الفاتحة سورة مكية، وهي أساس في الصلاة.\n\nإحنا مش هنركّب قصة نزول تفصيلية من غير مصدر ثابت؛ المهم إن السورة أساسية في حياة المسلم اليومية."
+      },
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer thematically aligned with Arabic Al-Mukhtasar. Official HF dataset claims CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Existing AlNoor Quran text; used as reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "adjacent_surah_notes": {
+        "classical_ar": "بعد الفاتحة تبدأ البقرة بمزيد من تفصيل الهداية والإيمان، فكأن الفاتحة تفتح الباب والبقرة توسّع البناء.",
+        "egyptian_ar": "بعد الفاتحة مباشرة تيجي البقرة، وفيها تفصيل أكبر عن الهداية والإيمان.\n\nفالموضوع متصل: الفاتحة بتطلب الهداية، والبقرة بتشرح طريق الإيمان بشكل أوسع."
+      }
+    }
+  ]
+}

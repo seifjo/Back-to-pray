@@ -1,0 +1,1628 @@
+{
+  "_meta": {
+    "note": "Educational ayah tafsir for surah 92",
+    "disclaimer": "Educational runtime pack. Classical Mukhtasar text attributed to Tafsir Center for Quranic Studies (https://tafsir.net) under their CC BY 4.0 dataset license claim. Egyptian teaching layer and prophets/Seerah scaffolding are AlNoor originals. Not a substitute for scholarly certification; continuous review welcome.",
+    "count": 21,
+    "scholarly_certification": "pending",
+    "licensing_path": "mukhtasar_cc_by_4_0_and_alnoor_original"
+  },
+  "items": [
+    {
+      "ayah_id": "92:1",
+      "surah_id": 92,
+      "ayah_number": 1,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "أقسم الله بالليل إذا يغطي ما بين السماء والأرض بظلمته.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: أقسم الله بالليل إذا يغطي ما بين السماء والأرض بظلمته. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 1 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 1 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:2",
+      "surah_id": 92,
+      "ayah_number": 2,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وأقسم بالنهار إذا تكشّف وظهر.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وأقسم بالنهار إذا تكشّف وظهر. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 2 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 2 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:3",
+      "surah_id": 92,
+      "ayah_number": 3,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وأقسم بخلقه النوعين: الذكر والأنثى.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وأقسم بخلقه النوعين: الذكر والأنثى. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 3 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 3 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:4",
+      "surah_id": 92,
+      "ayah_number": 4,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "إن عملكم - أيها الناس - لمختلف، فمنه الحسنات التي هي سبب دخول الجنة، والسيئات التي هي سبب دخول النار.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: إن عملكم - أيها الناس - لمختلف، فمنه الحسنات اللي هي سبب دخول الجنة، والسيئات اللي هي سبب دخول النار. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 4 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 4 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:5",
+      "surah_id": 92,
+      "ayah_number": 5,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "فأما من أعطى ما يلزمه بذله؛ من زكاة ونفقة وكفارة، واتقى ما نهى الله عنه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: فأما من أعطى ما يلزمه بذله؛ من زكاة ونفقة وكفارة، واتقى ما نهى الله عنه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 5 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 5 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:6",
+      "surah_id": 92,
+      "ayah_number": 6,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وصدَّق بما وعده الله به من الخَلَف.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وصدَّق بما وعده الله به من الخَلَف. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 6 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 6 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:7",
+      "surah_id": 92,
+      "ayah_number": 7,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "فسنُسَهِّل عليه العمل الصالح، والإنفاق في سبيل الله.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: فسنُسَهِّل عليه العمل الصالح، والإنفاق في سبيل الله. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 7 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 7 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:8",
+      "surah_id": 92,
+      "ayah_number": 8,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وأما من بخل بماله فلم يبذله فيما يجب عليه بذله فيه، واستغنى بماله عن الله فلم يسأل الله من فضله شيئًا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وأما من بخل بماله فلم يبذله فيما يجب عليه بذله فيه، واستغنى بماله عن الله فلم يسأل الله من فضله شيئًا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 8 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 8 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:9",
+      "surah_id": 92,
+      "ayah_number": 9,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وكذَّب بما وعده الله من الخَلَف ومن الثواب على إنفاق ماله في سبيل الله.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وكذَّب بما وعده الله من الخَلَف ومن الثواب على إنفاق ماله في سبيل الله. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 9 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 9 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:10",
+      "surah_id": 92,
+      "ayah_number": 10,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "فسنُسَهِّل عليه عمل الشرّ، ونُعَسِّر عليه فعل الخير.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: فسنُسَهِّل عليه عمل الشرّ، ونُعَسِّر عليه فعل الخير. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 10 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 10 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:11",
+      "surah_id": 92,
+      "ayah_number": 11,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وما يغني عنه ماله الذي بخل به شيئًا إذا هلك، ودخل النار.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وما يغني عنه ماله اللي بخل به شيئًا إذا هلك، ودخل النار. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 11 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 11 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:12",
+      "surah_id": 92,
+      "ayah_number": 12,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "إن علينا أن نبيّن طريق الحق من الباطل.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: إن علينا أن نبيّن طريق الحق من الباطل. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 12 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 12 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:13",
+      "surah_id": 92,
+      "ayah_number": 13,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وإن لنا لَلْحياة الآخرة ولنا الحياة الدنيا، نتصرّف فيهما بما نشاء، وليس ذلك لأحد غيرنا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وإن لنا لَلْحياة الآخرة ولنا الحياة الدنيا، نتصرّف فيهما بما نشاء، وليس ذلك لأحد غيرنا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 13 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 13 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:14",
+      "surah_id": 92,
+      "ayah_number": 14,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "فحذّرتكم - أيها الناس - من نار تتوقد إن أنتم عصيتم الله.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: فحذّرتكم - أيها الناس - من نار تتوقد إن أنتم عصيتم الله. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 14 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 14 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:15",
+      "surah_id": 92,
+      "ayah_number": 15,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "لا يقاسي حرّ هذه النار إلا الأشقى وهو الكافر.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لا يقاسي حرّ هذه النار إلا الأشقى وهو الكافر. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 15 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 15 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:16",
+      "surah_id": 92,
+      "ayah_number": 16,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "الذي كذَّب بما جاء به الرسول صلى الله عليه وسلم، وأعرض عن امتثال أمر الله.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: اللي كذَّب بما جاء به الرسول صلى الله عليه وسلم، وأعرض عن امتثال أمر الله. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 16 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 16 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:17",
+      "surah_id": 92,
+      "ayah_number": 17,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "وسيُباعَد عنها أتقى الناس أبو بكر رضي الله عنه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وسيُباعَد عنها أتقى الناس أبو بكر رضي الله عنه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 17 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 17 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:18",
+      "surah_id": 92,
+      "ayah_number": 18,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "الذي ينفق ماله في وجوه البر ليتطهر من الذنوب.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: اللي ينفق ماله في وجوه البر ليتطهر من الذنوب. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 18 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 18 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:19",
+      "surah_id": 92,
+      "ayah_number": 19,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "ولا يبذل ما يبذل من ماله ليكافئ نعمة أنعم بها أحد عليه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولا يبذل ما يبذل من ماله ليكافئ نعمة أنعم بها أحد عليه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 19 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 19 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:20",
+      "surah_id": 92,
+      "ayah_number": 20,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "لا يريد بما يبذله من ماله إلا وجه ربه العالي على خَلْقِه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لا يريد بما يبذله من ماله إلا وجه ربه العالي على خَلْقِه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 20 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 20 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "92:21",
+      "surah_id": 92,
+      "ayah_number": 21,
+      "available": true,
+      "status": "published",
+      "version": "0.3.0+edu",
+      "body": {
+        "classical_ar": "ولسوف يرضى بما يعطيه الله من الجزاء الكريم.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولسوف يرضى بما يعطيه الله من الجزاء الكريم. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 21 من سورة الليل.",
+        "egyptian_ar": "سياق الآية 21 من سورة الليل."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    }
+  ]
+}

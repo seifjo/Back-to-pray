@@ -1,0 +1,277 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_baqarah_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 6,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "2:sec:01",
+      "surah_id": 2,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 20,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الفاتحة والمؤمنون والمنافقون",
+      "title_en": "Opening: believers and hypocrites",
+      "body": {
+        "classical_ar": "افتتاح بالفاتحة ثم تصنيف الناس: مؤمنون راسخون، كافرون، ومنافقون بآيات تفضح مرض القلوب.",
+        "egyptian_ar": "أول السورة بترجعنا للفاتحة عشان نفتكر إن القرآن كله مبني على توحيد وعبادة واستعانة.\n\nبعدين بنتعرف ثلاث فئات: ناس يؤمنون ويقيمون الصلاة ويصدقون، وناس يكفرون بآيات الله، وناس منافقين بيطلعوا الإيمان ويخبوا الكفر.\n\nالدرس الأول: لازم نراجع قلبنا ونبقى صادقين مع ربنا قبل ما ندخل في التفاصيل."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "2:sec:02",
+      "surah_id": 2,
+      "order": 2,
+      "ayah_from": 21,
+      "ayah_to": 83,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "بنو إسرائيل وقصة البقرة",
+      "title_en": "Bani Israil and the cow",
+      "body": {
+        "classical_ar": "قصص موسى وبني إسرائيل: العهد، الطغيان، البقرة، والعبرة في الطاعة بعد التسويف.",
+        "egyptian_ar": "المحور ده قصص ودروس لبني إسرائيل وفيها قصة البقرة الشهيرة.\n\nبنشوف إزاي ناس اتعطّلوا في السؤال بعد السؤال لحد ما اتسخّروا من الأمر.\n\nوده بيعلّمنا: لما ربنا يأمر، الطاعة بسرعة خير من الجدال اللي يعمّي القلب."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "2:sec:03",
+      "surah_id": 2,
+      "order": 3,
+      "ayah_from": 84,
+      "ayah_to": 141,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "إبراهيم والقبلة والأحكام",
+      "title_en": "Ibrahim, qiblah, and laws",
+      "body": {
+        "classical_ar": "امتحان إبراهيم، تغيير القبلة، أحكام الطعام والدم، والقتال في سبيل الله ضمن سياق الرحمة.",
+        "egyptian_ar": "هنا بنشوف إبراهيم وامتحاناته، وبعدين تغيير القبلة للمسلمين في مكة.\n\nالسورة بتربط بين الاتباع والطاعة وبين أحكام الأكل والدم والجهاد.\n\nالفكرة: الأمة الجديدة ليها شريعة واضحة، ومش بس عقيدة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "2:sec:04",
+      "surah_id": 2,
+      "order": 4,
+      "ayah_from": 142,
+      "ayah_to": 202,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الجهاد والحج وأحكام الأسرة",
+      "title_en": "Jihad, Hajj, family rulings",
+      "body": {
+        "classical_ar": "أحكام القتال والصبر، مناسك الحج، والطلاق والرجعة في إطار العدل والرحمة.",
+        "egyptian_ar": "المحور ده فيه جهاد وصبر، وبعده أحكام الحج اللي بتعلّمنا التواضع أمام الله.\n\nكمان فيه أحكام للأسرة زي الطلاق والرجعة، وربنا بيحطها في إطار العدل مش الانتقام.\n\nيعني السورة بتعلّمنا إن الدين حكم للحياة اليومية."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "2:sec:05",
+      "surah_id": 2,
+      "order": 5,
+      "ayah_from": 203,
+      "ayah_to": 252,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الربا والمعاملات والزواج",
+      "title_en": "Usury, transactions, marriage",
+      "body": {
+        "classical_ar": "تحريم الربا، أحكام الدين والطلاق، وآيات الصبر مع البلاء.",
+        "egyptian_ar": "هنا تحريم الربا بصوت واضح، لأنه عدوان على المجتمع.\n\nوفي نفس الوقت أحكام للدين والطلاق والمعاشرة بالمعروف.\n\nوالآيات بتذكّر المؤمن إنه يصبر لما البلاء يزيد، لأن التوكل على الله جزء من الإيمان."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "2:sec:06",
+      "surah_id": 2,
+      "order": 6,
+      "ayah_from": 253,
+      "ayah_to": 286,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الرسل والدعوات الختامية",
+      "title_en": "Messengers and closing supplications",
+      "body": {
+        "classical_ar": "بيان اختلاف درجات الرسل، آيات الإيمان بالغيب، وختم بالدعاء والاستغفار والتوكل.",
+        "egyptian_ar": "آخر السورة بتكلم عن الرسل ودرجاتهم، وبتأكد على الإيمان بالغيب.\n\nوبتختم بدعاء مأثور: ربنا لا تزغ قلوبنا، واغفر لنا، وارزقنا صبرًا.\n\nوده ختام مناسب لسورة طويلة: رجوع للقلب والدعاء بعد كل الأحكام."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

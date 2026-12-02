@@ -38,7 +38,7 @@ class AdvancedStatsScreen extends StatelessWidget {
                 const SizedBox(height: 12),
                 _buildOverviewCard(
                   'أطول سلسلة',
-                  '${activeJourney?.currentStreak ?? 0} يوم',
+                  '${journeyProvider.bestStreak} يوم',
                   Icons.local_fire_department,
                   Colors.orange,
                 ),

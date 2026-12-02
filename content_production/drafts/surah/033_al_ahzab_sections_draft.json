@@ -1,0 +1,189 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_ahzab_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 4,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "33:sec:01",
+      "surah_id": 33,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 20,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "غزوة الأحزاب",
+      "title_en": "Battle of the Ahzab",
+      "body": {
+        "classical_ar": "اجتماع الأحزاب، حفر الخندق، ونصر الله.",
+        "egyptian_ar": "المشركون والمنافقون تحالفوا على المدينة.\n\nالنبي ﷺ وأصحابه حفروا الخندق بصبر.\n\nربنا أنزل سكينة ورد الأحزاب.\n\nالدرس: النصر من الله لما القلب ثابت."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "33:sec:02",
+      "surah_id": 33,
+      "order": 2,
+      "ayah_from": 21,
+      "ayah_to": 35,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "أهل البيت وأزواج النبي",
+      "title_en": "Household of the Prophet",
+      "body": {
+        "classical_ar": "أجر الأزواج، الوصية بأهل البيت، والستر.",
+        "egyptian_ar": "ربنا يخاطب أزواج النبي ﷺ بآداب خاصة.\n\nويؤكد على طهارة أهل البيت.\n\nالخطاب مبني على احترام ورحمة مش على مزايدة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "33:sec:03",
+      "surah_id": 33,
+      "order": 3,
+      "ayah_from": 36,
+      "ayah_to": 52,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "أخبار المنافقين",
+      "title_en": "Hypocrites exposed",
+      "body": {
+        "classical_ar": "دور المنافقين في الغزوة، والندم لاحقًا.",
+        "egyptian_ar": "المنافقين فرّوا وفتّوا.\n\nربنا يفضح مرض القلب.\n\nالمؤمن يتعلّم يميّز الصدق من الظاهر المزيّف."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "33:sec:04",
+      "surah_id": 33,
+      "order": 4,
+      "ayah_from": 53,
+      "ayah_to": 73,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "المؤمنون والمؤمنات",
+      "title_en": "Believing men and women",
+      "body": {
+        "classical_ar": "الخاتمة بوصف المؤمنين وربط الطاعة بالرسول.",
+        "egyptian_ar": "المؤمنون والمؤمنات قائمون بأمانة.\n\nالختام: كفى بالله شهيدًا وكيلًا.\n\nالإيمان كله يرجع لطاعة الله ورسوله."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

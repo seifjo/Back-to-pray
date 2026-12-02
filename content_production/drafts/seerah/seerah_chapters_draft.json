@@ -1,0 +1,2526 @@
+{
+  "_meta": {
+    "pack_id": "seerah_chapters_v02",
+    "status": "validation_required",
+    "count": 42,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "expanded_priority_chapters": 15
+  },
+  "items": [
+    {
+      "chapter_id": "lineage:ch:01",
+      "period_id": "lineage",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "لماذا يبدأ الطالب بالنسب؟",
+      "title_en": "Why begin with lineage?",
+      "narrative": {
+        "classical_ar": "تبدأ السيرة المعتمدة غالبًا بإظهار نسب النبي ﷺ في قريش وبني هاشم لا للفخر القبلي بل لفهم مجتمع مكة: تجارة، حج، ومكانة قبلية. القرآن يذكر نعمة قريش في السلم والإيلاف دون أن يجعل السورة جدول أنساب.",
+        "egyptian_ar": "خلينا نقول ليه النسب مهم في بداية السيرة.\n\nالنبي ﷺ من قريش وبني هاشم — ده مش فخر قبلي، ده إطار بيوضّح مين كان حواليه في مكة: تجار، حجاج، عشائر ليها مكانة.\n\nسورة قريش بتذكّر بنعم الأمن والرزق، وده يساعدنا نفهم الجو العام من غير ما نحوّل الآيات لجدول أنساب.\n\nإحنا هنا بنجهّز العقل للأحداث اللي جاية: دعوة، مقاومة، ونصرة — كل ده داخل مجتمع يعرف النسب والمكانة."
+      },
+      "chronology_notes": {
+        "classical_ar": "لا يرتبط هذا الفصل بتاريخ محدد؛ هو مقدمة قبل بداية السيرة الزمنية.",
+        "egyptian_ar": "الفصل ده تمهيدي، مش مربوط بسنة معينة."
+      },
+      "personalities": [
+        "قريش",
+        "بنو هاشم",
+        "النبي محمد ﷺ"
+      ],
+      "quran_refs": [
+        "106:1",
+        "106:2",
+        "106:3",
+        "106:4"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة مركز للحج والتجارة قبل الإسلام؛ النسب يفسّر بعض تحالفات الدعوة وصداماتها.",
+        "egyptian_ar": "مكة قبل الإسلام: حج وتجارة وعصبية قبلية — النسب جزء من فهم المشهد."
+      },
+      "lessons_ar": [
+        "النسب إطار تاريخي لا بديل عن الإيمان",
+        "القرآن يعطي خلفية لا سرد نسب كامل",
+        "ضبط النقل قبل التفاصيل"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "lineage:ch:02",
+      "period_id": "lineage",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نسب النبي ﷺ في إطار قريش وبني هاشم",
+      "title_en": "The Prophet's lineage within Quraysh and Banu Hashim",
+      "narrative": {
+        "classical_ar": "يُنسب النبي محمد ﷺ في المصادر المعتمدة للسيرة إلى قريش، وإلى بني هاشم ضمنها. هذا النسب يوضح بيئته الاجتماعية في مكة قبل البعثة: أسرة معروفة، وقبيلة ذات مكانة في خدمة البيت الحرام والتجارة.\n\nالقرآن يشير إلى قريش في سورة قريش في سياق نعمة الأمن والرزق، وهذا يفيد فهم المناخ العام لمكة دون أن يحوّل السورة إلى تفصيل نسب كامل.\n\nالمهم تعليميًا: معرفة الإطار القبلي تساعد على فهم أحداث الدعوة لاحقًا؛ من نصر الأقارب أحيانًا، ومن شدة الخصومة أحيانًا أخرى. أما التفاصيل الدقيقة للطبقات والأنساب المتفرعة فثُبت كما في كتب السيرة المعتمدة عند المراجعة العلمية، ولا يُجزم هنا بكل فرع خلاف فيه.",
+        "egyptian_ar": "خلينا نفهم نسب النبي ﷺ بشكل بسيط ومرتب.\n\nالنبي محمد ﷺ من قريش، ومن بني هاشم جوه قريش. النسب ده مهم مش علشان فخر دنيوي، لكن علشان نفهم البيئة اللي اتولد ونشأ فيها.\n\nمكة كانت مركز مهم حول البيت الحرام، وقريش ليها دور في التجارة وخدمة البيت. وده بيوضّح ليه كلام الدعوة بعد كده هيتفاعل مع مجتمع له مصالح وعادات ومكانة.\n\nسورة قريش بتذكّر بنعم الأمن والرزق على قريش، وده بيدي خلفية عامة عن نعمة الاستقرار اللي كانت عندهم، من غير ما نحمّل السورة تفاصيل نسب كاملة.\n\nومن هنا نقدر نفهم: لما نيجي نتكلم عن البعثة والمعارضة والنصرة، إحنا بنتكلم عن ناس يعرفوا النبي ونسبه ومكانة أسرته.\n\nأي تفصيل أنساب دقيق فيه خلاف، هنسيبه لكتب السيرة المعتمدة وقت المراجعة العلمية، ومش هنجزم بيه هنا."
+      },
+      "chronology_notes": {
+        "classical_ar": "لا يُحتاج لتاريخ ميلادي محدد لفهم أصل النسب؛ الإطار المكي قبل البعثة كافٍ تعليميًا.",
+        "egyptian_ar": "مش لازم نحدد تاريخ بالظبط علشان نفهم النسب؛ المهم الإطار المكي قبل البعثة."
+      },
+      "personalities": [
+        "قريش",
+        "بنو هاشم",
+        "النبي محمد ﷺ"
+      ],
+      "quran_refs": [
+        "106:1",
+        "106:2",
+        "106:3",
+        "106:4"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة قبل الإسلام مجتمع قبلي مرتبط بالبيت الحرام، وتظهر فيه عصبية النسب إلى جانب القيم التجارية والدينية السائدة آنذاك.",
+        "egyptian_ar": "قبل الإسلام، مكة كانت مجتمع قبلي مربوط بالبيت الحرام. النسب كان مهم في العلاقات، ومعاه عادات التجارة وخدمة البيت."
+      },
+      "lessons_ar": [
+        "معرفة البيئة تساعد على فهم السيرة",
+        "النسب إطار تاريخي لا بديل عن الإيمان والعمل",
+        "تمييز الثابت المشهور عن التفاصيل الخلافية واجب علمي"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled. Draft narrative is original educational scaffolding citing classical tradition; reviewer must attach exact edition pages before Published.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Existing AlNoor Quran text; used as reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "lineage:ch:03",
+      "period_id": "lineage",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "أنساب وتواريخ فيها خلاف",
+      "title_en": "Disputed genealogies and dates",
+      "narrative": {
+        "classical_ar": "كتب السيرة والأنساب تذكر تفاصيل فرعية في شجرة النسب أو تواريخ قديمة؛ العلماء يفرّقون بين المشهور المختلف فيه والضعيف. لا يُعلّم الطالب الجزم بكل فرع دون مراجعة.\n\nيُعرض فصل «أنساب وتواريخ فيها خلاف» استنادًا إلى آيات قرآنية من مثل 106:1 في قريش، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nنشأة علم الجرح والتعديل والأنساب يذكّر بضرورة ضبط المصادر في السيرة.\n\nعبر تعليمية مقترحة: التمييز بين الإطار والتفصيل الخلافي؛ لا جزم بلا سند؛ احترام جهود المراجعة العلمية.\n\nترتيب وتأريخ: تواريخ ما قبل البعثة وأنساب بعيدة تُراجع من علماء الجرح والتعديل والأنساب.\n\nمرجع قرآني: 106:1 في قريش.",
+        "egyptian_ar": "خلينا نمشي في فصل «أنساب وتواريخ فيها خلاف» خطوة بخطوة.\n\nفي النسب زي أي علم تاريخي في تفاصيل الناس بتختلف.\n\nبعض الأنساب الفرعية أو تواريخ قديمة العلماء قالوا عليها خلاف أو ضعف.\n\nإحنا مش هنحفظ الطالب إنه يجزم بكل اسم في الشجرة.\n\nاللي يهم: الإطار العام — قريش، هاشم، بيت النبي ﷺ — والباقي للمراجع يثبتوه من مصدر.\n\nوده درس علمي: المشهور مش دايمًا قطعي، والضعيف ما يتعلّمش كحقيقة.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "تواريخ ما قبل البعثة وأنساب بعيدة تُراجع من علماء الجرح والتعديل والأنساب.",
+        "egyptian_ar": "التواريخ والفروع البعيدة محتاجة مراجعة متخصصة."
+      },
+      "personalities": [
+        "علماء السيرة والأنساب"
+      ],
+      "quran_refs": [
+        "106:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "نشأة علم الجرح والتعديل والأنساب يذكّر بضرورة ضبط المصادر في السيرة.",
+        "egyptian_ar": "العلم بيحتاج مصادر؛ مش كل رواية تتعلّم زي ما هي."
+      },
+      "lessons_ar": [
+        "التمييز بين الإطار والتفصيل الخلافي",
+        "لا جزم بلا سند",
+        "احترام جهود المراجعة العلمية"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "birth_youth:ch:01",
+      "period_id": "birth_youth",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "ولادة النبي ﷺ في مكة والرعاية",
+      "title_en": "Birth in Makkah and early care",
+      "narrative": {
+        "classical_ar": "وُلد النبي محمد ﷺ في مكة في أسرة من قريش وبني هاشم، في بيئة مرتبطة بالبيت الحرام. المصادر المعتمدة للسيرة تذكر عادة تسميته وإنباته على ما جرت به عادة أهل مكة من إرسال بعض الأطفال للرعاية في البادية ليتعزّز صحّتهم، دون اختلاف جوهري في الولادة نفسها.\n\nالقرآن في سورة الضحى يشير إلى كون النبي ﷺ يتيمًا في سياق رعاية ربه له لاحقًا، وهذا يُفهم بعد وفاة أمه، لا كتفصيل لحظة الولادة.",
+        "egyptian_ar": "خلينا نبدأ فترة الولادة والنشأة بهدوء وبدون مبالغة.\n\nالنبي محمد ﷺ اتولد في مكة، في أسرة من قريش وبني هاشم. البيئة كانت مكية مرتبطة بالبيت والتجارة والعادات القبلية.\n\nكتب السيرة المشهورة بتذكر إن تربية بعض أطفال مكة كانت تتم أحيانًا في البادية مع مرضع، علشان الصحة واللهجة — ده إطار مشهور في النقل، وإحنا مش هنصوّر فيه مشاهد تمثيلية هنا.\n\nسورة الضحى بتقول إن ربنا رعى اليتيم، وده يتكلّم أكتر عن حفظ الله له بعد وفاة أمه، مش تفاصيل لحظة الولادة نفسها.\n\nيعني هنمشي على الإطار المثبت في السيرة من غير جزم بكل تفصيل فيه خلاف بين الرواة."
+      },
+      "chronology_notes": {
+        "classical_ar": "التاريخ الميلادي والهجري الدقيق للولادة فيه خلاف مشهور بين العلماء؛ لا يُجزم هنا بيوم محدد.",
+        "egyptian_ar": "اليوم أو السنة بالتقويمين الميلادي والهجري فيه خلاف مشهور؛ المراجع يراجعوا التواريخ، وإحنا مش هنجزم هنا."
+      },
+      "personalities": [
+        "عبد الله بن عبد المطلب",
+        "آمنة بنت وهب",
+        "حليمة السعدية (في إطار السيرة)"
+      ],
+      "quran_refs": [
+        "93:6",
+        "93:7",
+        "106:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة قبل البعثة مدينة حج وتجارة، وولادة النبي ﷺ فيها تضع أحداث السيرة في قلب هذا المركز.",
+        "egyptian_ar": "مكة كانت مركز حج وتجارة، وولادة النبي ﷺ فيها بتربط حياته بقلب الجزيرة."
+      },
+      "lessons_ar": [
+        "السيرة تُروى بوعي للمصادر لا بالخيال",
+        "الفرق بين الإطار المشهور والتفاصيل الخلافية"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled. Draft narrative is original educational scaffolding citing classical tradition.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "birth_youth:ch:02",
+      "period_id": "birth_youth",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الطفولة واليتم ورعاية أبي طالب",
+      "title_en": "Childhood, orphanhood, and Abu Talib's care",
+      "narrative": {
+        "classical_ar": "تذكر السيرة وفاة والد النبي ﷺ قبل ميلاده أو في طفولته المبكرة (بحسب الروايات)، ثم وفاة أمه آمنة في رحلة العودة من المدينة، ثم رعاية جده عبد المطلب، ثم—بعد وفاته—كفالة عمه أبي طالب.\n\nالقرآن يذكر: ألم يجدك يتيمًا فآوى، فهو نص قرآني يؤكد رعاية الله له في سياق اليتم، لا كسرد تاريخي بكل الأسماء.",
+        "egyptian_ar": "المرحلة دي فيها ألم حقيقي لكن بلا تهويل.\n\nالسيرة بتذكر إن أباه توفّى وهو صغير، وبعد كده أمه توفيت وهو في سن صغير راجعين من المدينة.\n\nوبعدين جده عبد المطلب تكفّله، ولما جده توفّى كفله عمه أبو طالب.\n\nسورة الضحى بتقول: ألم يجدك يتيمًا فآوى — يعني ربنا دبر له رعاية بعد اليتم.\n\nإحنا بنقول المعلومة في إطار السيرة المعتمدة، من غير حوارات متخيلة بين الشخصيات، ومن غير جزم بكل تفصيل فيه خلاف زمني."
+      },
+      "chronology_notes": {
+        "classical_ar": "أعمار الوفيات وتسلسل الكفالة قد تختلف في بعض الروايات؛ الإطار العام: يتيم ثم كفالة العم ثابت في أصول السيرة.",
+        "egyptian_ar": "في بعض التواريخ فيه خلاف؛ المشهور إنه يتيم ودخَل في رعاية أبي طالب بعد جده."
+      },
+      "personalities": [
+        "آمنة بنت وهب",
+        "عبد المطلب",
+        "أبو طالب"
+      ],
+      "quran_refs": [
+        "93:6",
+        "93:7",
+        "93:8"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "اليتم في المجتمع الجاهلي كان يحتاج وصاية قبليّة قوية؛ كفالة أبي طالب وضعت النبي ﷺ في بيت له مكانة في قريش.",
+        "egyptian_ar": "اليتيم في الجاهلية كان محتاج وصاية من العشيرة؛ أبو طالب أعطى النبي ﷺ حماية وبيتًا في قريش."
+      },
+      "lessons_ar": [
+        "اليتم لا يمنع العزة بعناية الله",
+        "حسن الكفالة أثر اجتماعي عظيم",
+        "الصدق في النقل عند اختلاف الروايات"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled. Draft narrative is original educational scaffolding citing classical tradition.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "birth_youth:ch:03",
+      "period_id": "birth_youth",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "شبابه ﷺ والأمانة قبل البعثة",
+      "title_en": "Youth and trustworthiness before prophethood",
+      "narrative": {
+        "classical_ar": "تذكر السيرة أن قريشًا أطلقت على محمد ﷺ قبل البعثة لقب الأمين؛ في مشاركته التجارية وبعض أعماله مع بني هاشم، دون أن يصبح ذلك بديلًا عن وحي الله لاحقًا.\n\nلا يُجزم هنا بكل قصة تجارية مفردة إن كانت من روايات فيها اختلاف؛ المهم الإطار: سمعة الصدق والأمانة قبل البعثة، وهي ممهّد لفهم ثقة قومه فيه لاحقًا في بعض المواقف.",
+        "egyptian_ar": "في شبابه قبل الوحي، النبي ﷺ اتعرف عليه أهل مكة بصفة مهمة.\n\nالسيرة بتسمي ده «الأمين» — يعني اللي يُؤتمن على الأمانات والمعاملات.\n\nده مش معناه إنه كان نبيًا بالمعنى الرسالي؛ الوحي لسه مجاش.\n\nلكن ده بيوضّح إن شخصيته كانت معروفة بالصدق قبل الدعوة.\n\nمش هنحكي حوارات تجارية متخيلة أو مشاهد دراما؛ اللي يهمنا الإطار اللي العلماء بيستدلوا بيه لفهم ثقة الناس فيه.\n\nأي قصة فرعية فيها خلاف، بنقول: محتاجة مراجعة، ومش بنقدّمها كحقيقة قطعية."
+      },
+      "chronology_notes": {
+        "classical_ar": "لقب الأمين مرتبط بمرحلة ما قبل البعثة؛ تفاصيل كل موقف تجاري تُراجع من سند الرواية.",
+        "egyptian_ar": "لقب الأمين قبل البعثة، وتفاصيل المواقف التجارية تُراجع من المصادر."
+      },
+      "personalities": [
+        "النبي محمد ﷺ",
+        "خديجة رضي الله عنها (في روايات التجارة — مراجعة)"
+      ],
+      "quran_refs": [
+        "26:214",
+        "68:4"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "التجارة طريق مكة المعروف، وسمة الأمانة كانت قيمة مرغوبة في المعاملات القبلية.",
+        "egyptian_ar": "مكة كانت مدينة تجارة، والأمانة صفة مطلوبة في السوق."
+      },
+      "lessons_ar": [
+        "تزكية النفس خطوة تمهيدية لفهم الدعوة",
+        "الأمانة أساس قبول الكلمة",
+        "لا نحرّف السيرة إلى خيال"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled. Draft narrative is original educational scaffolding citing classical tradition.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "pre_prophethood:ch:01",
+      "period_id": "pre_prophethood",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "ما قبل البعثة في مكة",
+      "title_en": "Life in Makkah before prophethood",
+      "narrative": {
+        "classical_ar": "قبل الوحي عُرف محمد ﷺ في مكة بالصدق والأمانة؛ والقرآن لاحقًا يذكر يتمه واعتناء ربه له في سور الضحى والشرح دون أن تكون تلك الآيات سيرة يومية مفصّلة.\n\nيُعرض فصل «ما قبل البعثة في مكة» استنادًا إلى آيات قرآنية من مثل 93:6، 93:7، 94:1 في الضحى، الشرح، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nمكة مدينة تجارة وقيمها الأمانة في السوق أمر مشهور.\n\nعبر تعليمية مقترحة: الصدق قبل الدعوة؛ عدم اختراع مشاهد؛ التمييز بين السيرة والقرآن.\n\nترتيب وتأريخ: سنوات ما قبل الوحي فيه خلاف في بعض الفروع؛ لا نجزم بتاريخ بعينه.\n\nمرجع قرآني: 93:6، 93:7، 94:1 في الضحى، الشرح.",
+        "egyptian_ar": "خلينا نمشي في فصل «ما قبل البعثة في مكة» خطوة بخطوة.\n\nقبل البعثة، أهل مكة عارفين الرسول ﷺ بالصدق — والسيرة تسمّي ده الأمين.\n\nسور الضحى والشرح بعد كده بتربّطه برعاية ربنا في طفولته وشبابه.\n\nإحنا هنا بنرسم إطار معروف من السيرة، من غير حوارات تمثيلية.\n\nأي سنة ميلاد أو تفصيل فيه خلاف: للمراجعة مش للجزم.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "سنوات ما قبل الوحي فيه خلاف في بعض الفروع؛ لا نجزم بتاريخ بعينه.",
+        "egyptian_ar": "التواريخ في الفترة دي محتاجة مصدر؛ مش بنحطها قطعية."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "93:6",
+        "93:7",
+        "94:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة مدينة تجارة وقيمها الأمانة في السوق أمر مشهور.",
+        "egyptian_ar": "مكة تجارة وأمانة — إطار يساعدنا نفهم لقب الأمين."
+      },
+      "lessons_ar": [
+        "الصدق قبل الدعوة",
+        "عدم اختراع مشاهد",
+        "التمييز بين السيرة والقرآن"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "pre_prophethood:ch:02",
+      "period_id": "pre_prophethood",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الأمانة والعزل عن شرك قريش",
+      "title_en": "Trustworthiness and distance from shirk",
+      "narrative": {
+        "classical_ar": "تذكر السيرة أنه ﷺ لم يشارك قريشًا في عبادة الأوثان، وكان يتعبد في بعض الفترات بنأى؛ مع ضبط تفاصيل الغار أو الموقع عند اختلاف الرواة.\n\nيُعرض فصل «الأمانة والعزل عن شرك قريش» استنادًا إلى آيات قرآنية من مثل 93:7، 68:4 في الضحى، القلم، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nبيئة قريش الشركية تُفسر حاجة البراءة منها قبل البعثة.\n\nعبر تعليمية مقترحة: البراءة من الشرك؛ التعبد استعداد؛ ضبط الرواية.\n\nترتيب وتأريخ: تفاصيل الغار والخلوة تُراجع من سند السيرة.",
+        "egyptian_ar": "خلينا نمشي في فصل «الأمانة والعزل عن شرك قريش» خطوة بخطوة.\n\nالسيرة بتقول إنه ﷺ ما كانش يشارك قريش في الشرك، وكان يحب العزلة للعبادة في بعض الأوقات.\n\nمكان التعبد (حراء أو غيره) العلماء اختلفوا في تفاصيل.\n\nبنقول المعنى: تهيئة النفس بالتعبد، من غير فيلم خيالي.\n\nالقرآن هنا حاجز أمان: آيات من الضحى، القلم (93:7، 68:4) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: بيئة شرك — فالبراءة واجبة.\n\nدرس عملي ممكن نطلع بيه:\n\n• البراءة من الشرك\n\n• التعبد استعداد\n\n• ضبط الرواية\n\nفي الترتيب: تفاصيل مكان الخلوة ترجع للمراجعة. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "تفاصيل الغار والخلوة تُراجع من سند السيرة.",
+        "egyptian_ar": "تفاصيل مكان الخلوة ترجع للمراجعة."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "93:7",
+        "68:4"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "بيئة قريش الشركية تُفسر حاجة البراءة منها قبل البعثة.",
+        "egyptian_ar": "بيئة شرك — فالبراءة واجبة."
+      },
+      "lessons_ar": [
+        "البراءة من الشرك",
+        "التعبد استعداد",
+        "ضبط الرواية"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "pre_prophethood:ch:03",
+      "period_id": "pre_prophethood",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الاستعداد النفسي للرسالة",
+      "title_en": "Spiritual preparation for the mission",
+      "narrative": {
+        "classical_ar": "ختم ما قبل البعثة بفهم أن الأمانة والصدق والتعبد كانت تمهيدًا لحمل أمانة الوحي، لا أنه كان نبيًا قبل الإيحاء.\n\nيُعرض فصل «الاستعداد النفسي للرسالة» استنادًا إلى آيات قرآنية من مثل 94:1، 94:2 في الشرح، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالانتقال من تزكية نفس إلى رسالة عامة محور السيرة القادمة.\n\nعبر تعليمية مقترحة: التمهيد للبعثة؛ احترام التسلسل؛ لا جزم بروايات ضعيفة.\n\nترتيب وتأريخ: الحد الفاصل هو بداية الوحي في حراء في الفترة التالية.",
+        "egyptian_ar": "خلينا نمشي في فصل «الاستعداد النفسي للرسالة» خطوة بخطوة.\n\nالخلاصة: الصدق والأمانة والتعبد كانوا تمهيد لأمانة الوحي.\n\nما كانش نبيًا بالمعنى الرسالي قبل «اقرأ».\n\nوده يحمي الطالب من خلط السيرة بالعقيدة.\n\nالقرآن هنا حاجز أمان: آيات من الشرح (94:1، 94:2) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: من تزكية لرسالة عامة.\n\nدرس عملي ممكن نطلع بيه:\n\n• التمهيد للبعثة\n\n• احترام التسلسل\n\n• لا جزم بروايات ضعيفة\n\nفي الترتيب: انتهاء الفترة عند أول وحي — الفترة الجاية revelation_begins. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "الحد الفاصل هو بداية الوحي في حراء في الفترة التالية.",
+        "egyptian_ar": "انتهاء الفترة عند أول وحي — الفترة الجاية revelation_begins."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "94:1",
+        "94:2"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الانتقال من تزكية نفس إلى رسالة عامة محور السيرة القادمة.",
+        "egyptian_ar": "من تزكية لرسالة عامة."
+      },
+      "lessons_ar": [
+        "التمهيد للبعثة",
+        "احترام التسلسل",
+        "لا جزم بروايات ضعيفة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "revelation_begins:ch:01",
+      "period_id": "revelation_begins",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "التعبد في غار حراء قبل الوحي",
+      "title_en": "Worship in Hira before revelation",
+      "narrative": {
+        "classical_ar": "قبل البعثة كان النبي ﷺ يتعبد في غار حراء ويخلو بنفسه للعبادة والتفكر، في بيئة مكة التي لم تكن على دين الإسلام.\n\nالقرآن يمهّد لهذه المرحلة بسور تشير إلى خلوة الليل والتذكير: اقرأ، يا أيها المُدثِّر — دون أن نجزم بتفصيل كل ليلة في الغار.",
+        "egyptian_ar": "قبل ما ييجي الوحي، النبي ﷺ كان بيتعود يخلوا بنفسه في غار حراء.\n\nده إطار مشهور في السيرة: تعبد وتفكّر بعيدًا عن ضجيج مكة.\n\nالقرآن في أوّل الوحي بيكلّمه عن القراءة والتنبيه — 96:1 و73:1 و74:1 مراجعنا.\n\nمش هنمثل مشاهد خيالية في الغار؛ بنقول الإطار المعتمد في السيرة الصحيحة من غير حوارات متخيلة."
+      },
+      "chronology_notes": {
+        "classical_ar": "سن البعثة وتاريخ أول وحي فيه خلاف؛ يُراجع من مصادر السنة المعتمدة.",
+        "egyptian_ar": "العمر بالضبط والتاريخ فيه خلاف؛ المراجع يحددوا ذلك."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "96:1",
+        "96:2",
+        "73:1",
+        "73:2"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة قبل الإسلام مركز للحج والتجارة؛ الخلوة في حراء استثناء يمهّد لانكسار الوحي.",
+        "egyptian_ar": "مكة مدينة تجارة وحج؛ الخلوة في الجبل خطوة روحية قبل الرسالة."
+      },
+      "lessons_ar": [
+        "التأهّل بالعبادة قبل الأمانة",
+        "الفرق بين التعبد والوحي"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "revelation_begins:ch:02",
+      "period_id": "revelation_begins",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نزول أول الوحي",
+      "title_en": "The first revelation",
+      "narrative": {
+        "classical_ar": "يُروى في الصحيح عن عائشة أن الملك جاءه في غار حراء فقال: اقرأ، وكان أول ما نزل اقرأ باسم ربك الذي خلق (96:1–5).\n\nننقل الإطار كما في حديث بدء الوحي دون اختراع ألفاظ فرعية أو مشاهد درامية، ونربطه بسور العلق والمزمل والمدثر في القرآن.",
+        "egyptian_ar": "أول الوحي مشهور في السيرة الصحيحة: جبريل عليه السلام جاء في غار حراء وقال للنبي ﷺ اقرأ.\n\nأول الآيات اللي نزلت: اقرأ باسم ربك الذي خلق — سورة العلق 96.\n\nالنبي ﷺ رجع مرتعدًا خائفًا فواسته خديجة رضي الله عنها — ده المشهور في الحديث، من غير ما نكمل حوارات تمثيلية.\n\nبعد كده جت سور المزمل والمدثر اللي بتنبّهه للإنذار — 73 و74."
+      },
+      "chronology_notes": {
+        "classical_ar": "ألفاظ الحديث ورقمه يُثبتان عند المراجعة العلمية؛ الإطار ثابت في الصحيح.",
+        "egyptian_ar": "رقم الحديث والطبعة للمراجع؛ القصة نفسها مشهورة في الصحيح."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "جبريل عليه السلام",
+        "خديجة رضي الله عنها"
+      ],
+      "quran_refs": [
+        "96:1",
+        "96:2",
+        "96:3",
+        "96:4",
+        "96:5"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الوحي يبدأ بالقراءة والخلق والقلم، فيؤسس أن الرسالة علم ووحي لا سحر.",
+        "egyptian_ar": "الوحي بدأ بـ اقرأ — يعني العلم والوحي، مش خرافة."
+      },
+      "lessons_ar": [
+        "رعاية الله عند الفزع",
+        "دور الزوج الصالح في التثبيت",
+        "بداية الرسالة بالعلم"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "chapter_id": "revelation_begins:ch:03",
+      "period_id": "revelation_begins",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "فترة الوحي والاستعداد للإنذار",
+      "title_en": "Pause, then preparing to warn",
+      "narrative": {
+        "classical_ar": "بعد العلق جاءت سورة المزمل بأمر القيام الليلي والصبر، ثم المدثر بأمر الإنذار وتنزيه الرب عن الولد.\n\nيُروى في السيرة فترة توقف للوحي ثم عودته؛ مدتها في خلاف، فلا نجزم بعدد الأيام دون مرجع محدد.",
+        "egyptian_ar": "خلينا نمشي في فصل «فترة الوحي والاستعداد للإنذار» خطوة بخطوة.\n\nبعد أوّل الوحي فيه فترة مشهورة توقف فيها الوحي فزهق، وبعدين رجع — المدة فيها خلاف بين العلماء.\n\nسورة المزمل بتقول قم الليل إلا قليلًا — تدريب على الصبر.\n\nوسورة المدثر بتأمر قم فأنذِر — يعني الدعوة هتبدأ.\n\nهنمشي على المعنى العام: تأهيل، ثم إنذار، من غير جزم بأيام الفترة."
+      },
+      "chronology_notes": {
+        "classical_ar": "مدة فترة الوحي اختلاف معروف؛ تُعرض كخلاف لا كقطعية.",
+        "egyptian_ar": "مدة التوقف خلافية — بنعلّم ده بوضوح."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "73:1",
+        "73:2",
+        "74:1",
+        "74:2",
+        "74:3"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "المرحلة تمهّد لجهر الدعوة في مكة لاحقًا؛ القرآن يربط الصبر بالتبليغ.",
+        "egyptian_ar": "المرحلة دي بتجهّز للدعوة اللي هتكبر بعدين في مكة."
+      },
+      "lessons_ar": [
+        "الصبر قبل الأمر الكبير",
+        "عدم الجزم بالخلاف الزمني",
+        "الإنذار أمانة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "early_mission_makkah:ch:01",
+      "period_id": "early_mission_makkah",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الدعوة السرية",
+      "title_en": "The private call",
+      "narrative": {
+        "classical_ar": "بعد المدثر بدأ التبليغ؛ تذكر السيرة أن الدعوة بدأت بين الأهل والموثوقين قبل الجهر أمام قريش، مع تثبيت الأسماء من مصادر موثوقة عند المراجعة.\n\nيُعرض فصل «الدعوة السرية» استنادًا إلى آيات قرآنية من مثل 26:214، 74:1 في الشعراء، المدثر، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nقريش قوية؛ البداية السرية حكمة ربانية.\n\nعبر تعليمية مقترحة: الحكمة في الدعوة؛ تثبيت الأسماء؛ البدء بالأقربين.\n\nترتيب وتأريخ: ترتيب من دخل الإسلام أولًا فيه خلافات يسيرة؛ نذكر المشهور مع بيان المراجعة.",
+        "egyptian_ar": "خلينا نمشي في فصل «الدعوة السرية» خطوة بخطوة.\n\nبعد أمر الإنذار، الدعوة بدأت على السكة الخاصة: أهل بيته وقريبين وضعفاء.\n\nأسماء السابقين زي خديجة وعلي وأبو بكر — بنذكرها كما في السيرة المعتمدة.\n\nمش بنزود أبطال فيلم.\n\nالقرآن هنا حاجز أمان: آيات من الشعراء، المدثر (26:214، 74:1) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، خديجة رضي الله عنها، علي بن أبي طالب رضي الله عنه، أبو بكر الصديق رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: البداية السرية حكمة.\n\nدرس عملي ممكن نطلع بيه:\n\n• الحكمة في الدعوة\n\n• تثبيت الأسماء\n\n• البدء بالأقربين\n\nفي الترتيب: ترتيب السابقين يُراجع. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "ترتيب من دخل الإسلام أولًا فيه خلافات يسيرة؛ نذكر المشهور مع بيان المراجعة.",
+        "egyptian_ar": "ترتيب السابقين يُراجع."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "خديجة رضي الله عنها",
+        "علي بن أبي طالب رضي الله عنه",
+        "أبو بكر الصديق رضي الله عنه"
+      ],
+      "quran_refs": [
+        "26:214",
+        "74:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "قريش قوية؛ البداية السرية حكمة ربانية.",
+        "egyptian_ar": "البداية السرية حكمة."
+      },
+      "lessons_ar": [
+        "الحكمة في الدعوة",
+        "تثبيت الأسماء",
+        "البدء بالأقربين"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "early_mission_makkah:ch:02",
+      "period_id": "early_mission_makkah",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الجهر بالدعوة",
+      "title_en": "Public proclamation",
+      "narrative": {
+        "classical_ar": "أُمر بالجهر على الصفا أو في المجالس كما في روايات السيرة؛ ونذكر الصبر على الاستهزاء دون اختراع حوار.\n\nيُعرض فصل «الجهر بالدعوة» استنادًا إلى آيات قرآنية من مثل 15:94، 111:1 في الحجر، المسد، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالجهر يكشف عداء المعارضين.\n\nعبر تعليمية مقترحة: الصبر على الأذى؛ الجهر بعد التأسيس؛ عدم الخوف من الكبراء.\n\nترتيب وتأريخ: زمن الجهر بعد بداية الدعوة السرية؛ التفصيل الزمني يُراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «الجهر بالدعوة» خطوة بخطوة.\n\nبعدين جاء الجهر: العلماء يذكرون الخطاب على الصفا وأمام الكبراء.\n\nالاستهزاء بدأ يبان.\n\nالقرآن فيه آيات عن التكذيب والأذى — ده مكمّل للسيرة.\n\nالقرآن هنا حاجز أمان: آيات من الحجر، المسد (15:94، 111:1) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو لهب، قريش) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الجهر يكشف العداء.\n\nدرس عملي ممكن نطلع بيه:\n\n• الصبر على الأذى\n\n• الجهر بعد التأسيس\n\n• عدم الخوف من الكبراء\n\nفي الترتيب: الزمن بين السري والجهر يُراجع. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "زمن الجهر بعد بداية الدعوة السرية؛ التفصيل الزمني يُراجع.",
+        "egyptian_ar": "الزمن بين السري والجهر يُراجع."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو لهب",
+        "قريش"
+      ],
+      "quran_refs": [
+        "15:94",
+        "111:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الجهر يكشف عداء المعارضين.",
+        "egyptian_ar": "الجهر يكشف العداء."
+      },
+      "lessons_ar": [
+        "الصبر على الأذى",
+        "الجهر بعد التأسيس",
+        "عدم الخوف من الكبراء"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "early_mission_makkah:ch:03",
+      "period_id": "early_mission_makkah",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "صبر المؤمنين الأوائل",
+      "title_en": "Early believers' patience",
+      "narrative": {
+        "classical_ar": "الضعفاء صبروا على الأذى؛ القرآن يذكر الجهاد بالصبر والصلاة في المكي.\n\nيُعرض فصل «صبر المؤمنين الأوائل» استنادًا إلى آيات قرآنية من مثل 90:10، 90:11 في البلد، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nلا مؤمنة قوية؛ الهجرة لاحقًا حل.\n\nعبر تعليمية مقترحة: الصبر؛ نصرة الضعفاء؛ الثقة بوعد الله.\n\nترتيب وتأريخ: ربط الأذى المبكر بما سبقه من جهر.",
+        "egyptian_ar": "خلينا نمشي في فصل «صبر المؤمنين الأوائل» خطوة بخطوة.\n\nالمؤمنون الضعفاء اتعذّبوا وصبروا.\n\nالقرآن أمَر بالصبر والصلاة.\n\nالفترة دي علّمت الأمة إن النصر مش فوري.\n\nالقرآن هنا حاجز أمان: آيات من البلد (90:10، 90:11) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (بلال رضي الله عنه، عمار بن ياسر رضي الله عنه، خباب بن الأرت رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الضعف اجتماعي في مكة مبكرًا.\n\nدرس عملي ممكن نطلع بيه:\n\n• الصبر\n\n• نصرة الضعفاء\n\n• الثقة بوعد الله\n\nفي الترتيب: الأذى بعد الجهر. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "ربط الأذى المبكر بما سبقه من جهر.",
+        "egyptian_ar": "الأذى بعد الجهر."
+      },
+      "personalities": [
+        "بلال رضي الله عنه",
+        "عمار بن ياسر رضي الله عنه",
+        "خباب بن الأرت رضي الله عنه"
+      ],
+      "quran_refs": [
+        "90:10",
+        "90:11"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "لا مؤمنة قوية؛ الهجرة لاحقًا حل.",
+        "egyptian_ar": "الضعف اجتماعي في مكة مبكرًا."
+      },
+      "lessons_ar": [
+        "الصبر",
+        "نصرة الضعفاء",
+        "الثقة بوعد الله"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hardship_boycott:ch:01",
+      "period_id": "hardship_boycott",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "تصاعد أذى قريش",
+      "title_en": "Quraysh's harm intensifies",
+      "narrative": {
+        "classical_ar": "ازداد الأذى والمقاطعة؛ تذكر السيرة صبر النبي ﷺ وصحبه دون تضخيم مشاهد.\n\nيُعرض فصل «تصاعد أذى قريش» استنادًا إلى آيات قرآنية من مثل 85:4، 85:5 في البروج، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nسورة البروج تُذكر كقدوة صبر على الأذى.\n\nعبر تعليمية مقترحة: الصبر على الأذى؛ ثبات الدعوة؛ عدم الانتقام العشوائي.\n\nترتيب وتأريخ: الترتيب بين الجهر والمقاطعة يُراجع من السيرة.",
+        "egyptian_ar": "خلينا نمشي في فصل «تصاعد أذى قريش» خطوة بخطوة.\n\nقريش زادت الأذى: سب، ضغط، ومحاولات صد الناس.\n\nالنبي ﷺ صبر وثبّت الصحابة.\n\nمش هنكتب مشاهد عنف تمثيلي.\n\nالقرآن هنا حاجز أمان: آيات من البروج (85:4، 85:5) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، قريش) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: البروج نموذج صبر.\n\nدرس عملي ممكن نطلع بيه:\n\n• الصبر على الأذى\n\n• ثبات الدعوة\n\n• عدم الانتقام العشوائي\n\nفي الترتيب: الترتيب الزمني مراجعة. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "الترتيب بين الجهر والمقاطعة يُراجع من السيرة.",
+        "egyptian_ar": "الترتيب الزمني مراجعة."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "قريش"
+      ],
+      "quran_refs": [
+        "85:4",
+        "85:5"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "سورة البروج تُذكر كقدوة صبر على الأذى.",
+        "egyptian_ar": "البروج نموذج صبر."
+      },
+      "lessons_ar": [
+        "الصبر على الأذى",
+        "ثبات الدعوة",
+        "عدم الانتقام العشوائي"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hardship_boycott:ch:02",
+      "period_id": "hardship_boycott",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الهجرة إلى الحبشة",
+      "title_en": "Migration to Abyssinia",
+      "narrative": {
+        "classical_ar": "هجرة متتابعة لأرض النجاشي؛ السيرة تذكر عددًا وأسماءً باختلاف؛ نعرض المشهور مع تنبيه المراجعة.\n\nيُعرض فصل «الهجرة إلى الحبشة» استنادًا إلى آيات قرآنية من مثل 16:41، 16:42 في النحل، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالهجرة وسيلة لحفظ الدعوة حين ضاق المجال.\n\nعبر تعليمية مقترحة: الهجرة عند الحاجة؛ العدل بين الملوك؛ ضبط الأعداد.\n\nترتيب وتأريخ: الهجرتان إلى الحبشة تواريخهما تُراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «الهجرة إلى الحبشة» خطوة بخطوة.\n\nجماعة من الصحابة هاجروا للحبشة — أرض ملك عادل في الرواية.\n\nالعدد والمرات فيه خلاف؛ بنقول المشهور من غير جزم بكل رقم.\n\nالقرآن هنا حاجز أمان: آيات من النحل (16:41، 16:42) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (النجاشي، عثمان بن عفان رضي الله عنه، جعفر بن أبي طالب رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الهجرة حفظ للدعوة.\n\nدرس عملي ممكن نطلع بيه:\n\n• الهجرة عند الحاجة\n\n• العدل بين الملوك\n\n• ضبط الأعداد\n\nفي الترتيب: الهجرتان تُراجع. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "الهجرتان إلى الحبشة تواريخهما تُراجع.",
+        "egyptian_ar": "الهجرتان تُراجع."
+      },
+      "personalities": [
+        "النجاشي",
+        "عثمان بن عفان رضي الله عنه",
+        "جعفر بن أبي طالب رضي الله عنه"
+      ],
+      "quran_refs": [
+        "16:41",
+        "16:42"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الهجرة وسيلة لحفظ الدعوة حين ضاق المجال.",
+        "egyptian_ar": "الهجرة حفظ للدعوة."
+      },
+      "lessons_ar": [
+        "الهجرة عند الحاجة",
+        "العدل بين الملوك",
+        "ضبط الأعداد"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hardship_boycott:ch:03",
+      "period_id": "hardship_boycott",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "مقاطعة بني هاشم",
+      "title_en": "Boycott of Banu Hashim",
+      "narrative": {
+        "classical_ar": "بيعة الأخنس ومقاطعة الشعب لبني هاشم في شعب أبي طالب؛ السيرة تذكر الجوع والصبر حتى فك الحصار.\n\nيُعرض فصل «مقاطعة بني هاشم» استنادًا إلى آيات قرآنية من مثل 85:7، 85:8 في البروج، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالمقاطعة اجتماعية وسياسية ضد الدعوة.\n\nعبر تعليمية مقترحة: الصبر الجماعي؛ نصرة العشيرة؛ فرج الله.\n\nترتيب وتأريخ: مدة الحصار اختلاف؛ لا جزم بثلاث سنوات دون مصدر معتمد عند المراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «مقاطعة بني هاشم» خطوة بخطوة.\n\nقريش حاصرت بني هاشم في شعب أبي طالب — جوع وشدة.\n\nالنبي ﷺ وصحبه صبروا.\n\nانتهاء المقاطعة من السيرة برواية موثوقة عند المراجعة.\n\nالقرآن هنا حاجز أمان: آيات من البروج (85:7، 85:8) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (أبو طالب، محمد ﷺ، خديجة رضي الله عنها) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: حصار اجتماعي.\n\nدرس عملي ممكن نطلع بيه:\n\n• الصبر الجماعي\n\n• نصرة العشيرة\n\n• فرج الله\n\nفي الترتيب: مدة الحصار خلافية. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "مدة الحصار اختلاف؛ لا جزم بثلاث سنوات دون مصدر معتمد عند المراجع.",
+        "egyptian_ar": "مدة الحصار خلافية."
+      },
+      "personalities": [
+        "أبو طالب",
+        "محمد ﷺ",
+        "خديجة رضي الله عنها"
+      ],
+      "quran_refs": [
+        "85:7",
+        "85:8"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "المقاطعة اجتماعية وسياسية ضد الدعوة.",
+        "egyptian_ar": "حصار اجتماعي."
+      },
+      "lessons_ar": [
+        "الصبر الجماعي",
+        "نصرة العشيرة",
+        "فرج الله"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "isra_miraj:ch:01",
+      "period_id": "isra_miraj",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الإسراء في سورة الإسراء",
+      "title_en": "The Isra in Surat al-Isra",
+      "narrative": {
+        "classical_ar": "يقرر القرآن أن الله أسرى بعبده ليلًا من المسجد الحرام إلى المسجد الأقصى الذي باركنا حوله، لنريه من آياتنا. هذا ثابت بالنص القرآني ولا يُختلف في أصل الرحلة الليلية إلى بيت المقدس.\n\nيُعرض فصل «الإسراء في سورة الإسراء» استنادًا إلى آيات قرآنية من مثل 17:1 في الإسراء، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالمسجد الأقصى له مكانة في الإسلام؛ الإسراء يربط مكة بالقدس في قصة إيمانية.\n\nعبر تعليمية مقترحة: القرآن أصل الثابت؛ عظمة الله في الإسراء؛ عدم الجزم بزمن فيه خلاف.\n\nترتيب وتأريخ: زمن الإسراء والمعراج بين العلماء فيه خلاف (قبل الهجرة أو بعدها بفترة)؛ لا يُجزم هنا بتاريخ واحد.\n\nمرجع قرآني: 17:1 في الإسراء.",
+        "egyptian_ar": "خلينا نمشي في فصل «الإسراء في سورة الإسراء» خطوة بخطوة.\n\nأقوى أساس للإسراء هو القرآن.\n\nربنا سبحانه قال إنه أسرى بعبده ليلًا من المسجد الحرام للمسجد الأقصى، عشان يريه آيات من قدرته.\n\nده معنى ثابت في الآية — مش قصة درامية بنختلقها.\n\nيعني الطالب يبدأ من النص القرآني قبل تفاصيل السيرة.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم.\n\nالطبقة المصرية هنا أوسع من الخلاصة الفصحى: بتربط المعنى بحياة الطالب من غير اختراع مشاهد أو حوارات."
+      },
+      "chronology_notes": {
+        "classical_ar": "زمن الإسراء والمعراج بين العلماء فيه خلاف (قبل الهجرة أو بعدها بفترة)؛ لا يُجزم هنا بتاريخ واحد.",
+        "egyptian_ar": "السنة أو الشهر فيه خلاف مشهور؛ المراجع يحددوا المعتمد."
+      },
+      "personalities": [
+        "النبي محمد ﷺ",
+        "جبريل عليه السلام (في روايات السفر — مراجعة)"
+      ],
+      "quran_refs": [
+        "17:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "المسجد الأقصى له مكانة في الإسلام؛ الإسراء يربط مكة بالقدس في قصة إيمانية.",
+        "egyptian_ar": "الربط بين الحرم والأقصى جزء من المعنى الإيماني للرحلة."
+      },
+      "lessons_ar": [
+        "القرآن أصل الثابت",
+        "عظمة الله في الإسراء",
+        "عدم الجزم بزمن فيه خلاف"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "isra_miraj:ch:02",
+      "period_id": "isra_miraj",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "إلى الأقصى والصلاة مع الأنبياء",
+      "title_en": "To al-Aqsa and prayer with prophets",
+      "narrative": {
+        "classical_ar": "تذكر روايات السيرة والصحيح أن النبي ﷺ قدّم إلى بيت المقدس فصلى بهم إمامًا، وهو تقليد لخطابه الوحدة تحت رب واحد. تفاصيل الوقت والوصف تُنقل بدرجات يضبطها المراجع.\n\nيُعرض فصل «إلى الأقصى والصلاة مع الأنبياء» استنادًا إلى آيات قرآنية من مثل 17:1، 4:163 في الإسراء، النساء، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nبيت المقدس معقل الرسالات السابقة؛ اقتران الإسراء به يوضح استمرار الرسالة.\n\nعبر تعليمية مقترحة: وحدة الدين؛ قيادة الأنبياء بالتوحيد؛ ضبط الرواة.\n\nترتيب وتأريخ: مسألة الإسراء جسديًا فوق المعتاد من أصول العقيدة عند أهل السنة؛ التفصيل يُدرَّس بضبط.\n\nمرجع قرآني: 17:1، 4:163 في الإسراء، النساء.",
+        "egyptian_ar": "خلينا نمشي في فصل «إلى الأقصى والصلاة مع الأنبياء» خطوة بخطوة.\n\nالسيرة بتكمل الصورة بعد القرآن.\n\nفي الروايات المشهورة: وصل الأقصى وصلى إمامًا يقتدى به الأنبياء — معنى الوحدة والرسالة واحدة.\n\nمش هنرسم مشاهد وصفية اتخيلناها؛ بنقول المعنى المأخوذ من السنة المعتمدة.\n\nأي وصف دقيق يختلف باختلاف الرواة يُترك للمراجعة.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم.\n\nالطبقة المصرية هنا أوسع من الخلاصة الفصحى: بتربط المعنى بحياة الطالب من غير اختراع مشاهد أو حوارات."
+      },
+      "chronology_notes": {
+        "classical_ar": "مسألة الإسراء جسديًا فوق المعتاد من أصول العقيدة عند أهل السنة؛ التفصيل يُدرَّس بضبط.",
+        "egyptian_ar": "الإطار العقدي للإسراء يُحفظ؛ التفاصيل الدقيقة للعلماء."
+      },
+      "personalities": [
+        "النبي محمد ﷺ",
+        "أنبياء في الإسراء (أسماؤهم في روايات — مراجعة)"
+      ],
+      "quran_refs": [
+        "17:1",
+        "4:163"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "بيت المقدس معقل الرسالات السابقة؛ اقتران الإسراء به يوضح استمرار الرسالة.",
+        "egyptian_ar": "الأقصى جزء من قصة الرسالات المتصلة."
+      },
+      "lessons_ar": [
+        "وحدة الدين",
+        "قيادة الأنبياء بالتوحيد",
+        "ضبط الرواة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "isra_miraj:ch:03",
+      "period_id": "isra_miraj",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "المعراج والصلاة ودرجات اليقين",
+      "title_en": "Mi'raj, salah, and certainty grades",
+      "narrative": {
+        "classical_ar": "المعراج إلى السماوات وتلقي فرض الصلاة من روايات السنة المعتمدة؛ العلماء ينبهون إلى ضرورة التفريق بين ما ثبت بقوة وما فيه اختلاف في التفصيل. فرض الصلاة أثره باقٍ في أمة الإسلام.\n\nيُعرض فصل «المعراج والصلاة ودرجات اليقين» استنادًا إلى آيات قرآنية من مثل 53:13، 53:18، 17:1 في النجم، الإسراء، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nترسيخ الصلاة المفروضة بعد المعراج نقطة تحول عبادية في الإسلام.\n\nعبر تعليمية مقترحة: الصلاة عطاء من فوق؛ درجات اليقين في السنة؛ لا نبالغ في الوصف.\n\nترتيب وتأريخ: بعض تفاصيل وصف السموات أو عدد الصلوات الأولى في روايات مختلفة؛ المراجع يثبتون المتفق عليه.\n\nمرجع قرآني: 53:13، 53:18، 17:1 في النجم، الإسراء.",
+        "egyptian_ar": "خلينا نمشي في فصل «المعراج والصلاة ودرجات اليقين» خطوة بخطوة.\n\nالجزء التاني من القصة في السيرة: المعراج للسماوات.\n\nالروايات المشهورة فيها تلقي فرض الصلوات — وده أثر محسوس في حياة كل مسلم اليوم.\n\nبنقول: المعنى من السنة المعتمدة، والتفاصيل اللي العلماء قالوا عليها خلاف أو ضعف ما نعلّمهاش قطعي.\n\nالعبرة: ربط العبودية بالصلاة بعد عظمة المعراج.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم.\n\nالطبقة المصرية هنا أوسع من الخلاصة الفصحى: بتربط المعنى بحياة الطالب من غير اختراع مشاهد أو حوارات."
+      },
+      "chronology_notes": {
+        "classical_ar": "بعض تفاصيل وصف السموات أو عدد الصلوات الأولى في روايات مختلفة؛ المراجع يثبتون المتفق عليه.",
+        "egyptian_ar": "عدد الصلوات الأولى وتفاصيل الرؤى: خلاف أو اختلاف روايات."
+      },
+      "personalities": [
+        "النبي محمد ﷺ",
+        "جبريل عليه السلام",
+        "موسى عليه السلام (في رواية الصلاة — مراجعة)"
+      ],
+      "quran_refs": [
+        "53:13",
+        "53:18",
+        "17:1"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "ترسيخ الصلاة المفروضة بعد المعراج نقطة تحول عبادية في الإسلام.",
+        "egyptian_ar": "الصلاة خرجت من تجربة إيمانية عظيمة — مش مجرد عادة."
+      },
+      "lessons_ar": [
+        "الصلاة عطاء من فوق",
+        "درجات اليقين في السنة",
+        "لا نبالغ في الوصف"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hijrah:ch:01",
+      "period_id": "hijrah",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "البيعتان واستعداد المدينة",
+      "title_en": "The two pledges and Madinah prepares",
+      "narrative": {
+        "classical_ar": "تذكر السيرة بيعتي العقبة مع وفود يثرب وتعهّدهم بنصرة الإسلام؛ هذا مهد الهجرة الجماعية. أسماء الوفود وترتيب اللقاءات يُثبت عند المراجعة من الصحيح.\n\nيُعرض فصل «البيعتان واستعداد المدينة» استنادًا إلى آيات قرآنية من مثل 9:100، 8:72 في التوبة، الأنفال، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nيثرب كانت ملاذًا بعد ضيق مكة؛ الاستعداد السياسي والقبلي أتاح الهجرة.\n\nعبر تعليمية مقترحة: النصرة بالعهد؛ التخطيط للهجرة؛ ضبط الأسماء.\n\nترتيب وتأريخ: سنة البيعتين قبل الهجرة محل اجتهاد؛ لا جزم بسنة واحدة دون مصدر معتمد عند المراجع.\n\nمرجع قرآني: 9:100، 8:72 في التوبة، الأنفال.",
+        "egyptian_ar": "خلينا نمشي في فصل «البيعتان واستعداد المدينة» خطوة بخطوة.\n\nقبل الخروج من مكة، الأنصار دخلوا الصورة.\n\nالبيعة في العقبة — الأولى والثانية في الرواية — كانت تعاهد على الإسلام والنصرة.\n\nده مش فيلم أبطال؛ ده إطار السيرة ليه النبي ﷺ وجّه وجهه للمدينة.\n\nأسماء وأعداد الوفود نسيبها للمصادر المعتمدة وقت المراجعة.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "سنة البيعتين قبل الهجرة محل اجتهاد؛ لا جزم بسنة واحدة دون مصدر معتمد عند المراجع.",
+        "egyptian_ar": "توقيت البيعتين يُراجع."
+      },
+      "personalities": [
+        "الأنصار",
+        "النبي محمد ﷺ",
+        "مصعب بن عمير رضي الله عنه"
+      ],
+      "quran_refs": [
+        "9:100",
+        "8:72"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "يثرب كانت ملاذًا بعد ضيق مكة؛ الاستعداد السياسي والقبلي أتاح الهجرة.",
+        "egyptian_ar": "المدينة كانت محتاجة للدعوة والنبي ﷺ محتاج للملاذ."
+      },
+      "lessons_ar": [
+        "النصرة بالعهد",
+        "التخطيط للهجرة",
+        "ضبط الأسماء"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hijrah:ch:02",
+      "period_id": "hijrah",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "خروج مكة وغار ثور",
+      "title_en": "Leaving Makkah and the cave",
+      "narrative": {
+        "classical_ar": "لما تحرّكت قريش لمنعه، خرج النبي ﷺ مع أبي بكر الصديق رضي الله عنه اتجاه المدينة، ولجآ إلى غار ثور كما في السيرة، مع أثر المطاردة وتأخر الطلائع دون اختراع حوار.\n\nيُعرض فصل «خروج مكة وغار ثور» استنادًا إلى آيات قرآنية من مثل 9:40 في التوبة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالهجرة شرع حين ضاق المجال على الدعوة في مكة.\n\nعبر تعليمية مقترحة: التوكل؛ المؤازرة بين الصحابة؛ لا اختراع مشاهد.\n\nترتيب وتأريخ: يوم الاثنين أو غيره من أيام الخروج فيه اختلاف يسير في المصادر؛ التاريخ الهجري للهجرة معروف عند العلماء مع تفاصيل يومية للمراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «خروج مكة وغار ثور» خطوة بخطوة.\n\nالهجرة مش مشهد أكشن؛ قصة ثقة وثبات.\n\nخرج النبي ﷺ مع الصديق، والعدو كان وراهم.\n\nالغار مشهور في السيرة كملجأ وقت اللحظة الحرجة.\n\nبنقول المعنى: توكل، لطف الله، صبر الصاحبين — من غير حوارات متخيلة بين المطارد والمختبئ.\n\nالقرآن هنا حاجز أمان: آيات من التوبة (9:40) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو بكر الصديق رضي الله عنه، علي بن أبي طالب رضي الله عنه، أسماء بنت أبي بكر رضي الله عنها) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: لما مفيش أمان للدعوة، الهجرة كانت حكمة.\n\nدرس عملي ممكن نطلع بيه:\n\n• التوكل\n\n• المؤازرة بين الصحابة\n\n• لا اختراع مشاهد\n\nفي الترتيب: يوم الخروج الدقيق يُراجع؛ سنة الهجرة أصل التقويم. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "يوم الاثنين أو غيره من أيام الخروج فيه اختلاف يسير في المصادر؛ التاريخ الهجري للهجرة معروف عند العلماء مع تفاصيل يومية للمراجع.",
+        "egyptian_ar": "يوم الخروج الدقيق يُراجع؛ سنة الهجرة أصل التقويم."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو بكر الصديق رضي الله عنه",
+        "علي بن أبي طالب رضي الله عنه",
+        "أسماء بنت أبي بكر رضي الله عنها"
+      ],
+      "quran_refs": [
+        "9:40"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الهجرة شرع حين ضاق المجال على الدعوة في مكة.",
+        "egyptian_ar": "لما مفيش أمان للدعوة، الهجرة كانت حكمة."
+      },
+      "lessons_ar": [
+        "التوكل",
+        "المؤازرة بين الصحابة",
+        "لا اختراع مشاهد"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "hijrah:ch:03",
+      "period_id": "hijrah",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "القدوم إلى يثرب",
+      "title_en": "Arrival in Yathrib",
+      "narrative": {
+        "classical_ar": "وصل النبي ﷺ إلى المدينة فاستقبله الأنصار؛ بنى المسجد وبدأت مرحلة الدولة الجديدة. قصص المباركة والترحيب في السيرة تُروى بمعنى الفرح والاستقبال دون تمثيل كلمات مفتعلة.\n\nيُعرض فصل «القدوم إلى يثرب» استنادًا إلى آيات قرآنية من مثل 9:128، 24:36 في التوبة، النور، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالمهاجرة الأولى من الحبشة سبقت؛ هذه هجرة النبي ﷺ أساس تقويم الأمة.\n\nعبر تعليمية مقترحة: فرح الأنصار بالدعوة؛ بداية مرحلة جديدة؛ احترام النقل.\n\nترتيب وتأريخ: ربما وصل في ربيع الأول على المعتمد عند كثير من العلماء؛ يُثبت بالمراجعة.",
+        "egyptian_ar": "خلينا نمشي في فصل «القدوم إلى يثرب» خطوة بخطوة.\n\nالوصول للمدينة كان بداية فصل جديد.\n\nالأنصار استقبلوا النبي ﷺ بالفرح — المعنى مشهور في السيرة.\n\nمن هنا بدأت بناء المسجد وتنظيم الحياة الجديدة.\n\nمش هنلعب أدوار في «أغاني الترحيب»؛ العبرة في بناء الأمة.\n\nالقرآن هنا حاجز أمان: آيات من التوبة، النور (9:128، 24:36) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (الأنصار، محمد ﷺ، بلال رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الهجرة فتحت باب عهد المدينة.\n\nدرس عملي ممكن نطلع بيه:\n\n• فرح الأنصار بالدعوة\n\n• بداية مرحلة جديدة\n\n• احترام النقل\n\nفي الترتيب: شهر الوصول يُراجع من التواريخ الهجرية. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "ربما وصل في ربيع الأول على المعتمد عند كثير من العلماء؛ يُثبت بالمراجعة.",
+        "egyptian_ar": "شهر الوصول يُراجع من التواريخ الهجرية."
+      },
+      "personalities": [
+        "الأنصار",
+        "محمد ﷺ",
+        "بلال رضي الله عنه"
+      ],
+      "quran_refs": [
+        "9:128",
+        "24:36"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "المهاجرة الأولى من الحبشة سبقت؛ هذه هجرة النبي ﷺ أساس تقويم الأمة.",
+        "egyptian_ar": "الهجرة فتحت باب عهد المدينة."
+      },
+      "lessons_ar": [
+        "فرح الأنصار بالدعوة",
+        "بداية مرحلة جديدة",
+        "احترام النقل"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "madinah_community:ch:01",
+      "period_id": "madinah_community",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "بناء المسجد وتنظيم الجماعة",
+      "title_en": "Building the mosque and organizing the community",
+      "narrative": {
+        "classical_ar": "أول عمل معروف في المدينة بناء مسجد يجمع المسلمين للصلاة والتعليم والتشاور، كما في السيرة. بعض روايات مشاركة الأنصار في البناء تُذكر بمعنى التضامن لا كمسرحية.\n\nيُعرض فصل «بناء المسجد وتنظيم الجماعة» استنادًا إلى آيات قرآنية من مثل 24:36، 24:37 في النور، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nيثرب كانت فيها قبائل ومؤسسات يهودية؛ المسجد أعطى للمسلمين مركزًا موحدًا.\n\nعبر تعليمية مقترحة: البناء المشترك؛ المسجد مركز الأمة؛ السيرة لا خيال.\n\nترتيب وتأريخ: موقع القبلة قبل تحويلها إلى بيت المقدس ثم الكعبة جزء من الفترة التالية في السيرة.",
+        "egyptian_ar": "خلينا نمشي في فصل «بناء المسجد وتنظيم الجماعة» خطوة بخطوة.\n\nأول خطوة في المدينة: مسجد.\n\nمكان للصلاة، للتعليم، وللقاءات تنظيم الدعوة.\n\nالسيرة بتذكر مشاركة المهاجرين والأنصار في البناء — معنى التعاون مش مشهد درامي.\n\nوده بيورّي الطالب إن الدعوة فيها بنية اجتماعية مش مجرد كلام.\n\nالقرآن هنا حاجز أمان: آيات من النور (24:36، 24:37) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، الأنصار، المهاجرون) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: المدينة مجتمع متنوع؛ المسجد كان نقطة تجمع المسلمين.\n\nدرس عملي ممكن نطلع بيه:\n\n• البناء المشترك\n\n• المسجد مركز الأمة\n\n• السيرة لا خيال\n\nفي الترتيب: مسألة القبلة ترتبط بأحداث لاحقة؛ هنا تركيز على المسجد كمركز. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "موقع القبلة قبل تحويلها إلى بيت المقدس ثم الكعبة جزء من الفترة التالية في السيرة.",
+        "egyptian_ar": "مسألة القبلة ترتبط بأحداث لاحقة؛ هنا تركيز على المسجد كمركز."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "الأنصار",
+        "المهاجرون"
+      ],
+      "quran_refs": [
+        "24:36",
+        "24:37"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "يثرب كانت فيها قبائل ومؤسسات يهودية؛ المسجد أعطى للمسلمين مركزًا موحدًا.",
+        "egyptian_ar": "المدينة مجتمع متنوع؛ المسجد كان نقطة تجمع المسلمين."
+      },
+      "lessons_ar": [
+        "البناء المشترك",
+        "المسجد مركز الأمة",
+        "السيرة لا خيال"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "madinah_community:ch:02",
+      "period_id": "madinah_community",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "المؤاخاة بين المهاجرين والأنصار",
+      "title_en": "Brotherhood between Muhajirun and Ansar",
+      "narrative": {
+        "classical_ar": "أخّى النبي ﷺ بين المهاجرين والأنصار كما في السيرة في صورة تكافل اقتصادي واجتماعي؛ نقل أزواج الأخوة محل اختلاف يُعرض بإحاطة.\n\nيُعرض فصل «المؤاخاة بين المهاجرين والأنصار» استنادًا إلى آيات قرآنية من مثل 59:9، 9:117 في الحشر، التوبة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالهجرة تترك أثريًا ماليًا؛ المؤاخاة جزء من حل إسلامي للتكافل.\n\nعبر تعليمية مقترحة: الإيثار؛ أخوة الإيمان؛ عدم الجزم بكل زوج أخوة.\n\nترتيب وتأريخ: زمن المؤاخاة بعد قدوم المدينة مباشرة في الرواية المشهورة.\n\nمرجع قرآني: 59:9، 9:117 في الحشر، التوبة.",
+        "egyptian_ar": "خلينا نمشي في فصل «المؤاخاة بين المهاجرين والأنصار» خطوة بخطوة.\n\nالمؤاخاة كانت خطوة عظيمة: المهاجر فقد بيته وماله، والأنصار شاركوا.\n\nالسيرة تذكر إخاء رسمي بينهم — مش مجرد شعور.\n\nبعض أسماء الأزواج في الروايات مختلفة؛ المراجع يثبتهم.\n\nالعبرة: الإيثار وبناء أخوة إيمانية فوق القبلية.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "زمن المؤاخاة بعد قدوم المدينة مباشرة في الرواية المشهورة.",
+        "egyptian_ar": "مرتبطة بأيام الوصول الأولى تقريبًا."
+      },
+      "personalities": [
+        "المهاجرون",
+        "الأنصار",
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "59:9",
+        "9:117"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الهجرة تترك أثريًا ماليًا؛ المؤاخاة جزء من حل إسلامي للتكافل.",
+        "egyptian_ar": "المجتمع الجديد محتاج تكافل حقيقي."
+      },
+      "lessons_ar": [
+        "الإيثار",
+        "أخوة الإيمان",
+        "عدم الجزم بكل زوج أخوة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "madinah_community:ch:03",
+      "period_id": "madinah_community",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الصحيفة والتعايش في المدينة",
+      "title_en": "The charter and coexistence in Madinah",
+      "narrative": {
+        "classical_ar": "تُذكر صحيفة المدينة أو مواثيق تنظيم العلاقات بين المسلمين وبينهم وبين يهود المدينة في روايات السيرة؛ لا يُنقل هنا نص كامل للصحيفة دون تثبيت طبعة معتمدة عند المراجع.\n\nيُعرض فصل «الصحيفة والتعايش في المدينة» استنادًا إلى آيات قرآنية من مثل 2:256، 60:8 في البقرة، الممتحنة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالمدينة مجتمع متعدد؛ التنظيم الشرعي مقدم على صراعات لاحقة ذُكرت في السورة والسيرة.\n\nعبر تعليمية مقترحة: العدل في العهود؛ لا اختراع نصوص؛ التاريخ مركب.\n\nترتيب وتأريخ: نص الصحيفة ومدى استقرار ترتيبات يهود المدينة يُدرَّس تاريخيًا مع خلاف في التفصيل.",
+        "egyptian_ar": "خلينا نمشي في فصل «الصحيفة والتعايش في المدينة» خطوة بخطوة.\n\nفي المدينة لازم يكون في تنظيم للتعايش.\n\nالسيرة بتتكلم عن صحيفة أو مواثيق بين المسلمين وغيرهم.\n\nإحنا مش هنكتب بنود متخيلة؛ بنقول: كان في اتفاق تنظيمي يثبته المراجع من المصادر.\n\nالعبرة: الدعوة دولة عقد وعدل مش فوضى.\n\nالقرآن هنا حاجز أمان: آيات من البقرة، الممتحنة (2:256، 60:8) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، يهود المدينة، عبد الله بن أبي بن سلول (في سياق سياسي — مراجعة)) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: التعايش له قواعد قبل المعارك اللي جت بعدين.\n\nدرس عملي ممكن نطلع بيه:\n\n• العدل في العهود\n\n• لا اختراع نصوص\n\n• التاريخ مركب\n\nفي الترتيب: تفاصيل المواثيق والنزاعات لاحقًا محتاجة مراجعة. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "نص الصحيفة ومدى استقرار ترتيبات يهود المدينة يُدرَّس تاريخيًا مع خلاف في التفصيل.",
+        "egyptian_ar": "تفاصيل المواثيق والنزاعات لاحقًا محتاجة مراجعة."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "يهود المدينة",
+        "عبد الله بن أبي بن سلول (في سياق سياسي — مراجعة)"
+      ],
+      "quran_refs": [
+        "2:256",
+        "60:8"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "المدينة مجتمع متعدد؛ التنظيم الشرعي مقدم على صراعات لاحقة ذُكرت في السورة والسيرة.",
+        "egyptian_ar": "التعايش له قواعد قبل المعارك اللي جت بعدين."
+      },
+      "lessons_ar": [
+        "العدل في العهود",
+        "لا اختراع نصوص",
+        "التاريخ مركب"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "major_expeditions:ch:01",
+      "period_id": "major_expeditions",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "غزوة بدر",
+      "title_en": "Battle of Badr",
+      "narrative": {
+        "classical_ar": "في بدر التقى المسلمون بجيش قريش في أول مواجهة كبرى؛ القرآن يذكر بدرًا في سور عدة كيوم الفرقان. أعداد القتلى والأسرى تختلف في الروايات فلا يُجزم بعدد دون مراجعة.\n\nيُعرض فصل «غزوة بدر» استنادًا إلى آيات قرآنية من مثل 3:123، 8:9، 8:41 في آل عمران، الأنفال، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nهدف قريش استرداد تجارتها وردع المسلمين؛ بدر غيّر موازين القوة في الجزيرة.\n\nعبر تعليمية مقترحة: التوكل في القلة؛ القرآن يوثق؛ ضبط الأعداد.\n\nترتيب وتأريخ: بدر في رمضان السنة الثانية هجريًا عند الجمهور؛ التفاصيل اليومية للمراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «غزوة بدر» خطوة بخطوة.\n\nبدر أول انتصار كبير للمسلمين.\n\nقرآن كريم ذكر بدر كيوم فارق — يوم الله فرق بين الحق والباطل.\n\nالسيرة فيها تفاصيل القتال والأسرى — من غير ما نزوّد أرقام قطعية لو العلماء اختلفوا.\n\nالعبرة: نصر رغم القلة، وثقة بوعد الله.\n\nالقرآن هنا حاجز أمان: آيات من آل عمران، الأنفال (3:123، 8:9، 8:41) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو بكر الصديق، عمر بن الخطاب، أبو جهل) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: بدر كان ردًا على محاولات قريش إجهاض الدعوة.\n\nدرس عملي ممكن نطلع بيه:\n\n• التوكل في القلة\n\n• القرآن يوثق\n\n• ضبط الأعداد\n\nفي الترتيب: السنة الثانية هجريًا عند المعظم. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "بدر في رمضان السنة الثانية هجريًا عند الجمهور؛ التفاصيل اليومية للمراجع.",
+        "egyptian_ar": "السنة الثانية هجريًا عند المعظم."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو بكر الصديق",
+        "عمر بن الخطاب",
+        "أبو جهل"
+      ],
+      "quran_refs": [
+        "3:123",
+        "8:9",
+        "8:41"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "هدف قريش استرداد تجارتها وردع المسلمين؛ بدر غيّر موازين القوة في الجزيرة.",
+        "egyptian_ar": "بدر كان ردًا على محاولات قريش إجهاض الدعوة."
+      },
+      "lessons_ar": [
+        "التوكل في القلة",
+        "القرآن يوثق",
+        "ضبط الأعداد"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "major_expeditions:ch:02",
+      "period_id": "major_expeditions",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "أحد ودروس الابتلاء",
+      "title_en": "Uhud and lessons in trial",
+      "narrative": {
+        "classical_ar": "في أحد انتصر المسلمون مبدئيًا ثم انقلبت الموازين عند مخالفة أمر الرمّاة كما في السيرة؛ القرآن في آل عمران يذكر أحد ودروس الصبر والطاعة.\n\nيُعرض فصل «أحد ودروس الابتلاء» استنادًا إلى آيات قرآنية من مثل 3:121، 3:152، 3:153 في آل عمران، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nقريش انتقمت من هزيمة بدر؛ أحد اختبار لثبات المؤمنين.\n\nعبر تعليمية مقترحة: الطاعة في الجهاد؛ الصبر عند المصيبة؛ لا مبالغة في الوصف.\n\nترتيب وتأريخ: أحد في شوال السنة الثالثة هجريًا عند الجمهور.",
+        "egyptian_ar": "خلينا نمشي في فصل «أحد ودروس الابتلاء» خطوة بخطوة.\n\nأحد درس مؤلم ومهم.\n\nبدأت المعركة لصالح المسلمين، وبعد خروج الرمّاة عن موضعهم حصل انقلاب.\n\nالقرآن في سورة آل عمران بيذكر أحد ويعلّم الصبر والطاعة.\n\nمش هنصوّر مشاهد دم؛ بنقول المعنى: الانتصار يحتاج انضباط.\n\nالقرآن هنا حاجز أمان: آيات من آل عمران (3:121، 3:152، 3:153) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، حمزة بن عبد المطلب رضي الله عنه، خالد بن الوليد (قبل إسلامه)) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: المعاركة جزء من صراع طويل مع مكة.\n\nدرس عملي ممكن نطلع بيه:\n\n• الطاعة في الجهاد\n\n• الصبر عند المصيبة\n\n• لا مبالغة في الوصف\n\nفي الترتيب: السنة الثالثة عند العلماء. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "أحد في شوال السنة الثالثة هجريًا عند الجمهور.",
+        "egyptian_ar": "السنة الثالثة عند العلماء."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "حمزة بن عبد المطلب رضي الله عنه",
+        "خالد بن الوليد (قبل إسلامه)"
+      ],
+      "quran_refs": [
+        "3:121",
+        "3:152",
+        "3:153"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "قريش انتقمت من هزيمة بدر؛ أحد اختبار لثبات المؤمنين.",
+        "egyptian_ar": "المعاركة جزء من صراع طويل مع مكة."
+      },
+      "lessons_ar": [
+        "الطاعة في الجهاد",
+        "الصبر عند المصيبة",
+        "لا مبالغة في الوصف"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "major_expeditions:ch:03",
+      "period_id": "major_expeditions",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الخندق والأحزاب",
+      "title_en": "The Trench and the Confederates",
+      "narrative": {
+        "classical_ar": "حين تحالفت قريش وقبائل على حصار المدينة، حفر المسلمون الخندق باقتراح سلمان رضي الله عنه؛ القرآن في الأحزاب يذكر غزوة الأحزاب وبيان فرج الله.\n\nيُعرض فصل «الخندق والأحزاب» استنادًا إلى آيات قرآنية من مثل 33:9، 33:10، 33:22 في الأحزاب، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nتحالف القبائل واليهود يهدد بقاء الدولة المدنية.\n\nعبر تعليمية مقترحة: الحكمة في الحرب؛ الصبر عند الخوف؛ فرج الله.\n\nترتيب وتأريخ: غزوة الخندق في شوال أو ذي القعدة السنة الخامسة هجريًا باختلاف يسير.",
+        "egyptian_ar": "خلينا نمشي في فصل «الخندق والأحزاب» خطوة بخطوة.\n\nالحصار كان ضخم: أحزاب حول المدينة.\n\nحفر الخندق فكرة جديدة على المسلمين — مشهورة بسلمان الفارسي في السيرة.\n\nالقرآن في سورة الأحزاب بيوثق الفزع ثم نصر الله.\n\nالعبرة: الحكمة في الدفاع وصبر الأمة.\n\nالقرآن هنا حاجز أمان: آيات من الأحزاب (33:9، 33:10، 33:22) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، سلمان الفارسي رضي الله عنه، كعب بن الأشرف (في سياق الخيانة — مراجعة)) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الخندق درس في الدفاع الجماعي.\n\nدرس عملي ممكن نطلع بيه:\n\n• الحكمة في الحرب\n\n• الصبر عند الخوف\n\n• فرج الله\n\nفي الترتيب: توقيت السنة الخامسة تقريبًا. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "غزوة الخندق في شوال أو ذي القعدة السنة الخامسة هجريًا باختلاف يسير.",
+        "egyptian_ar": "توقيت السنة الخامسة تقريبًا."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "سلمان الفارسي رضي الله عنه",
+        "كعب بن الأشرف (في سياق الخيانة — مراجعة)"
+      ],
+      "quran_refs": [
+        "33:9",
+        "33:10",
+        "33:22"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "تحالف القبائل واليهود يهدد بقاء الدولة المدنية.",
+        "egyptian_ar": "الخندق درس في الدفاع الجماعي."
+      },
+      "lessons_ar": [
+        "الحكمة في الحرب",
+        "الصبر عند الخوف",
+        "فرج الله"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "treaties_openings:ch:01",
+      "period_id": "treaties_openings",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "صلح الحديبية",
+      "title_en": "Treaty of Hudaybiyyah",
+      "narrative": {
+        "classical_ar": "خرج النبي ﷺ ناويًا العمرة فواجهت قريش وانتهت إلى صلح الحديبية؛ القرآن سماها فتحًا مبينًا. بنود الصلح تُسترجع من المصادر لا تُختلق.\n\nيُعرض فصل «صلح الحديبية» استنادًا إلى آيات قرآنية من مثل 48:1، 48:2، 48:27 في الفتح، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالصلح مهد لانتشار الإسلام ودخول الناس في دين الله أفواجًا كما ذكر القرآن.\n\nعبر تعليمية مقترحة: الحكمة في العهود؛ الفتح ليس دائمًا قتالًا؛ تثبيت النصوص.\n\nترتيب وتأريخ: الحديبية في ذي القعدة السنة السادسة هجريًا عند الجمهور.\n\nمرجع قرآني: 48:1، 48:2، 48:27 في الفتح.",
+        "egyptian_ar": "خلينا نمشي في فصل «صلح الحديبية» خطوة بخطوة.\n\nصلح الحديبية حدث كبير.\n\nالنبي ﷺ خرج مع الصحابة للعمرة، والنهاية كانت معاهدة.\n\nالقرآن قال: إنا فتحنا لك فتحًا مبينًا — وده بيربط الصلح بالفتح المعنوي.\n\nبنود الصلح نفسها لازم تتثبت من كتب السيرة والحديث عند المراجع؛ مش هنحفظها هنا حرفيًا بلا مصدر.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "الحديبية في ذي القعدة السنة السادسة هجريًا عند الجمهور.",
+        "egyptian_ar": "السنة السادسة هجريًا."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "عثمان بن عفان رضي الله عنه",
+        "سهيل بن عمرو"
+      ],
+      "quran_refs": [
+        "48:1",
+        "48:2",
+        "48:27"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الصلح مهد لانتشار الإسلام ودخول الناس في دين الله أفواجًا كما ذكر القرآن.",
+        "egyptian_ar": "الهدنة أعطت الدعوة فرصة انتشار."
+      },
+      "lessons_ar": [
+        "الحكمة في العهود",
+        "الفتح ليس دائمًا قتالًا",
+        "تثبيت النصوص"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "treaties_openings:ch:02",
+      "period_id": "treaties_openings",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "خيبر وما بعد الحديبية",
+      "title_en": "Khaybar and after Hudaybiyyah",
+      "narrative": {
+        "classical_ar": "بعد الصلح تتابعت فتحات؛ منها خيبر كما في السيرة في سياق أمن المدينة وحقوق الطرق. تفاصيل المعارك وأعداد الغنائم محل مراجعة.\n\nيُعرض فصل «خيبر وما بعد الحديبية» استنادًا إلى آيات قرآنية من مثل 48:29 في الفتح، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالتحالفات اليهودية كانت عنصر تهديد سابقًا؛ فتح خيبر جزء من تأمين المدينة.\n\nعبر تعليمية مقترحة: استمرار الدعوة بعد السلم؛ ضبط الغزوات؛ لا جزم بغنيمة.\n\nترتيب وتأريخ: خيبر في السنة السابعة هجريًا عند الجمهور تقريبًا.",
+        "egyptian_ar": "خلينا نمشي في فصل «خيبر وما بعد الحديبية» خطوة بخطوة.\n\nبعد الهدنة الدعوة تحركت.\n\nخيبر من الفتحات المشهورة في السيرة — معناها أمن الطريق وضبط مصدر تهديد.\n\nمش هنقول أرقام غنائم قطعية؛ بنقول الإطار المعروف.\n\nالقرآن هنا حاجز أمان: آيات من الفتح (48:29) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، علي بن أبي طالب رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الفتوح خدمت الاستقرار والدعوة.\n\nدرس عملي ممكن نطلع بيه:\n\n• استمرار الدعوة بعد السلم\n\n• ضبط الغزوات\n\n• لا جزم بغنيمة\n\nفي الترتيب: بعد الصلح بوقت معروف عند العلماء. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "خيبر في السنة السابعة هجريًا عند الجمهور تقريبًا.",
+        "egyptian_ar": "بعد الصلح بوقت معروف عند العلماء."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "علي بن أبي طالب رضي الله عنه"
+      ],
+      "quran_refs": [
+        "48:29"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "التحالفات اليهودية كانت عنصر تهديد سابقًا؛ فتح خيبر جزء من تأمين المدينة.",
+        "egyptian_ar": "الفتوح خدمت الاستقرار والدعوة."
+      },
+      "lessons_ar": [
+        "استمرار الدعوة بعد السلم",
+        "ضبط الغزوات",
+        "لا جزم بغنيمة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "treaties_openings:ch:03",
+      "period_id": "treaties_openings",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الفتح الإسلامي يتسع",
+      "title_en": "Islamic openings widen",
+      "narrative": {
+        "classical_ar": "تمهيد فتح مكة بوفود قبائل وبعثات؛ القرآن في النصر يذكر نصر الله وكم المسلمين. التفاصيل الجغرافية تُراجع من سير ابن هشام وما بعده.\n\nيُعرض فصل «الفتح الإسلامي يتسع» استنادًا إلى آيات قرآنية من مثل 110:1، 110:2، 61:13 في النصر، الصف، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nانتشار الإسلام غيّر خريطة الجزيرة قبل الفتح الكبير لمكة.\n\nعبر تعليمية مقترحة: النصر من الله؛ التواضع عند الانتصار؛ الترتيب التاريخي.\n\nترتيب وتأريخ: الوفود والفتوح بين الحديبية والفتح ترتبها تاريخي مركب.",
+        "egyptian_ar": "خلينا نمشي في فصل «الفتح الإسلامي يتسع» خطوة بخطوة.\n\nقبل فتح مكة، القبائل بدأت تدخل الإسلام أفواجًا.\n\nسورة النصر وغيرها من الآيات بتربط النصر بتكبير الله والتوبة.\n\nإحنا بنجهّز الطالب لفترة الفتح من غير إغفال الالتزام الأخلاقي في الدعوة.\n\nالقرآن هنا حاجز أمان: آيات من النصر، الصف (110:1، 110:2، 61:13) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (وفود العرب، محمد ﷺ) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الدعوة وسّعت دائرتها قبل عام الفتح.\n\nدرس عملي ممكن نطلع بيه:\n\n• النصر من الله\n\n• التواضع عند الانتصار\n\n• الترتيب التاريخي\n\nفي الترتيب: ترتيب بعض الفتحات يُراجع. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "الوفود والفتوح بين الحديبية والفتح ترتبها تاريخي مركب.",
+        "egyptian_ar": "ترتيب بعض الفتحات يُراجع."
+      },
+      "personalities": [
+        "وفود العرب",
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "110:1",
+        "110:2",
+        "61:13"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "انتشار الإسلام غيّر خريطة الجزيرة قبل الفتح الكبير لمكة.",
+        "egyptian_ar": "الدعوة وسّعت دائرتها قبل عام الفتح."
+      },
+      "lessons_ar": [
+        "النصر من الله",
+        "التواضع عند الانتصار",
+        "الترتيب التاريخي"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "conquest_aftermath:ch:01",
+      "period_id": "conquest_aftermath",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "فتح مكة",
+      "title_en": "Conquest of Makkah",
+      "narrative": {
+        "classical_ar": "دخل النبي ﷺ مكة عام الفتح في مشهد معروف من السيرة بالعفو العام لأهلها حين أحسنوا الاستسلام؛ القرآن في النصر يقرن الفتح بالتسبيح والمغفرة.\n\nيُعرض فصل «فتح مكة» استنادًا إلى آيات قرآنية من مثل 110:1، 17:81، 9:17 في النصر، الإسراء، التوبة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nمكة عاصمة الشرك؛ فتحها نقطة تحول للجزيرة كلها.\n\nعبر تعليمية مقترحة: العفو عند المقدرة؛ تطهير البيت؛ لا دراما.\n\nترتيب وتأريخ: عام الفتح في رمضان السنة الثامنة هجريًا عند الجمهور.",
+        "egyptian_ar": "خلينا نمشي في فصل «فتح مكة» خطوة بخطوة.\n\nفتح مكة لحظة تاريخية عظيمة.\n\nالسيرة تذكر دخولًا سلميًا نسبيًا مع عفو عن من لم يقاتل.\n\nمش هنصوّر مشاهد انتقام؛ المعنى: توحيد البيت وتطهيره من الأوثان بعد الفتح.\n\nالعبرة: القوة مع العفو حين يصلح.\n\nالقرآن هنا حاجز أمان: آيات من النصر، الإسراء، التوبة (110:1، 17:81، 9:17) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو سفيان بن حرب (قبل/حول الإسلام — مراجعة)، بلال رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: العودة لمكة كفتح روحي ومكاني.\n\nدرس عملي ممكن نطلع بيه:\n\n• العفو عند المقدرة\n\n• تطهير البيت\n\n• لا دراما\n\nفي الترتيب: السنة الثامنة هجرية. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "عام الفتح في رمضان السنة الثامنة هجريًا عند الجمهور.",
+        "egyptian_ar": "السنة الثامنة هجرية."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو سفيان بن حرب (قبل/حول الإسلام — مراجعة)",
+        "بلال رضي الله عنه"
+      ],
+      "quran_refs": [
+        "110:1",
+        "17:81",
+        "9:17"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "مكة عاصمة الشرك؛ فتحها نقطة تحول للجزيرة كلها.",
+        "egyptian_ar": "العودة لمكة كفتح روحي ومكاني."
+      },
+      "lessons_ar": [
+        "العفو عند المقدرة",
+        "تطهير البيت",
+        "لا دراما"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "conquest_aftermath:ch:02",
+      "period_id": "conquest_aftermath",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "حنين والطائف",
+      "title_en": "Hunayn and al-Ta'if",
+      "narrative": {
+        "classical_ar": "بعد الفتح واجه المسلمون حرب حنين مع قبائل ثقيف وهوازن؛ القرآن في التوبة يذكر النصر بعد الضيق. حصار الطائف وتفاصيله تُراجع من السيرة.\n\nيُعرض فصل «حنين والطائف» استنادًا إلى آيات قرآنية من مثل 9:25، 9:26 في التوبة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nبعض العرب خافوا فتح مكة كسيطرة قريشية جديدة؛ المعارك أوضحت أن الإسلام فوق القبلية.\n\nعبر تعليمية مقترحة: لا غرور بالعدد؛ الصبر ثم الفرج؛ ضبط الحصار.\n\nترتيب وتأريخ: حنين في شوال السنة الثامنة هجريًا عند الجمهور.",
+        "egyptian_ar": "خلينا نمشي في فصل «حنين والطائف» خطوة بخطوة.\n\nمش كل القبائل استسلمت بسهولة.\n\nحنين فيها رهبة أولية ثم نصر — والقرآن في التوبة بيذكر الموقف.\n\nالطائف جت بعد حنين في السيرة — تفاصيل الحصار للمراجع.\n\nالدرس: العدد الكبير مش كفاية بدون توفيق الله.\n\nالقرآن هنا حاجز أمان: آيات من التوبة (9:25، 9:26) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، العباس بن عبد المطلب، قبائل هوازن وثقيف) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: حنين اختبار بعد الانتصار الكبير.\n\nدرس عملي ممكن نطلع بيه:\n\n• لا غرور بالعدد\n\n• الصبر ثم الفرج\n\n• ضبط الحصار\n\nفي الترتيب: بعد فتح مكة بوقت قصير. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "حنين في شوال السنة الثامنة هجريًا عند الجمهور.",
+        "egyptian_ar": "بعد فتح مكة بوقت قصير."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "العباس بن عبد المطلب",
+        "قبائل هوازن وثقيف"
+      ],
+      "quran_refs": [
+        "9:25",
+        "9:26"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "بعض العرب خافوا فتح مكة كسيطرة قريشية جديدة؛ المعارك أوضحت أن الإسلام فوق القبلية.",
+        "egyptian_ar": "حنين اختبار بعد الانتصار الكبير."
+      },
+      "lessons_ar": [
+        "لا غرور بالعدد",
+        "الصبر ثم الفرج",
+        "ضبط الحصار"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "conquest_aftermath:ch:03",
+      "period_id": "conquest_aftermath",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "تثبيت الدعوة بعد الفتح",
+      "title_en": "Consolidating the call after the conquest",
+      "narrative": {
+        "classical_ar": "تتابع إسلام القبائل وإرسال المعلمين وبناء هيكل الدعوة؛ لا يُجمع هنا كل وفود بأسماءها دون قائمة مراجعة علمية.\n\nيُعرض فصل «تثبيت الدعوة بعد الفتح» استنادًا إلى آيات قرآنية من مثل 9:122، 48:28 في التوبة، الفتح، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالجزيرة تدخل في دين الله أفواجًا؛ يحتاج تعليم وقضاء.\n\nعبر تعليمية مقترحة: التعليم بعد الفتح؛ العدل؛ لا قوائم أسماء دون سند.\n\nترتيب وتأريخ: السنوات الثامنة والتاسعة هجرية مرحلة وفود وتوسع.",
+        "egyptian_ar": "خلينا نمشي في فصل «تثبيت الدعوة بعد الفتح» خطوة بخطوة.\n\nبعد الفتح وحنين، الدعوة اتوسعت بسرعة.\n\nالوفود والبعثات جزء من تثبيت الإسلام — بنقول الفكرة من غير جدول أسماء طويل نجزم بيه.\n\nالعبرة: الرسالة تحتاج تنظيم وتعليم مش بس انتصار عسكري.\n\nالقرآن هنا حاجز أمان: آيات من التوبة، الفتح (9:122، 48:28) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، معاذ بن جبل رضي الله عنه، مصعب بن عمير رضي الله عنه) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: الانتشار يفرض مؤسسات.\n\nدرس عملي ممكن نطلع بيه:\n\n• التعليم بعد الفتح\n\n• العدل\n\n• لا قوائم أسماء دون سند\n\nفي الترتيب: قبل حجة الوداع. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "السنوات الثامنة والتاسعة هجرية مرحلة وفود وتوسع.",
+        "egyptian_ar": "قبل حجة الوداع."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "معاذ بن جبل رضي الله عنه",
+        "مصعب بن عمير رضي الله عنه"
+      ],
+      "quran_refs": [
+        "9:122",
+        "48:28"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الجزيرة تدخل في دين الله أفواجًا؛ يحتاج تعليم وقضاء.",
+        "egyptian_ar": "الانتشار يفرض مؤسسات."
+      },
+      "lessons_ar": [
+        "التعليم بعد الفتح",
+        "العدل",
+        "لا قوائم أسماء دون سند"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "farewell:ch:01",
+      "period_id": "farewell",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "حجة الوداع",
+      "title_en": "The Farewell Pilgrimage",
+      "narrative": {
+        "classical_ar": "حج النبي ﷺ حجة الوداع في السنة العاشرة هجرية كما في السيرة؛ أعلم الصحابة أنه لن يحج بعدها. تفاصيل المناسك تُرتب على هدي الشرع دون اختراع مشاهد.\n\nيُعرض فصل «حجة الوداع» استنادًا إلى آيات قرآنية من مثل 22:27، 5:3 في الحج، المائدة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالحج يجمع الأمة؛ الوداع حدث جماعي تعليمي وعبادي.\n\nعبر تعليمية مقترحة: الحج تعليم؛ الوداع درس؛ احترام المناسك.\n\nترتيب وتأريخ: السنة العاشرة هجرية سنة حجة الوداع عند الجمهور.",
+        "egyptian_ar": "خلينا نمشي في فصل «حجة الوداع» خطوة بخطوة.\n\nحجة الوداع آخر حج للنبي ﷺ.\n\nفي السنة العاشرة هجرية — التاريخ عند الجمهور.\n\nأعلم أصحابه إن الحج ده مش هيتكرر معه — المعنى مشهور.\n\nبنعلّم الطالب المناسك والعبرة من غير مشاهد تمثيلية في عرفات.\n\nالقرآن هنا حاجز أمان: آيات من الحج، المائدة (22:27، 5:3) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو بكر الصديق، عائشة رضي الله عنها) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: آخر حج للنبي ﷺ كملة رسالته العملية.\n\nدرس عملي ممكن نطلع بيه:\n\n• الحج تعليم\n\n• الوداع درس\n\n• احترام المناسك\n\nفي الترتيب: العاشرة هجرية. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "السنة العاشرة هجرية سنة حجة الوداع عند الجمهور.",
+        "egyptian_ar": "العاشرة هجرية."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو بكر الصديق",
+        "عائشة رضي الله عنها"
+      ],
+      "quran_refs": [
+        "22:27",
+        "5:3"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الحج يجمع الأمة؛ الوداع حدث جماعي تعليمي وعبادي.",
+        "egyptian_ar": "آخر حج للنبي ﷺ كملة رسالته العملية."
+      },
+      "lessons_ar": [
+        "الحج تعليم",
+        "الوداع درس",
+        "احترام المناسك"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "farewell:ch:02",
+      "period_id": "farewell",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "محاور خطبة الوداع",
+      "title_en": "Themes of the Farewell Sermon",
+      "narrative": {
+        "classical_ar": "خطبة الوداع في السنة مشهورة بمحاور: حرمة الدماء والأموال، النساء، الربا، ووصية بحفظ القرآن والسنة. لا ننقل نص الخطبة حرفيًا هنا؛ المراجع يثبتون الرواية من الصحيح.\n\nيُعرض فصل «محاور خطبة الوداع» استنادًا إلى آيات قرآنية من مثل 5:3، 4:36، 2:229 في المائدة، النساء، البقرة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالخطبة وثيقة أخلاقية وتشريعية للأمة.\n\nعبر تعليمية مقترحة: حرمة الأنفس؛ حقوق النساء؛ لا نقل حرفي بلا تثبيت.\n\nترتيب وتأريخ: يوم عرفة من أيام الحج العاشر؛ تفصيل وقت الخطبة للمراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «محاور خطبة الوداع» خطوة بخطوة.\n\nالخطبة في عرفات معروفة بمحاور مش بس بكلمات واحدة.\n\nحرمة الدم والمال، حقوق النساء، التحذير من الربا، والتمسك بالقرآن والسنة.\n\nمش هنكتب على لسان النبي ﷺ كلام لم يثبت؛ بنقول المعنى المشهور في الروايات.\n\nده أمانة نقل مش إبداع أدبي.\n\nالقرآن هنا حاجز أمان: آيات من المائدة، النساء، البقرة (5:3، 4:36، 2:229) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، جمهور الصحابة) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: تلخيص تشريعي في لحظة جماعية.\n\nدرس عملي ممكن نطلع بيه:\n\n• حرمة الأنفس\n\n• حقوق النساء\n\n• لا نقل حرفي بلا تثبيت\n\nفي الترتيب: ضمن أيام الحج المعروفة. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "يوم عرفة من أيام الحج العاشر؛ تفصيل وقت الخطبة للمراجع.",
+        "egyptian_ar": "ضمن أيام الحج المعروفة."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "جمهور الصحابة"
+      ],
+      "quran_refs": [
+        "5:3",
+        "4:36",
+        "2:229"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الخطبة وثيقة أخلاقية وتشريعية للأمة.",
+        "egyptian_ar": "تلخيص تشريعي في لحظة جماعية."
+      },
+      "lessons_ar": [
+        "حرمة الأنفس",
+        "حقوق النساء",
+        "لا نقل حرفي بلا تثبيت"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "farewell:ch:03",
+      "period_id": "farewell",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "إتمام النعمة والعبرة",
+      "title_en": "Perfection of bounty and the lesson",
+      "narrative": {
+        "classical_ar": "القرآن في المائدة يذكر إكمال الدين وإتمام النعمة؛ يُربط تعليميًا بحجة الوداع دون الجزم أن الآية نزلت يوم عرفة حصرًا حيث اختلف المفسرون.\n\nيُعرض فصل «إتمام النعمة والعبرة» استنادًا إلى آيات قرآنية من مثل 5:3، 5:4 في المائدة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nنهاية عهد النبوة في الجزيرة وفتح باب عهد الأمة بعده.\n\nعبر تعليمية مقترحة: شكر إتمام الدين؛ احترام خلاف التفسير؛ الاستمرارية.\n\nترتيب وتأريخ: تفسير وقت نزول 5:3 فيه خلاف؛ لا جزم بيوم عرفة للجميع.\n\nمرجع قرآني: 5:3، 5:4 في المائدة.",
+        "egyptian_ar": "خلينا نمشي في فصل «إتمام النعمة والعبرة» خطوة بخطوة.\n\nسورة المائدة فيها آية معروفة عن إكمال الدين.\n\nبعض المفسرين ربطوها بحدث حجة الوداع، وفي اختلاف في التوقيت الدقيق للنزول.\n\nبنقول: المعنى التربوي — الدين اكتمل إنجازًا — وننبه إن ربط اللحظة بالزمن فيه خلاف.\n\nالعبرة: شكر النعمة والاستمرار على الهدي.\n\nده شرح تمهيدي للطالب: يقرأ الفصل، يراجع الآيات، وبعدين يرجع للمراجع المعتمدة قبل أي جزم — وهو أعمق من ملخص الفقرة الفصحى الاختصار.\n\nده شرح تمهيدي أعمق للطالب: يقرأ الفصل، يراجع الآيات، وفي كل خطوة يسأل نفسه: إيه الثابت في القرآن؟ إيه اللي في السيرة مع سند؟ وبعدين يرجع للمراجع قبل أي جزم."
+      },
+      "chronology_notes": {
+        "classical_ar": "تفسير وقت نزول 5:3 فيه خلاف؛ لا جزم بيوم عرفة للجميع.",
+        "egyptian_ar": "ربط الآية بالحج محل اختلاف تفسيري."
+      },
+      "personalities": [
+        "محمد ﷺ"
+      ],
+      "quran_refs": [
+        "5:3",
+        "5:4"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "نهاية عهد النبوة في الجزيرة وفتح باب عهد الأمة بعده.",
+        "egyptian_ar": "مرحلة انتقال تاريخية."
+      },
+      "lessons_ar": [
+        "شكر إتمام الدين",
+        "احترام خلاف التفسير",
+        "الاستمرارية"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "final_days:ch:01",
+      "period_id": "final_days",
+      "order": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "مرض النبي ﷺ",
+      "title_en": "The Prophet's illness",
+      "narrative": {
+        "classical_ar": "تذكر السيرة والصحيح مرض النبي ﷺ في أيامه الأخيرة بألم شديد مع استمرار توجيه الأمة؛ لا تُوصف أعراض طبية متخيلة.\n\nيُعرض فصل «مرض النبي ﷺ» استنادًا إلى آيات قرآنية من مثل 2:144، 9:128 في البقرة، التوبة، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nالأمة بعد الفتوح تحتاج قائدًا؛ المرض اختبار للصحابة.\n\nعبر تعليمية مقترحة: البشريّة للنبي ﷺ؛ لا تشخيص؛ الاهتمام بالأمة.\n\nترتيب وتأريخ: المرض في أيام ربيع الأول السنة الحادية عشرة هجريًا عند الجمهور.",
+        "egyptian_ar": "خلينا نمشي في فصل «مرض النبي ﷺ» خطوة بخطوة.\n\nآخر الأيام بدأت بمرض.\n\nالسيرة والحديث الصحيح بيذكروا ألمًا وأيامًا محدودة — من غير تشخيص طبي نختله.\n\nالمهم: استمرار همه بالأمة حتى وهو ضعيف.\n\nالقرآن هنا حاجز أمان: آيات من البقرة، التوبة (2:144، 9:128) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، عائشة رضي الله عنها، فاطمة رضي الله عنها) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: مرض القائد لحظة حساسة.\n\nدرس عملي ممكن نطلع بيه:\n\n• البشريّة للنبي ﷺ\n\n• لا تشخيص\n\n• الاهتمام بالأمة\n\nفي الترتيب: الحادية عشرة هجرية عند العلماء. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "المرض في أيام ربيع الأول السنة الحادية عشرة هجريًا عند الجمهور.",
+        "egyptian_ar": "الحادية عشرة هجرية عند العلماء."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "عائشة رضي الله عنها",
+        "فاطمة رضي الله عنها"
+      ],
+      "quran_refs": [
+        "2:144",
+        "9:128"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "الأمة بعد الفتوح تحتاج قائدًا؛ المرض اختبار للصحابة.",
+        "egyptian_ar": "مرض القائد لحظة حساسة."
+      },
+      "lessons_ar": [
+        "البشريّة للنبي ﷺ",
+        "لا تشخيص",
+        "الاهتمام بالأمة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "final_days:ch:02",
+      "period_id": "final_days",
+      "order": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الصلاة وآخر التوجيهات",
+      "title_en": "Prayer and last guidance",
+      "narrative": {
+        "classical_ar": "لما ضعف عن الإمامة أمر أبا بكر الصديق بالإمامة كما في الصحيح؛ وصايا في الصلاة والزكاة وخدمة الرسالة تُذكر بمعناها لا كحوار.\n\nيُعرض فصل «الصلاة وآخر التوجيهات» استنادًا إلى آيات قرآنية من مثل 1:5، 4:58 في الفاتحة، النساء، مع إحالة تفصيلية للسيرة الكلاسيكية دون تجاوز الثابت.\n\nتسليم الصلاة للخليفة إيذان بمرحلة ما بعد النبوة.\n\nعبر تعليمية مقترحة: الصلاة عمود الدين؛ تنظيم الخلافة؛ ضبط الرواية.\n\nترتيب وتأريخ: أيام المرض الأخيرة متتابعة؛ ترتيب بعض الوقائع يُراجع.",
+        "egyptian_ar": "خلينا نمشي في فصل «الصلاة وآخر التوجيهات» خطوة بخطوة.\n\nفي المرض، الصلاة كانت محور اهتمام.\n\nلما ما قدرش يؤمّ، أمر أبا بكر يصلّي بالناس — رواية مشهورة في الصحيح.\n\nكمان تذكير بالصلاة والزكاة وما ملكت أيمانكم — المعنى وصايا تنظيمية للأمة.\n\nمن غير تمثيل لحظة وداع درامية.\n\nالقرآن هنا حاجز أمان: آيات من الفاتحة، النساء (1:5، 4:58) بتدي إطار شرعي للقصة من غير ما نحوّلها لسرد فيه ألفاظ مش مذكورة.\n\nالشخصيات في المشهد (محمد ﷺ، أبو بكر الصديق، عائشة رضي الله عنها) بتساعدنا نفهم التحالفات والمواقف — من غير اختراع حوارات بينهم.\n\nخلفية المكان والزمن: إشارة لقيادة أبي بكر.\n\nدرس عملي ممكن نطلع بيه:\n\n• الصلاة عمود الدين\n\n• تنظيم الخلافة\n\n• ضبط الرواية\n\nفي الترتيب: أيام متقاربة في ربيع الأول. وده مهم علشان ما نخلطش بين الثابت واللي فيه خلاف بين المؤرخين.\n\nتذكير: مفيش حوارات مبتكرة، وأي تفصيل مش في قرآن أو حديث معروف يُقال كخلاف أو يُترك لحد المراجعة العلمية."
+      },
+      "chronology_notes": {
+        "classical_ar": "أيام المرض الأخيرة متتابعة؛ ترتيب بعض الوقائع يُراجع.",
+        "egyptian_ar": "أيام متقاربة في ربيع الأول."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو بكر الصديق",
+        "عائشة رضي الله عنها"
+      ],
+      "quran_refs": [
+        "1:5",
+        "4:58"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "تسليم الصلاة للخليفة إيذان بمرحلة ما بعد النبوة.",
+        "egyptian_ar": "إشارة لقيادة أبي بكر."
+      },
+      "lessons_ar": [
+        "الصلاة عمود الدين",
+        "تنظيم الخلافة",
+        "ضبط الرواية"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    },
+    {
+      "chapter_id": "final_days:ch:03",
+      "period_id": "final_days",
+      "order": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-deepen",
+      "title_ar": "الوفاة والدفن",
+      "title_en": "Death and burial",
+      "narrative": {
+        "classical_ar": "توفي النبي ﷺ في المدينة ودفن في بيت عائشة رضي الله عنها كما في الصحيح؛ القرآن لا يصف لحظة الوفاة لكن آيات أخرى تذكر أنه بشر مثلنا. خلافة أبي بكر تُذكر في سياق تاريخي دون توسع فقهي.",
+        "egyptian_ar": "خلينا نمشي في فصل «الوفاة والدفن» خطوة بخطوة.\n\nالنبي ﷺ توفّى في المدينة ودُفن في حجرة عائشة — ده المشهور في الصحيح.\n\nالقرآن بيأكد إنه بشر؛ الوفاة جزء من البشرية.\n\nبعده الصحابة اختاروا أبا بكر خليفة — بنذكر المعنى التاريخي من غير مناظرة طويلة.\n\nمش هنصوّر لحظات بكاء متخيلة؛ الأدب مع النبي ﷺ واجب."
+      },
+      "chronology_notes": {
+        "classical_ar": "يوم الاثنين الثاني عشر من ربيع الأول أو اختلاف يوم في الشهر عند بعض العلماء؛ المراجع يثبتون التاريخ الهجري.",
+        "egyptian_ar": "تاريخ الوفاة فيه خلاف يسير في اليوم."
+      },
+      "personalities": [
+        "محمد ﷺ",
+        "أبو بكر الصديق",
+        "عمر بن الخطاب",
+        "علي بن أبي طالب"
+      ],
+      "quran_refs": [
+        "3:144",
+        "41:6",
+        "9:128"
+      ],
+      "hadith_refs": [],
+      "historical_background": {
+        "classical_ar": "وفاة النبي ﷺ فتحت عهد الخلافة الراشدة.",
+        "egyptian_ar": "نهاية النبوة وبداية قيادة الصحابة."
+      },
+      "lessons_ar": [
+        "البشرية والرسالة",
+        "أدب مع النبي ﷺ",
+        "التمسك بالقرآن والسنة"
+      ],
+      "sources": [
+        {
+          "source_id": "seerah_classical_bib",
+          "name_ar": "مراجع السيرة الكلاسيكية (ثبت مراجع)",
+          "name_en": "Classical Seerah bibliographic scaffold",
+          "author_ar": "ابن هشام / روايات ابن إسحاق وغيرها — بحسب الطبعة المعتمدة عند المراجع",
+          "author_en": "Ibn Hisham / Ibn Ishaq tradition — edition to be fixed by reviewer",
+          "license_note": "No verbatim copyrighted modern Seerah prose bundled.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification.",
+        "Quality deepen 2026-11-19: expanded Egyptian teaching layer; classical paraphrase shorter; chronology_notes preserved; no invented dialogue."
+      ]
+    }
+  ]
+}

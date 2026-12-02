@@ -6,6 +6,11 @@ enum SavedContentType {
   dua,
   quranBookmark,
   namesOfAllah,
+  ayahTafsir,
+  wordExplanation,
+  surahSection,
+  prophetChapter,
+  seerahChapter,
 }
 
 /// Lightweight library row: stable ID + display metadata (not a content copy).

@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_qamar_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 3,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "54:sec:01",
+      "surah_id": 54,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 19,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "اقتربت الساعة",
+      "title_en": "اقتربت الساعة (1–19)",
+      "body": {
+        "classical_ar": "في سورة القمر، محور «اقتربت الساعة» (الآيات 1–19): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «اقتربت الساعة» بنمشي في الآيات 1–19 من سورة القمر.\n\nالفكرة اللي بنركز عليها هنا: اقتربت الساعة.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "54:sec:02",
+      "surah_id": 54,
+      "order": 2,
+      "ayah_from": 20,
+      "ayah_to": 37,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "عاد وثمود ونوح",
+      "title_en": "عاد وثمود ونوح (20–37)",
+      "body": {
+        "classical_ar": "في سورة القمر، محور «عاد وثمود ونوح» (الآيات 20–37): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «عاد وثمود ونوح» بنمشي في الآيات 20–37 من سورة القمر.\n\nالفكرة اللي بنركز عليها هنا: عاد وثمود ونوح.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "54:sec:03",
+      "surah_id": 54,
+      "order": 3,
+      "ayah_from": 38,
+      "ayah_to": 55,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "القرآن يسّر للذكر",
+      "title_en": "القرآن يسّر للذكر (38–55)",
+      "body": {
+        "classical_ar": "في سورة القمر، محور «القرآن يسّر للذكر» (الآيات 38–55): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «القرآن يسّر للذكر» بنمشي في الآيات 38–55 من سورة القمر.\n\nالفكرة اللي بنركز عليها هنا: القرآن يسّر للذكر.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3031 @@
+{
+  "_meta": {
+    "pack_id": "tafsir_ayah_ar_rad_v03",
+    "surah_id": 13,
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17",
+    "ayah_count": 43,
+    "complete_surah": true
+  },
+  "items": [
+    {
+      "ayah_id": "13:1",
+      "surah_id": 13,
+      "ayah_number": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "(المر) تقدم الكلام على نظائرها في بداية سورة البقرة. هذه الآيات الرفيعة في هذه السورة، والقرآن الذي أنزله الله عليك - أيها الرسول - هو الحق الذي لا مرية فيه، ولا شك أنه من عند الله، ولكن أكثر الناس لا يؤمنون به عنادًا وتكبرًا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: (المر) تقدم الكلام على نظائرها في بداية سورة البقرة. هذه الآيات الرفيعة في هذه السورة، والقرآن اللي أنزله الله عليك - يا رسول الله - هو الحق اللي لا مرية فيه، ولا شك أنه من عند الله، ولكن أكثر الناس لا يؤمنون به عنادًا وتكبرًا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [
+        {
+          "term": "المر",
+          "classical_ar": "وارد في سياق التفسير: المر",
+          "egyptian_ar": "كلمة مذكورة في الشرح: المر"
+        }
+      ],
+      "context": {
+        "classical_ar": "سياق الآية 1 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 1 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:2",
+      "surah_id": 13,
+      "ayah_number": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "الله هو الذي خلق السماوات مرفوعات دون دعائم تشاهدونها، ثم علا وارتفع على العرش علوًّا يليق به سبحانه من غير تكييف ولا تمثيل، وذَلَّل الشمس والقمر لمنافع خلقه، كل من الشمس والقمر يجري لأمد محدد في علم الله، يصرف سبحانه الأمر في السماوات والأرض بما يشاء، يبين الآيات الدالة على قدرته رجاء أن توقنوا بلقاء ربكم يوم القيامة، فتستعدوا له بالعمل الصالح.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: الله هو اللي خلق السماوات مرفوعات دون دعائم تشاهدونها، ثم علا وارتفع على العرش علوًّا يليق به سبحانه من غير تكييف ولا تمثيل، وذَلَّل الشمس والقمر لمنافع خلقه، كل من الشمس والقمر يجري لأمد محدد في علم الله، يصرف سبحانه الأمر في السماوات والأرض بما يشاء، يبين الآيات الدالة على قدرته رجاء أن توقنوا بلقاء ربكم يوم القيامة، فتستعدوا له بالعمل الصالح. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 2 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 2 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:3",
+      "surah_id": 13,
+      "ayah_number": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وهو سبحانه الذي بسط الأرض، وخلق فيها جبالاً ثوابت حتى لا تضطرب بالناس، وجعل فيها أنهارًا من ماء لتسقي الناس ودوابهم وزروعهم، ومن كل أنواع الثمرات جعل فيها صنفين كالذكر والأنثى في الحيوان، يلبس الليل النهار، فيصير مظلمًا بعدما كان منيرًا، إن في ذلك المذكور لأدلة وبراهين لقوم يتفكرون في صنع الله، ويتأملون فيه، فهم الذين ينتفعون بتلك الأدلة والبراهين.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وهو سبحانه اللي بسط الأرض، وخلق فيها جبالاً ثوابت حتى لا تضطرب بالناس، وجعل فيها أنهارًا من ماء لتسقي الناس ودوابهم وزروعهم، ومن كل أنواع الثمرات جعل فيها صنفين كالذكر والأنثى في الحيوان، يلبس الليل النهار، فيصير مظلمًا بعدما كان منيرًا، إن في ذلك المذكور لأدلة وبراهين لقوم يتفكرون في صنع الله، ويتأملون فيه، فهم اللي ينتفعون بتلك الأدلة والبراهين. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 3 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 3 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:4",
+      "surah_id": 13,
+      "ayah_number": 4,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وفي الأرض بقاع متقاربة، وفيها بساتين من أعناب، وفيها زرع، ونخلات مجتمعة في أصل واحد، ونخلات منفردات بأصلها، تُسْقَى هذه البساتين وتلك الزروع بماء واحد، ونفضل بعضها على بعض في الطعم وغيره من الفوائد على رغم تجاورها وسقيها بماء واحد، إن في ذلك المذكور لأدلة وبراهين لقوم يعقلون؛ لأنهم هم الذين يعتبرون بذلك.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وفي الأرض بقاع متقاربة، وفيها بساتين من أعناب، وفيها زرع، ونخلات مجتمعة في أصل واحد، ونخلات منفردات بأصلها، تُسْقَى هذه البساتين وتلك الزروع بماء واحد، ونفضل بعضها على بعض في الطعم وغيره من الفوائد على رغم تجاورها وسقيها بماء واحد، إن في ذلك المذكور لأدلة وبراهين لقوم يعقلون؛ لأنهم هم اللي يعتبرون بذلك. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 4 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 4 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:5",
+      "surah_id": 13,
+      "ayah_number": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وإن تتعجب - أيها الرسول - من شيء، فأحق ما تتعجب منه تكذيبهم بالبعث، وقولهم احتجاجًا لإنكاره: أإذا متنا وصرنا ترابًا وعظامًا بالية نخرة أنُبْعَث ونُعَاد أحياء؟! أولئك المنكرون للبعث بعد الموت الذين كفروا بربهم فأنكروا قدرته على بعث الموتى، وأولئك توضع السلاسل من النار في أعناقهم يوم القيامة، وأولئك هم أصحاب النار، وهم فيها ماكثون أبدًا، لا يلحقهم فناء، ولا ينقطع عنهم العذاب.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وإن تتعجب - يا رسول الله - من شيء، فأحق ما تتعجب منه تكذيبهم بالبعث، وقولهم احتجاجًا لإنكاره: أإذا متنا وصرنا ترابًا وعظامًا بالية نخرة أنُبْعَث ونُعَاد أحياء؟! أولئك المنكرون للبعث بعد الموت اللي كفروا بربهم فأنكروا قدرته على بعث الموتى، وأولئك توضع السلاسل من النار في أعناقهم يوم القيامة، وأولئك هم أصحاب النار، وهم فيها ماكثون أبدًا، لا يلحقهم فناء، ولا ينقطع عنهم العذاب. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 5 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 5 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:6",
+      "surah_id": 13,
+      "ayah_number": 6,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ويستعجلك - أيها الرسول- المشركون بالعقوبة، ويستبطِئون نزولها بهم قبل استكمالهم النعم التي قدرها الله لهم، وقد مضت من قبلهم عقوبات أمثالهم من الأمم المكذبة، فلم لا يعتبرون بها؟ وإن ربك - أيها الرسول- لذو تجاوز للناس مع ظلمهم، فلا يعاجلهم بالعقاب ليتوبوا إلى الله، وإنه لقوي العقاب للمُصِرِّين على كفرهم إن لم يتوبوا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ويستعجلك - يا رسول الله- المشركون بالعقوبة، ويستبطِئون نزولها بهم قبل استكمالهم النعم اللي قدرها الله لهم، وقد مضت من قبلهم عقوبات أمثالهم من الأمم المكذبة، فلم لا يعتبرون بها؟ وإن ربك - يا رسول الله- لذو تجاوز للناس مع ظلمهم، فلا يعاجلهم بالعقاب ليتوبوا إلى الله، وإنه لقوي العقاب للمُصِرِّين على كفرهم إن لم يتوبوا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 6 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 6 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:7",
+      "surah_id": 13,
+      "ayah_number": 7,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ويقول الذين كفروا بالله - تماديًا في الصدود والعناد -: هلَّا أنزل على محمد آية من ربه مثل ما أنزل على موسى وعيسى. إنما أنت - أيها الرسول - منذر تخوف الناس من عذاب الله، وليس لك من الآيات إلا ما أعطاك الله، ولكل قوم نبي يرشدهم إلى طريق الحق، ويدلهم عليه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ويقول اللي كفروا بالله - تماديًا في الصدود والعناد -: هلَّا أنزل على محمد آية من ربه مثل ما أنزل على موسى وعيسى. إنما أنت - يا رسول الله - منذر تخوف الناس من عذاب الله، وليس لك من الآيات إلا ما أعطاك الله، ولكل قوم نبي يرشدهم إلى طريق الحق، ويدلهم عليه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 7 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 7 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:8",
+      "surah_id": 13,
+      "ayah_number": 8,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "الله يعلم ما تحمل كل أنثى في بطنها، يعلم كلَّ شيء عنه، ويعلم ما يحصل في الأرحام من نقص وزيادة وصحة واعتلال، وكل شيء عنده سبحانه مُقَدَّر بمقدار لا يزيد عليه ولا ينقص عنه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: الله يعلم ما تحمل كل أنثى في بطنها، يعلم كلَّ شيء عنه، ويعلم ما يحصل في الأرحام من نقص وزيادة وصحة واعتلال، وكل شيء عنده سبحانه مُقَدَّر بمقدار لا يزيد عليه ولا ينقص عنه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 8 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 8 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:9",
+      "surah_id": 13,
+      "ayah_number": 9,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "لأنه سبحانه عالم كل ما غاب عن حواس خلقه، وعالم كل ما تدركه حواسهم، العظيم في صفاته وأسمائه وأفعاله، المستعلي على كل مخلوق من مخلوقاته بذاته وصفاته.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لأنه سبحانه عالم كل ما غاب عن حواس خلقه، وعالم كل ما تدركه حواسهم، العظيم في صفاته وأسمائه وأفعاله، المستعلي على كل مخلوق من مخلوقاته بذاته وصفاته. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 9 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 9 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:10",
+      "surah_id": 13,
+      "ayah_number": 10,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "يعلم السر وأخفى، يستوي في علمه من أخفى منكم - أيها الناس - القول، ومن أعلنه، ويستوي في علمه كذلك من هو مستتر بظلمة الليل عن أعين الناس، ومن هو ظاهر بأعماله في وَضَح النهار.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: يعلم السر وأخفى، يستوي في علمه من أخفى منكم - أيها الناس - القول، ومن أعلنه، ويستوي في علمه كذلك من هو مستتر بظلمة الليل عن أعين الناس، ومن هو ظاهر بأعماله في وَضَح النهار. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 10 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 10 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:11",
+      "surah_id": 13,
+      "ayah_number": 11,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "له سبحانه وتعالى ملائكة يَعْقُبُ بعضهم بعضًا على الإنسان، فيأتي بعضهم بالليل، وبعضهم بالنهار، يحفظون الإنسان بأمر الله من جملة الأقدار التي كتب الله لهم منعها عنه، ويكتبون أقواله وأعماله، إن الله لا يغير ما بقوم من حال طيبة إلى حال غيرها لا تسرهم حتى يغيروا ما بأنفسهم من حال الشكر، وإذا أراد الله سبحانه بقوم هلاكًا فلا راد لما أراده، وما لكم - أيها الناس - من دون الله من متولّ يتولى أموركم، فتلجؤوا إليه لدفع ما أصابكم من بلاء.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: له سبحانه وتعالى ملائكة يَعْقُبُ بعضهم بعضًا على الإنسان، فيأتي بعضهم بالليل، وبعضهم بالنهار، يحفظون الإنسان بأمر الله من جملة الأقدار اللي كتب الله لهم منعها عنه، ويكتبون أقواله وأعماله، إن الله لا يغير ما بقوم من حال طيبة إلى حال غيرها لا تسرهم حتى يغيروا ما بأنفسهم من حال الشكر، وإذا أراد الله سبحانه بقوم هلاكًا فلا راد لما أراده، وما لكم - أيها الناس - من دون الله من متولّ يتولى أموركم، فتلجؤوا إليه لدفع ما أصابكم من بلاء. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 11 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 11 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:12",
+      "surah_id": 13,
+      "ayah_number": 12,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "هو الذي يريكم - أيها الناس - البرق، ويجمع لكم به الخوف من الصواعق، والطمع في المطر، وهو الذي ينشئ السحاب المثقل بماء المطر الغزير.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: هو اللي يريكم - أيها الناس - البرق، ويجمع لكم به الخوف من الصواعق، والطمع في المطر، وهو اللي ينشئ السحاب المثقل بماء المطر الغزير. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 12 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 12 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:13",
+      "surah_id": 13,
+      "ayah_number": 13,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ويسبح الرعدُ ربَّه تسبيحًا مقرونًا بحمده سبحانه، وتسبح الملائكةُ ربَّها خوفًا منه وإجلالًا وتعظيمًا له، ويرسل الصواعق المحرقة على من يشاء من مخلوقاته فيهلكه، والكفار يخاصمون في وحدانية الله، والله شديد الحول والقوة، فلا يريد شيئًا إلا فعله.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ويسبح الرعدُ ربَّه تسبيحًا مقرونًا بحمده سبحانه، وتسبح الملائكةُ ربَّها خوفًا منه وإجلالًا وتعظيمًا له، ويرسل الصواعق المحرقة على من يشاء من مخلوقاته فيهلكه، والكفار يخاصمون في وحدانية الله، والله شديد الحول والقوة، فلا يريد شيئًا إلا فعله. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 13 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 13 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:14",
+      "surah_id": 13,
+      "ayah_number": 14,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "لله وحده دعوة التوحيد لا يشاركه فيها أحد، والأصنام التي يدعوها المشركون من دونه لا تستجيب دعاء من يدعوها في أي مسألة، وما دعاؤهم لها إلا مثل عطشان يبسط يده إلى الماء ليصل إلى فيه فيشرب منه، وما الماء بواصل إلى فيه، وما دعاء الكافرين لأصنامهم إلا في ضياع وبُعدٍ عن الصواب؛ لأنها لا تملك لهم جلب نفع، ولا دفع ضر.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لله وحده دعوة التوحيد لا يشاركه فيها أحد، والأصنام اللي يدعوها المشركون من دونه لا تستجيب دعاء من يدعوها في أي مسألة، وما دعاؤهم لها إلا مثل عطشان يبسط يده إلى الماء ليصل إلى فيه فيشرب منه، وما الماء بواصل إلى فيه، وما دعاء الكافرين لأصنامهم إلا في ضياع وبُعدٍ عن الصواب؛ لأنها لا تملك لهم جلب نفع، ولا دفع ضر. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 14 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 14 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:15",
+      "surah_id": 13,
+      "ayah_number": 15,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ولله وحده يخضع بالسجود جميع من في السماوات ومن في الأرض، يستوي في ذلك المؤمن والكافر، غير أن المؤمن يخضع له ويسجد طوعًا، وأما الكافر فيخضع له كرهًا، وتملي عليه فطرته أن يخضع له طوعًا، وله ينقادُ ظِلُّ كلِّ ما له ظلٌّ من المخلوقات أول النهار وآخره.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولله وحده يخضع بالسجود جميع من في السماوات ومن في الأرض، يستوي في ذلك المؤمن والكافر، غير أن المؤمن يخضع له ويسجد طوعًا، وأما الكافر فيخضع له كرهًا، وتملي عليه فطرته أن يخضع له طوعًا، وله ينقادُ ظِلُّ كلِّ ما له ظلٌّ من المخلوقات أول النهار وآخره. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 15 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 15 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:16",
+      "surah_id": 13,
+      "ayah_number": 16,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "قل - أيها الرسول - للكفار الذين يعبدون مع الله غيره: من خالق السماوات والأرض ومدبر أمرهما؟ قل - أيها الرسول -: الله هو خالقهما ومدبر أمرهما، وأنتم تقرون بذلك، قل - أيها الرسول - لهم: أفاتخذتم لأنفسكم أولياء من دون الله عاجزين، لا يستطيعون جلب نفع لأنفسهم، ولا كشف ضر عنها، فأنى لهم أن يستطيعوا ذلك لغيرهم؟ قل لهم - أيها الرسول -: هل يستوي الكافر الذي هو أعمى البصيرة، والمؤمن الذي هو البصير المهتدي؟ أم هل يستوي الكفر الذي هو ظلمات، والإيمان الذي هو نور؟ أم جعلوا لله سبحانه شركاء معه في الخلق خلقوا مثل خلق الله، فاختلط عندهم خلق الله بخلق شركائهم؟ قل لهم - أيها الرسول -: الله وحده هو خالق كل شيء، لا شريك له في الخلق، وهو المنفرد بالألوهية، الذي يستحق أن يفرد بالعبادة، الغالب على كل شيء.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: قل - يا رسول الله - للكفار اللي يعبدون مع الله غيره: من خالق السماوات والأرض ومدبر أمرهما؟ قل - يا رسول الله -: الله هو خالقهما ومدبر أمرهما، وأنتم تقرون بذلك، قل - يا رسول الله - لهم: أفاتخذتم لأنفسكم أولياء من دون الله عاجزين، لا يستطيعون جلب نفع لأنفسهم، ولا كشف ضر عنها، فأنى لهم أن يستطيعوا ذلك لغيرهم؟ قل لهم - يا رسول الله -: هل يستوي الكافر اللي هو أعمى البصيرة، والمؤمن اللي هو البصير المهتدي؟ أم هل يستوي الكفر اللي هو ظلمات، والإيمان اللي هو نور؟ أم جعلوا لله سبحانه شركاء معه في الخلق خلقوا مثل خلق الله، فاختلط عندهم خلق الله بخلق شركائهم؟ قل لهم - يا رسول الله -: الله وحده هو خالق كل شيء، لا شريك له في الخلق، وهو المنفرد بالألوهية، اللي يستحق أن يفرد بالعبادة، الغالب على كل شيء. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 16 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 16 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:17",
+      "surah_id": 13,
+      "ayah_number": 17,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ضرب الله مثلًا لتلاشي الباطل وبقاء الحق بماء مطر نازل من السماء حتى سالت به الأودية، كلٌّ حسب حجمه صغرًا وكبرًا، فحمل السيل الغُثَاء والرَّغْوَة مرتفعًا فوق الماء، وضرب مثلًا آخر لهما ببعض ما يوقد الناس عليه من المعادن النفيسة ابتغاء صهرها وصنع ما يتزين الناس به، فإنه يعلوه زبد منه، كما يعلو ذلك زبد منه، بمثل هذين المثلين يضرب الله مثل الحق والباطل، فالباطل مثل الغُثَاء والزَّبَد الطافي على الماء، ومثل ما ينفيه صهر المعدن من الصدأ، والحق مثل الماء الصافي الذي يشرب منه، وينبت الثمار والكلأ والعشب، ومثل ما بقي من المعدن بعد صهره فينتفع الناس به، كما ضرب الله هذين المثلين يضرب الله الأمثال للناس؛ ليتضح الحق من الباطل.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ضرب الله مثلًا لتلاشي الباطل وبقاء الحق بماء مطر نازل من السماء حتى سالت به الأودية، كلٌّ حسب حجمه صغرًا وكبرًا، فحمل السيل الغُثَاء والرَّغْوَة مرتفعًا فوق الماء، وضرب مثلًا آخر لهما ببعض ما يوقد الناس عليه من المعادن النفيسة ابتغاء صهرها وصنع ما يتزين الناس به، فإنه يعلوه زبد منه، كما يعلو ذلك زبد منه، بمثل هذين المثلين يضرب الله مثل الحق والباطل، فالباطل مثل الغُثَاء والزَّبَد الطافي على الماء، ومثل ما ينفيه صهر المعدن من الصدأ، والحق مثل الماء الصافي اللي يشرب منه، وينبت الثمار والكلأ والعشب، ومثل ما بقي من المعدن بعد صهره فينتفع الناس به، كما ضرب الله هذين المثلين يضرب الله الأمثال للناس؛ ليتضح الحق من الباطل. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 17 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 17 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:18",
+      "surah_id": 13,
+      "ayah_number": 18,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "للمؤمنين الذين أجابوا ربهم لما دعاهم لتوحيده وطاعته المثوبة الحسنى وهي الجنة، والكفار الذين لم يجيبوا دعوته إلى توحيده وطاعته لو اتفق أن لهم ما في الأرض من أنواع المال، ولهم مثله مضافًا إليه؛ لبذلوا كل ذلك فداءً لأنفسهم من العذاب، أولئك الذين لم يجيبوا دعوته يحاسبون على سيئاتهم كلها، ومسكنهم الذي يأوون إليه جهنم، وساء فراشهم ومستقرهم الذي هو النار.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: للمؤمنين اللي أجابوا ربهم لما دعاهم لتوحيده وطاعته المثوبة الحسنى وهي الجنة، والكفار اللي لم يجيبوا دعوته إلى توحيده وطاعته لو اتفق أن لهم ما في الأرض من أنواع المال، ولهم مثله مضافًا إليه؛ لبذلوا كل ذلك فداءً لأنفسهم من العذاب، أولئك اللي لم يجيبوا دعوته يحاسبون على سيئاتهم كلها، ومسكنهم اللي يأوون إليه جهنم، وساء فراشهم ومستقرهم اللي هو النار. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 18 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 18 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:19",
+      "surah_id": 13,
+      "ayah_number": 19,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "لا يستوي الذي يعلم أن ما أنزله الله عليك - أيها الرسول - من ربك هو الحق الذي لا مرية فيه، وهو المؤمن المستجيب لله، ومن هو أعمى، وهو الكافر غير المستجيب لله، إنما يعتبر ويتعظ بذلك أصحاب العقول السليمة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لا يستوي اللي يعلم أن ما أنزله الله عليك - يا رسول الله - من ربك هو الحق اللي لا مرية فيه، وهو المؤمن المستجيب لله، ومن هو أعمى، وهو الكافر غير المستجيب لله، إنما يعتبر ويتعظ بذلك أصحاب العقول السليمة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 19 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 19 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:20",
+      "surah_id": 13,
+      "ayah_number": 20,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "الذين استجابوا لله هم الذين يوفون بما عاهدوا الله عليه أو عاهدوا عليه عباده، ولا ينكثون العهود الموثقة مع الله، أو مع غيره.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: اللي استجابوا لله هم اللي يوفون بما عاهدوا الله عليه أو عاهدوا عليه عباده، ولا ينكثون العهود الموثقة مع الله، أو مع غيره. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 20 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 20 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:21",
+      "surah_id": 13,
+      "ayah_number": 21,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وهم الذين يَصِلُون كل ما أمر الله بوصله من الأرحام، ويخشون ربهم خشية تدفعهم إلى امتثال أوامره واجتناب نواهيه، ويخافون أن يحاسبهم الله على كل ما اكتسبوه من الإثم، فمن نوقش الحساب هلك.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وهم اللي يَصِلُون كل ما أمر الله بوصله من الأرحام، ويخشون ربهم خشية تدفعهم إلى امتثال أوامره واجتناب نواهيه، ويخافون أن يحاسبهم الله على كل ما اكتسبوه من الإثم، فمن نوقش الحساب هلك. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 21 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 21 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:22",
+      "surah_id": 13,
+      "ayah_number": 22,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وهم الذين صبروا على طاعة الله، وعلى ما قدره الله عليهم مما يسر أو يسوء، وصبروا عن معصيته طلبًا لمرضاة الله، وأدوا الصلاة على أكمل وجه، وبذلوا مما أعطيناهم من الأموال الحقوق الواجبة، وبذلوا منها تطوعًا خفية للبعد عن الرياء، وجهرًا ليتأسَّى بهم غيرهم، ويدفعون سوء من أساء إليهم بالإحسان إليه، أولئك المتصفون بهذه الصفات لهم العاقبة المحمودة يوم القيامة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وهم اللي صبروا على طاعة الله، وعلى ما قدره الله عليهم مما يسر أو يسوء، وصبروا عن معصيته طلبًا لمرضاة الله، وأدوا الصلاة على أكمل وجه، وبذلوا مما أعطيناهم من الأموال الحقوق الواجبة، وبذلوا منها تطوعًا خفية للبعد عن الرياء، وجهرًا ليتأسَّى بهم غيرهم، ويدفعون سوء من أساء إليهم بالإحسان إليه، أولئك المتصفون بهذه الصفات لهم العاقبة المحمودة يوم القيامة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 22 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 22 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:23",
+      "surah_id": 13,
+      "ayah_number": 23,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "هذه العاقبة المحمودة هي جنات يقيمون فيها مُنَعَّمِين إقامة دائمة، ومن تمام نعيمهم فيها أن يدخلها معهم من استقام من آبائهم وأمهاتهم وأزواجهم وأولادهم إكمالًا لأُنْسهم بلقائهم، والملائكة يدخلون عليهم مهنئين من جميع أبواب منازلهم في الجنة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: هذه العاقبة المحمودة هي جنات يقيمون فيها مُنَعَّمِين إقامة دائمة، ومن تمام نعيمهم فيها أن يدخلها معهم من استقام من آبائهم وأمهاتهم وأزواجهم وأولادهم إكمالًا لأُنْسهم بلقائهم، والملائكة يدخلون عليهم مهنئين من جميع أبواب منازلهم في الجنة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 23 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 23 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:24",
+      "surah_id": 13,
+      "ayah_number": 24,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وتحييهم الملائكة كلما دخلوا عليهم بقولهم: سلام عليكم؛ أي: سلمتم من الآفات بسبب صبركم على طاعة الله، وعلى مُرِّ أقداره، وصبركم عن معصيته، فنعم عاقبة الدار التي كانت عاقبتكم.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وتحييهم الملائكة كلما دخلوا عليهم بقولهم: سلام عليكم؛ أي: سلمتم من الآفات بسبب صبركم على طاعة الله، وعلى مُرِّ أقداره، وصبركم عن معصيته، فنعم عاقبة الدار اللي كانت عاقبتكم. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 24 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 24 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:25",
+      "surah_id": 13,
+      "ayah_number": 25,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "والذين ينكثون عهد الله من بعد توكيده، ويقطعون ما أمر الله بوصله من الأرحام، ويفسدون في الأرض بمعصية الله تعالى، أولئك البعداء الأشقياء لهم الطرد من رحمة الله، ولهم سوء العاقبة وهو النار.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: والذين ينكثون عهد الله من بعد توكيده، ويقطعون ما أمر الله بوصله من الأرحام، ويفسدون في الأرض بمعصية الله تعالى، أولئك البعداء الأشقياء لهم الطرد من رحمة الله، ولهم سوء العاقبة وهو النار. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 25 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 25 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:26",
+      "surah_id": 13,
+      "ayah_number": 26,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "الله يوسع في الرزق لمن يشاء، ويضيق على من يشاء من عباده، وليس توسيع الرزق علامة على السعادة ولا على محبة الله، ولا ضيقه علامة على الشقاء، وفرح الكفار بالحياة الدنيا فركنوا واطمأنوا إليها، وليست الحياة الدنيا في جنب الآخرة إلا متاعًا قليلًا ذاهبًا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: الله يوسع في الرزق لمن يشاء، ويضيق على من يشاء من عباده، وليس توسيع الرزق علامة على السعادة ولا على محبة الله، ولا ضيقه علامة على الشقاء، وفرح الكفار بالحياة الدنيا فركنوا واطمأنوا إليها، وليست الحياة الدنيا في جنب الآخرة إلا متاعًا قليلًا ذاهبًا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 26 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 26 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:27",
+      "surah_id": 13,
+      "ayah_number": 27,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ويقول الذين كفروا بالله وبآياته: هلَّا أنزل على محمد آية حسّيّة من ربه تدل على صدقه، فنؤمن به، قل - أيها الرسول - لهؤلاء المقترحين: إن الله يضل من يشاء بعدله، ويهدي إليه من رجع إليه بالتوبة بفضله، وليست الهداية بأيديهم حتى يربطوها بإنزال الآيات.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ويقول اللي كفروا بالله وبآياته: هلَّا أنزل على محمد آية حسّيّة من ربه تدل على صدقه، فنؤمن به، قل - يا رسول الله - لهؤلاء المقترحين: إن الله يضل من يشاء بعدله، ويهدي إليه من رجع إليه بالتوبة بفضله، وليست الهداية بأيديهم حتى يربطوها بإنزال الآيات. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 27 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 27 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:28",
+      "surah_id": 13,
+      "ayah_number": 28,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "هؤلاء الذين يهديهم الله هم الذين آمنوا، وتستأنس قلوبهم بذكر الله بتسبيحه وتحميده، وبتلاوة كتابه وسماعه، وبغير ذلك من أنواع الذكر، ألا بذكر الله وحده تستأنس القلوب، وخَلِيق بها ذلك.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: هؤلاء اللي يهديهم الله هم اللي آمنوا، وتستأنس قلوبهم بذكر الله بتسبيحه وتحميده، وبتلاوة كتابه وسماعه، وبغير ذلك من أنواع الذكر، ألا بذكر الله وحده تستأنس القلوب، وخَلِيق بها ذلك. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 28 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 28 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:29",
+      "surah_id": 13,
+      "ayah_number": 29,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وهؤلاء الذين آمنوا بالله وعملوا الأعمال الصالحة التي تقربهم إلى الله، لهم عيش طيب في الآخرة، ولهم العاقبة الحسنة وهي الجنة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وهؤلاء اللي آمنوا بالله وعملوا الأعمال الصالحة اللي تقربهم إلى الله، لهم عيش طيب في الآخرة، ولهم العاقبة الحسنة وهي الجنة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 29 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 29 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:30",
+      "surah_id": 13,
+      "ayah_number": 30,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "مثل هذا الإرسال الذي أرسلنا به الرسل السابقين إلى أممهم؛ أرسلناك - أيها الرسول - إلى أمتك؛ لتقرأ عليهم القرآن الذي أوحيناه إليك، فهو كاف في الدلالة على صدقك، لكن حال قومك أنهم يجحدون هذه الآية؛ لأنهم يكفرون بالرحمن حيث يشركون معه غيره، قل لهم - أيها الرسول -: الرحمن الذي تشركون به غيره هو ربي الذي لا معبود بحق غيره، عليه توكلت في جميع أموري، وإليه توبتي.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: مثل هذا الإرسال اللي أرسلنا به الرسل السابقين إلى أممهم؛ أرسلناك - يا رسول الله - إلى أمتك؛ لتقرأ عليهم القرآن اللي أوحيناه إليك، فهو كاف في الدلالة على صدقك، لكن حال قومك أنهم يجحدون هذه الآية؛ لأنهم يكفرون بالرحمن حيث يشركون معه غيره، قل لهم - يا رسول الله -: الرحمن اللي تشركون به غيره هو ربي اللي لا معبود بحق غيره، عليه توكلت في جميع أموري، وإليه توبتي. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 30 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 30 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:31",
+      "surah_id": 13,
+      "ayah_number": 31,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ولو كان من صفات كتاب من الكتب الإلهية أن تزال به الجبال عن أماكنها، أو تشقق به الأرض فتستحيل أنهارًا وعيونًا، أو يقرأ على الموتى فيصيروا أحياء - لكان هذا القرآن المنزل عليك - أيها الرسول - فهو واضح البرهان، عظيم التأثير لو أنهم كانوا أتقياء القلوب، لكنهم جاحدون. بل لله الأمر كله في إنزال المعجزات وغيرها، أفلم يعلم المؤمنون بالله أنَّه لو يشاء الله هداية الناس جميعًا دون إنزال آيات لهداهم جميعًا دونها؟ لكنه لم يشأ ذلك، ولا يزال الذين كفروا بالله تصيبهم بما عملوا من الكفر والمعاصي داهية شديدة تقرعهم، أو تنزل تلك الداهية قريبًا من دارهم، حتى يأتي وعد الله بنزول العذاب المتصل، إن الله لا يترك إنجاز ما وعد به إذا جاء وقته المحدد له.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولو كان من صفات كتاب من الكتب الإلهية أن تزال به الجبال عن أماكنها، أو تشقق به الأرض فتستحيل أنهارًا وعيونًا، أو يقرأ على الموتى فيصيروا أحياء - لكان هذا القرآن المنزل عليك - يا رسول الله - فهو واضح البرهان، عظيم التأثير لو أنهم كانوا أتقياء القلوب، لكنهم جاحدون. بل لله الأمر كله في إنزال المعجزات وغيرها، أفلم يعلم المؤمنون بالله أنَّه لو يشاء الله هداية الناس جميعًا دون إنزال آيات لهداهم جميعًا دونها؟ لكنه لم يشأ ذلك، ولا يزال اللي كفروا بالله تصيبهم بما عملوا من الكفر والمعاصي داهية شديدة تقرعهم، أو تنزل تلك الداهية قريبًا من دارهم، حتى يأتي وعد الله بنزول العذاب المتصل، إن الله لا يترك إنجاز ما وعد به إذا جاء وقته المحدد له. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 31 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 31 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:32",
+      "surah_id": 13,
+      "ayah_number": 32,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ولستَ أول رسول كذب به قومه وسخروا منه، فقد استهزأت أمم من قبلك - أيها الرسول - برسلها وكذبوا بهم، فأمهلت الذين كفروا برسلهم حتى ظنوا أني غير مهلكهم، ثم أخذتهم بعد الإمهال بصنوف العذاب، فكيف رأيت عقابي لهم؟ لقد كان عقابًا شديدًا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولستَ أول رسول كذب به قومه وسخروا منه، فقد استهزأت أمم من قبلك - يا رسول الله - برسلها وكذبوا بهم، فأمهلت اللي كفروا برسلهم حتى ظنوا أني غير مهلكهم، ثم أخذتهم بعد الإمهال بصنوف العذاب، فكيف رأيت عقابي لهم؟ لقد كان عقابًا شديدًا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 32 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 32 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:33",
+      "surah_id": 13,
+      "ayah_number": 33,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "أفمن هو قائم بحفظ أرزاق جميع الخلق رقيب على كل نفس بما كسبت من عمل، فيجازيها على أعمالها، أولى أن يُعْبد، أم هذه الأصنام التي لا حق لها أن تعبد؟ وقد جعلها الكفار شركاء لله ظلمًا وزورًا، قل لهم - أيها الرسول -: سموا لنا الشركاء الذين عبدتموهم مع الله إن كنتم صادقين في دعواكم، أم تخبرون الله بما لا يعلم في الأرض من الشركاء، أم تخبرونه بظاهر من القول لا حقيقة له؟ بل حسّن الشيطان للذين كفروا تدبيرهم السيء، فكفروا بالله، وصرفهم عن سبيل الرشاد والهداية، ومن يضلل الله عن سبيل الرشاد فليس له من هاد يهديه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: أفمن هو قائم بحفظ أرزاق جميع الخلق رقيب على كل نفس بما كسبت من عمل، فيجازيها على أعمالها، أولى أن يُعْبد، أم هذه الأصنام اللي لا حق لها أن تعبد؟ وقد جعلها الكفار شركاء لله ظلمًا وزورًا، قل لهم - يا رسول الله -: سموا لنا الشركاء اللي عبدتموهم مع الله إن كنتم صادقين في دعواكم، أم تخبرون الله بما لا يعلم في الأرض من الشركاء، أم تخبرونه بظاهر من القول لا حقيقة له؟ بل حسّن الشيطان للذين كفروا تدبيرهم السيء، فكفروا بالله، وصرفهم عن سبيل الرشاد والهداية، ومن يضلل الله عن سبيل الرشاد فليس له من هاد يهديه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 33 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 33 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:34",
+      "surah_id": 13,
+      "ayah_number": 34,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "لهم عذاب في الحياة الدنيا بما ينالهم من القتل والأسر على أيدي المؤمنين، ولعذاب الآخرة الذي ينتظرهم أشدّ عليهم وأثقل من عذاب الدنيا؛ لما فيه من الشدة والدوام الذي لا ينقطع، وليس لهم مانع يحميهم من عذاب الله يوم القيامة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: لهم عذاب في الحياة الدنيا بما ينالهم من القتل والأسر على أيدي المؤمنين، ولعذاب الآخرة اللي ينتظرهم أشدّ عليهم وأثقل من عذاب الدنيا؛ لما فيه من الشدة والدوام اللي لا ينقطع، وليس لهم مانع يحميهم من عذاب الله يوم القيامة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 34 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 34 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:35",
+      "surah_id": 13,
+      "ayah_number": 35,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "صفة الجنة التي وعد الله بها المتقين له بامتثال أوامره واجتناب نواهيه أنها تجري من تحت قصورها وأشجارها الأنهار، ثمارها دائمة لا تنقطع، عكس ثمار الدنيا، وظلها دائم لا يزول، ولا يتقلص، تلك هي عاقبة الذين اتقوا الله بامتثال أوامره واجتناب نواهيه، وعاقبة الكافرين النار يدخلونها ماكثين فيها أبدًا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: صفة الجنة اللي وعد الله بها المتقين له بامتثال أوامره واجتناب نواهيه أنها تجري من تحت قصورها وأشجارها الأنهار، ثمارها دائمة لا تنقطع، عكس ثمار الدنيا، وظلها دائم لا يزول، ولا يتقلص، تلك هي عاقبة اللي اتقوا الله بامتثال أوامره واجتناب نواهيه، وعاقبة الكافرين النار يدخلونها ماكثين فيها أبدًا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 35 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 35 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:36",
+      "surah_id": 13,
+      "ayah_number": 36,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "والذين أعطيناهم التوراة من اليهود، والذين أعطيناهم الإنجيل من النصارى، يفرحون بما أنزل عليك -أيها الرسول- لموافقته لبعض ما أنزل عليهم، ومن طوائف اليهود والنصارى من ينكر بعض ما أنزل إليك مما لا يتفق مع أهوائهم، أو مما يصفهم بالتبديل والتحريف، قل لهم - أيها الرسول -: إنما أمرني الله أن أعبده وحده، ولا أشرك به غيره، إليه وحده أدعو ولا أدعو غيره، وإليه وحده مرجعي، وبهذا جاءت التوراة والإنجيل.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: والذين أعطيناهم التوراة من اليهود، والذين أعطيناهم الإنجيل من النصارى، يفرحون بما أنزل عليك -يا رسول الله- لموافقته لبعض ما أنزل عليهم، ومن طوائف اليهود والنصارى من ينكر بعض ما أنزل إليك مما لا يتفق مع أهوائهم، أو مما يصفهم بالتبديل والتحريف، قل لهم - يا رسول الله -: إنما أمرني الله أن أعبده وحده، ولا أشرك به غيره، إليه وحده أدعو ولا أدعو غيره، وإليه وحده مرجعي، وبهذا جاءت التوراة والإنجيل. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 36 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 36 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:37",
+      "surah_id": 13,
+      "ayah_number": 37,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ومثل إنزالنا الكتب السابقة بألسنة أقوامها أنزلنا عليك - أيها الرسول - القرآن قولًا فصلًا مبينًا للحق عربيًّا، ولئن اتبعت - أيها الرسول- أهواء أهل الكتاب في مساومتهم لك بحذف ما لا يتفق مع أهوائهم بعدما جاءك من العلم الذي علمك الله إياه، فليس لك من الله ولي يتولى أمرك، وينصرك على أعدائك، وليس لك مانع يمنعك من عذابه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ومثل إنزالنا الكتب السابقة بألسنة أقوامها أنزلنا عليك - يا رسول الله - القرآن قولًا فصلًا مبينًا للحق عربيًّا، ولئن اتبعت - يا رسول الله- أهواء أهل الكتاب في مساومتهم لك بحذف ما لا يتفق مع أهوائهم بعدما جاءك من العلم اللي علمك الله إياه، فليس لك من الله ولي يتولى أمرك، وينصرك على أعدائك، وليس لك مانع يمنعك من عذابه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 37 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 37 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:38",
+      "surah_id": 13,
+      "ayah_number": 38,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ولقد أرسلنا رسلًا من قبلك -أيها الرسول - من البشر، فلست بدعًا من الرسل، وجعلنا لهم أزواجًا، وجعلنا لهم أولادًا كسائر البشر، ولم نجعلهم ملائكة لا يتزوجون ولا ينجبون، وأنت من هؤلاء الرسل الذين هم بشر يتزوجون وينجبون، فلماذا يعجب المشركون من كونك كذلك؟ ولا يصح لرسول أن يأتي من عنده بآية إلا إن أذن الله بإتيانه بها، لكل أمر قضاه الله كتاب ذكر فيه ذلك، وأجل لا يتقدم ولا يتأخر.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ولقد أرسلنا رسلًا من قبلك -يا رسول الله - من البشر، فلست بدعًا من الرسل، وجعلنا لهم أزواجًا، وجعلنا لهم أولادًا كسائر البشر، ولم نجعلهم ملائكة لا يتزوجون ولا ينجبون، وأنت من هؤلاء الرسل اللي هم بشر يتزوجون وينجبون، فلماذا يعجب المشركون من كونك كذلك؟ ولا يصح لرسول أن يأتي من عنده بآية إلا إن أذن الله بإتيانه بها، لكل أمر قضاه الله كتاب ذكر فيه ذلك، وأجل لا يتقدم ولا يتأخر. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 38 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 38 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:39",
+      "surah_id": 13,
+      "ayah_number": 39,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "يزيل الله ما يشاء إزالته من خير أو شر أو سعادة أو شقاء وغيرها، ويثبت ما يشاء منها، وعنده اللوح المحفوظ، فهو مرجع كل ذلك، وما يظهر من محو أو إثبات مطابق لما هو فيه.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: يزيل الله ما يشاء إزالته من خير أو شر أو سعادة أو شقاء وغيرها، ويثبت ما يشاء منها، وعنده اللوح المحفوظ، فهو مرجع كل ذلك، وما يظهر من محو أو إثبات مطابق لما هو فيه. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 39 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 39 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:40",
+      "surah_id": 13,
+      "ayah_number": 40,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وإن أريناك - أيها النبي - بعض ما نعدهم به من العذاب قبل موتك فذلك إلينا، أو أمتناك قبل أن نريك إياه فليس عليك إلا تبليغ ما أمرناك بتبليغه، وليس عليك مجازاتهم ولا محاسبتهم، فذلك علينا.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وإن أريناك - أيها النبي - بعض ما نعدهم به من العذاب قبل موتك فذلك إلينا، أو أمتناك قبل أن نريك إياه فليس عليك إلا تبليغ ما أمرناك بتبليغه، وليس عليك مجازاتهم ولا محاسبتهم، فذلك علينا. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 40 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 40 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:41",
+      "surah_id": 13,
+      "ayah_number": 41,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "أَوَلم يشاهد هؤلاء الكفار أنا نأتي أرض الكفر ننقصها من أطرافها بنشر الإسلام، وفتح المسلمين لها، والله يحكم ويقضي بما يشاء بين عباده، ولا أحد يتعقب حكمه بنقض أو تغيير أو تبديل، وهو سبحانه سريع الحساب، يحاسب الأولين والآخرين في يوم واحد.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: أَوَلم يشاهد هؤلاء الكفار أنا نأتي أرض الكفر ننقصها من أطرافها بنشر الإسلام، وفتح المسلمين لها، والله يحكم ويقضي بما يشاء بين عباده، ولا أحد يتعقب حكمه بنقض أو تغيير أو تبديل، وهو سبحانه سريع الحساب، يحاسب الأولين والآخرين في يوم واحد. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 41 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 41 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:42",
+      "surah_id": 13,
+      "ayah_number": 42,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "وقد مكرت الأمم السابقة بأنبيائها، وكادت لهم، وكذبوا بما جاؤوا به، فماذا فعلوا بتدبيرهم لهم؟ لا شيء؛ لأن التدبير الفاعل هو تدبير الله لا غيره، كما أنه سبحانه هو الذي يعلم جميعَ أعمال الخلق كلهم، لا يخفى عليه شيء منها، وعندئذ سيعلم هؤلاء المكذبون كم كانوا مخطئين في عدم الإيمان بالله، وكم كان المؤمنون مصيبين، فحازوا بذلك الجنة والعاقبة الحسنة.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: وقد مكرت الأمم السابقة بأنبيائها، وكادت لهم، وكذبوا بما جاؤوا به، فماذا فعلوا بتدبيرهم لهم؟ لا شيء؛ لأن التدبير الفاعل هو تدبير الله لا غيره، كما أنه سبحانه هو اللي يعلم جميعَ أعمال الخلق كلهم، لا يخفى عليه شيء منها، وعندئذ سيعلم هؤلاء المكذبون كم كانوا مخطئين في عدم الإيمان بالله، وكم كان المؤمنون مصيبين، فحازوا بذلك الجنة والعاقبة الحسنة. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 42 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 42 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "13:43",
+      "surah_id": 13,
+      "ayah_number": 43,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.3.0-draft",
+      "body": {
+        "classical_ar": "ويقول الذين كفروا: لست - يا محمد - مرسلًا من الله، قل لهم - أيها الرسول -: كفى بالله شاهدًا بيني وبينكم على أني مرسل من ربي إليكم، ومن عنده علم من الكتب السماوية التي جاء فيها نَعْتِي، ومن كان الله شاهدًا بصدقه، فلا يضره تكذيب من كذّب.",
+        "egyptian_ar": "المعنى بطريقة ميسّرة: ويقول اللي كفروا: لست - يا محمد - مرسلًا من الله، قل لهم - يا رسول الله -: كفى بالله شاهدًا بيني وبينكم على أني مرسل من ربي إليكم، ومن عنده علم من الكتب السماوية اللي جاء فيها نَعْتِي، ومن كان الله شاهدًا بصدقه، فلا يضره تكذيب من كذّب. ده شرح تعليمي بالمصرية المفهومة مبني على المعنى السابق، ومش فتوى؛ محتاج مراجعة علمية ولغوية قبل أي نشر."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "سياق الآية 43 من سورة الرعد.",
+        "egyptian_ar": "سياق الآية 43 من سورة الرعد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "تدبّر معنى الآية من مصدر موثوق",
+        "عدم إضافة تفاصيل غير مثبتة"
+      ],
+      "benefits_ar": [
+        "ربط الفهم بالعمل الصالح دون غلو"
+      ],
+      "editorial_notes": [
+        "Asbab left empty unless separately verified.",
+        "Egyptian layer is AI-assisted pedagogical paraphrase for human review.",
+        "Classical layer attributed to Al-Mukhtasar; CC BY 4.0 claimed by Tafsir Center dataset — confirm mirror/edition before Published."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "Draft classical layer from Arabic Al-Mukhtasar via spa5k cache. Official HF dataset tafsircenter/tafsir-mcp-data + LICENSE-DATA claim CC BY 4.0 with attribution to Tafsir Center (https://tafsir.net). Confirm spa5k mirror matches Center edition before Published. Access 2026-11-17.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "jalalayn_ar_pd_work",
+          "name_ar": "تفسير الجلالين",
+          "name_en": "Tafsir al-Jalalayn",
+          "author_ar": "المحلي والسيوطي",
+          "author_en": "al-Mahalli and al-Suyuti",
+          "license_note": "Underlying classical work commonly treated as public domain. Modern editions/typesetting may be copyrighted — cite thematically only here; no modern edition text bundled.",
+          "content_version": "0.3.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

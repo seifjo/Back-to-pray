@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_ibrahim_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 3,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "14:sec:01",
+      "surah_id": 14,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 18,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الرسول والهداية",
+      "title_en": "Messengers and guidance",
+      "body": {
+        "classical_ar": "إرسال الرسل بلسان قومهم وهلاك الظالمين بعد الإنذار.",
+        "egyptian_ar": "السورة بتبدأ بإن الله ابتعث موسى بآيات.\n\nكل رسول بيكلم قومه بلغتهم.\n\nوبعد الإنذار الظالمين راحوا.\n\nالدرس: الرسالة واضحة، والاختيار على البشر."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "14:sec:02",
+      "surah_id": 14,
+      "order": 2,
+      "ayah_from": 19,
+      "ayah_to": 34,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "دعاء إبراهيم",
+      "title_en": "Ibrahim's supplication",
+      "body": {
+        "classical_ar": "دعاء أمن وطعام ورحمة لبيته وبنيه وإعمار البيت.",
+        "egyptian_ar": "إبراهيم يدعو: رب اجعل هذا البلد آمنا، وارزق أهله من الثمرات.\n\nويدعو لأولاده بالصلاة والطهارة.\n\nيعني بناء المجتمع يبدأ بالدعاء والعبادة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "14:sec:03",
+      "surah_id": 14,
+      "order": 3,
+      "ayah_from": 35,
+      "ayah_to": 52,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الكافرون ويوم القيامة",
+      "title_en": "Disbelievers and judgment",
+      "body": {
+        "classical_ar": "مثل الدنيا، حسرة الكافرين، وحوارهم في النار.",
+        "egyptian_ar": "ربنا يشبّه الدنيا بزرع يذبل.\n\nالكافر يتمنى لو أسلم يوم القيامة.\n\nوالكلام في النار بيورينا إن التكبر نهايته ندم.\n\nفلازم نقرر قبل فوات الأوان."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1293 @@
+{
+  "_meta": {
+    "pack_id": "prophets_index_v02",
+    "status": "validation_required",
+    "count": 25,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true
+  },
+  "items": [
+    {
+      "prophet_id": "adam",
+      "order_index": 1,
+      "name_ar": "آدم",
+      "name_en": "Adam",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "سيدنا آدم عليه السلام هو أول البشر الذي ذكره القرآن باسمه في قصة الخلق والاستخلاف.\n\nالقرآن يبيّن أن الله خلق آدم، وجعله خليفة في الأرض، وعلّمه الأسماء، وأمر الملائكة بالسجود فسجدوا إلا إبليس، ثم يذكر ابتلاء الشجرة وتوبة آدم، ثم الهبوط إلى الأرض.\n\nهذه المقدمة التعليمية تقتصر على المعاني الظاهرة من آيات القرآن، دون إضافة تفاصيل غير ثابتة.",
+        "egyptian_ar": "خلينا نتعرف على سيدنا آدم عليه السلام بهدوء ووضوح.\n\nسيدنا آدم هو أول إنسان يذكره القرآن في قصة بداية البشر.\n\nربنا سبحانه وتعالى خلقه، وجعله خليفة في الأرض، وعلّمه أسماءً كثيرة، وأمر الملائكة إنهم يسجدوا له، فسجدوا كلهم إلا إبليس رفض.\n\nوبعد كده، القرآن بيشرح موقف الشجرة اللي ربنا نهى عنها، وبعدين توبة آدم، وبعدين النزول إلى الأرض.\n\nإحنا هنا هنمشي مع اللي ثبت في القرآن، من غير ما نزوّد أحداث أو حوارات مش موجودة في النص."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقدّم آدم عليه السلام بوصفه أبا البشر في سياق الخلق، ولا يفصّل سلسلة نسب أرضية قبل وجوده؛ لأنه أول إنسان في هذا البيان القرآني.",
+        "egyptian_ar": "في موضوع النسب: القرآن بيعرّفنا بآدم على إنه بداية البشر في القصة دي.\n\nيعني مفيش «نسب قبل آدم» بالمعنى البشري العادي، لأنه أول إنسان في البيان القرآني.\n\nوده مهم علشان القارئ ما يدورش على تفاصيل مش مذكورة في الوحي."
+      },
+      "mission_summary": {
+        "classical_ar": "المحاور الثابتة في قصة آدم عليه السلام من القرآن: الاستخلاف في الأرض، تعليم الأسماء، أمر السجود وامتناع إبليس، السكن في الجنة مع النهي عن الشجرة، وسوسة الشيطان، التوبة، ثم الهبوط إلى الأرض مع استمرار الهداية لمن اتبعها.",
+        "egyptian_ar": "لو حبينا نلخّص قصة آدم من القرآن في نقاط واضحة:\n\nأولًا: ربنا جعله خليفة في الأرض.\n\nثانيًا: ربنا علّمه الأسماء.\n\nثالثًا: أمر الملائكة بالسجود، وإبليس رفض بسبب الكبر.\n\nرابعًا: السكن في الجنة مع النهي عن الاقتراب من شجرة معيّنة.\n\nخامسًا: الشيطان وسوس، فحصلت المخالفة، وبعدين جت التوبة.\n\nسادسًا: الهبوط إلى الأرض، مع إن باب الهداية مفتوح لمن اتبعها.\n\nكل ده ثابت في القرآن، ومش محتاجين نزوّد عليه قصص زيادة."
+      },
+      "quran_passage_ayah_ids": [
+        "2:30",
+        "2:31",
+        "2:34",
+        "2:35",
+        "2:36",
+        "2:37",
+        "7:11",
+        "7:19",
+        "7:23",
+        "20:115",
+        "20:120",
+        "20:122"
+      ],
+      "chronology_certainty_note": "الترتيب هنا ترتيب تعليمي مستند إلى تسلسل المعاني في البقرة والأعراف وطه. أي تفصيل زمني خارج النص القرآني يُترك حتى يثبت عند المراجع.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Existing AlNoor Quran text; used as reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally treated as public domain. Cited thematically; no fabricated page numbers; no verbatim modern edition bundled.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "idris",
+      "order_index": 2,
+      "name_ar": "إدريس",
+      "name_en": "Idris",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "إدريس عليه السلام من الأنبياء الذين ذكرهم القرآن في سياق الصدق والنبوة، وقال فيه: ورفعناه مكانًا عليًا (19:57).\n\nلا تُنقل تفاصيل نسبية أو زمنية خارج ما ثبت في القرآن.",
+        "egyptian_ar": "خلينا نتعرف على سيدنا إدريس عليه السلام بهدوء.\n\nالقرآن ذكره وصفه بإنه صدّيق نبي، ورفع الله مكانًا عليًا — والآيات المرجعية: 19:56 و19:57.\n\nمفيش في القرآن تفاصيل طويلة عن حياته، فإحنا هنمشي على المعنى الظاهر من النص من غير اختراع قصص."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن لا يفصّل سلسلة نسب إدريس؛ يكتفي بوصفه نبيًا صدّيقًا ضمن سياق سورة مريم.",
+        "egyptian_ar": "النسب التفصيلي لسيدنا إدريس مش مذكور بالتفصيل في القرآن؛ المذكور هو وصفه كنبي صدّيق."
+      },
+      "mission_summary": {
+        "classical_ar": "محاور القرآن: الصدق، النبوة، الرفع إلى مقام عليّ — مراجع: 19:56، 19:57.",
+        "egyptian_ar": "من الآيات 19:56 و19:57: إنه نبي صدّيق، وليه مكانة عند ربنا — من غير نزود تفاصيل مش في القرآن."
+      },
+      "quran_passage_ayah_ids": [
+        "19:56",
+        "19:57"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 19:56، 19:57. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "nuh",
+      "order_index": 3,
+      "name_ar": "نوح",
+      "name_en": "Nuh",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "سيدنا نوح عليه السلام من أولى العزم، أرسله الله إلى قومه يدعوهم إلى عبادة الله وحده وينذرهم العذاب.\n\nالقرآن يفصّل طول دعوته، وإعراض أكثر قومه، وبناء السفينة، والطوفان، ونجاة المؤمنين.",
+        "egyptian_ar": "خلينا نتعرف على سيدنا نوح عليه السلام.\n\nسيدنا نوح رسول عظيم، ربنا أرسله لقومه يدعوهم لعبادة الله وحده، ويحذّرهم من العذاب.\n\nالقرآن بيشرح إن الدعوة اخدت وقت طويل، وإن أغلب قومه رفضوا، وبعدين جاء أمر بناء السفينة، وبعدين الطوفان، ونجا اللي آمنوا.\n\nإحنا هنا هنحكي القصة من القرآن، من غير اختراع تفاصيل زيادة."
+      },
+      "lineage_background": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "mission_summary": {
+        "classical_ar": "محاور دعوة نوح في القرآن: التوحيد، الإنذار، الصبر الطويل، السفينة، الطوفان، ونجاة المؤمنين.",
+        "egyptian_ar": "دعوة نوح باختصار: وحّدوا ربنا، وصَبر طويل على التكذيب، وبعدين السفينة والطوفان، ونجاة المؤمنين."
+      },
+      "quran_passage_ayah_ids": [
+        "7:59",
+        "11:25",
+        "11:36",
+        "11:37",
+        "11:40",
+        "23:23",
+        "26:105",
+        "71:1",
+        "71:5",
+        "71:21"
+      ],
+      "chronology_certainty_note": "التسلسل تعليمي من سور الأعراف وهود والمؤمنون والشعراء ونوح. أي تفصيل زمني خارج النص يُترك للمراجعة.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "hud",
+      "order_index": 4,
+      "name_ar": "هود",
+      "name_en": "Hud",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "هود عليه السلام أُرسل إلى قوم عاد الذين ذكر القرآن قوتهم وطغيانهم، فدعاهم إلى الله وحده (7:65، 11:50، 46:21).\n\nالقصة في القرآن: الإنذار، الإعراض، ثم إهلاك القوم بعذاب ربهم.",
+        "egyptian_ar": "سيدنا هود عليه السلام رسول لقوم عاد.\n\nالقرآن وصف عاد إنهم كانوا قويين في الأرض، وهود دعاهم لتوحيد الله — الآيات: 7:65 و11:50 و46:21.\n\nالقصة في النص: دعوة، رفض، عذاب. هنحكي من القرآن بس."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربط هودًا بعاد دون تفصيل نسب بعيد عن سياق الدعوة.",
+        "egyptian_ar": "سيدنا هود مرتبط في القرآن بقوم عاد؛ من غير ما ندخل في تفاصيل نسب مش ظاهرة في الآيات."
+      },
+      "mission_summary": {
+        "classical_ar": "الدعوة، التكذيب، العذاب — مراجع: 7:65، 11:50، 46:21.",
+        "egyptian_ar": "دعوة لرب واحد، قوم رفضوا، عذاب نزل — ده إطار القرآن في الآيات دي."
+      },
+      "quran_passage_ayah_ids": [
+        "7:65",
+        "11:50",
+        "46:21"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 7:65، 11:50، 46:21. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "salih",
+      "order_index": 5,
+      "name_ar": "صالح",
+      "name_en": "Salih",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "صالح عليه السلام دعا ثمود إلى عبادة الله وحذّرهم من طغيانهم (7:73، 11:61، 27:45).\n\nمن أعظم محاور القصة في القرآن: ناقة الله آية مُعطاة لهم فعقروها فاستحقوا العذاب.",
+        "egyptian_ar": "سيدنا صالح عليه السلام بعث لقوم ثمود.\n\nالقرآن بيقول إنه نبّأهم ودعاهم لربهم — 7:73 و11:61 و27:45.\n\nوفيه آية مشهورة: ناقة الله علامة، لما عقروها جه العذاب. هنمشي على النص."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربط صالحًا بثمود في سياق الدعوة دون نسب مطوّل.",
+        "egyptian_ar": "سيدنا صالح مرتبط بثمود في الآيات؛ التفاصيل النسبية الزائدة نسيبها للمراجعة."
+      },
+      "mission_summary": {
+        "classical_ar": "التوحيد، الناقة آية، العقوق، العذاب — 7:73، 11:61، 27:45.",
+        "egyptian_ar": "دعوة، آية الناقة، تعدّي القوم، عذاب — من غير حكايات زيادة."
+      },
+      "quran_passage_ayah_ids": [
+        "7:73",
+        "11:61",
+        "27:45"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 7:73، 11:61، 27:45. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "ibrahim",
+      "order_index": 6,
+      "name_ar": "إبراهيم",
+      "name_en": "Ibrahim",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "إبراهيم عليه السلام خليل الرحمن وإمام للناس، والقرآن يعرض محاجّته لقومه في التوحيد، وموقفه من الأصنام، ونجاته من النار، وبناء البيت مع إسماعيل، وضيوفه المبشّرين.\n\nالقصة في القرآن مركّزة على الدعوة والتوحيد والتوكل، دون تفاصيل إسرائيلية كحقائق.",
+        "egyptian_ar": "خلينا نتعرف على سيدنا إبراهيم عليه السلام.\n\nالقرآن بيعرضه خليلًا للرحمن وإمامًا للناس، وبيفصّل قصة دعوته لعبادة الله وحده، وكسر حجج الشرك، وموقفه الشجاع أمام قومه، ثم نجاته من النار، وبناء الكعبة مع إسماعيل، وبعدين قصة الضيوف المبشّرين.\n\nإحنا هنمشي على ما ثبت في القرآن، من غير اختراع حوارات ولا مشاهد تمثيلية."
+      },
+      "lineage_background": {
+        "classical_ar": "يُذكر في القرآن أنه أتى أباه وقومه ببرهان ليبين لهم بطلان ما يعبدون من دون الله، دون تفصيل نسبي يُجزم به كله هنا.",
+        "egyptian_ar": "القرآن بيركز على رسالة إبراهيم مع قومه وأبيه في التوحيد، مش على تفاصيل نسبية كاملة نجزم بيها كلها هنا."
+      },
+      "mission_summary": {
+        "classical_ar": "محاور القرآن: التوحيد، محاجّة القوم، الأصنام والنار، إقامة شعائر البيت مع إسماعيل، البشرى بالولد وحفظ اللوت.",
+        "egyptian_ar": "دعوة إبراهيم باختصار: وحّدوا ربنا، اكشفوا بطلان الأصنام، توكّلوا في النجاة، أقيموا البيت، وخذوا العبرة من البشّرات الإلهية."
+      },
+      "quran_passage_ayah_ids": [
+        "2:124",
+        "2:125",
+        "6:74",
+        "6:79",
+        "11:69",
+        "21:51",
+        "21:68",
+        "37:83",
+        "51:24"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من سور الأنعام والأنبياء وصافات وإبراهيم وهود. لا نجزم بتسلسل زمني مطلق خارج النص.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "lut",
+      "order_index": 7,
+      "name_ar": "لوط",
+      "name_en": "Lut",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "لوط عليه السلام من المرسلين، دعا قومه إلى الطاعة ونهاهم عما ذمّه القرآن من الفاحشة (7:80، 11:77، 15:61، 26:160).\n\nالقصة: الإنذار، استكبار القوم، نجاة لوط وأهله المؤمنين، وإهلاك المعاندين.",
+        "egyptian_ar": "سيدنا لوط عليه السلام رسول لقومه.\n\nالقرآن ذكر دعوته وتحذيره وما فعله قومه — آيات مثل 7:80 و11:77 و15:61 و26:160.\n\nوفيه نجاة للمؤمنين وإهلاك للمكذبين. هنحكي من القرآن فقط."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربط لوطًا بإبراهيم في بعض المواضع؛ نذكر الربط إذا ورد في مراجع البروفايل دون تفصيل زائد.",
+        "egyptian_ar": "لوط عليه السلام ظهر في القرآن قرب سياق إبراهيم في بعض الآيات؛ هنكتفي بالإطار القرآني."
+      },
+      "mission_summary": {
+        "classical_ar": "الدعوة، الفاحشة المنهي عنها، النجاة، العذاب — 7:80، 11:77، 15:61، 26:160.",
+        "egyptian_ar": "دعوة، تحذير، نجاة مؤمنين، عذاب مكذبين — ده خط القصة في الآيات دي."
+      },
+      "quran_passage_ayah_ids": [
+        "7:80",
+        "11:77",
+        "15:61",
+        "26:160"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 7:80، 11:77، 15:61، 26:160. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "ismail",
+      "order_index": 8,
+      "name_ar": "إسماعيل",
+      "name_en": "Ismail",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "إسماعيل عليه السلام ذُكر في القرآن بالصدق والنبوة، وبقيّة البيت مع إبراهيم (2:125)، وبأمر الذبح في سورة الصافات (37:101) كما ورد.\n\nلا تُقدَّم تفاصيل إسرائيلية كحقائق شرعية.",
+        "egyptian_ar": "سيدنا إسماعيل عليه السلام من الأنبياء الصادقين.\n\nالقرآن ذكره مع البيت ومع قصة الذبح في الصافات — 2:125 و19:54 و37:101.\n\nهنلتزم بالنص القرآني من غير إسرائيليات."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقدّمه ابنًا لإبراهيم في سياق البيت والذبح؛ لا نجزم بتفاصيل نسبية خارج النص.",
+        "egyptian_ar": "في القرآن هو ابن إبراهيم في سياق البيت والذبح؛ من غير تفاصيل زيادة."
+      },
+      "mission_summary": {
+        "classical_ar": "البيت، الصدق، النبوة، ابتلاء الذبح — 2:125، 19:54، 37:101.",
+        "egyptian_ar": "بيت الله، صدق ونبوة، وقصة الذبح كما في القرآن — الآيات دي مراجعنا."
+      },
+      "quran_passage_ayah_ids": [
+        "2:125",
+        "19:54",
+        "37:101"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 2:125، 19:54، 37:101. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "ishaq",
+      "order_index": 9,
+      "name_ar": "إسحاق",
+      "name_en": "Ishaq",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "إسحاق عليه السلام جاء في القرآن بشارة لإبراهيم وزوجه (11:71، 19:49) وبنعم الله عليه (37:112).\n\nلا تُزاد قصص نسبية غير ثابتة في الوحي.",
+        "egyptian_ar": "سيدنا إسحاق عليه السلام جاء في القرآن كبشرى بعد عمر طويل لإبراهيم — 11:71 و19:49 و37:112.\n\nهنقول اللي في القرآن بس، من غير تفاصيل مش مذكورة."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بإبراهيم بوصف الابن والبشارة.",
+        "egyptian_ar": "في النص هو ابن إبراهيم في سياق البشارة والنعمة."
+      },
+      "mission_summary": {
+        "classical_ar": "البشارة، النبوة، النعمة — 11:71، 19:49، 37:112.",
+        "egyptian_ar": "بشارة، نبي، نعمة ربنا — ثلاث محاور من الآيات دي."
+      },
+      "quran_passage_ayah_ids": [
+        "11:71",
+        "19:49",
+        "37:112"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 11:71، 19:49، 37:112. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "yaqub",
+      "order_index": 10,
+      "name_ar": "يعقوب",
+      "name_en": "Yaqub",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "يعقوب عليه السلام في القرآن: وصية لبنيه بالتوحيد (2:132)، وأب ليوسف في قصة سورة يوسف (12:4، 12:13).\n\nالقصة التعليمية ترتبط بصبره وفق ما قصّه القرآن في يوسف.",
+        "egyptian_ar": "سيدنا يعقوب عليه السلام ظهر في القرآن في موضعين مهمين: وصيته لبنيه بالتوحيد (2:132)، ودوره في قصة يوسف (12:4 و12:13).\n\nهنمشي مع اللي القرآن قاله عن صبره وإيمانه."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بإبراهيم وإسحاق في سياق الوصية، وبيوسف في سياق القصة.",
+        "egyptian_ar": "نسبه في القرآن مربوط بإبراهيم وإسحاق، وقصته مع يوسف واضحة في سورة يوسف."
+      },
+      "mission_summary": {
+        "classical_ar": "الوصية بالتوحيد، قصة يوسف، الصبر — 2:132، 12:4، 12:13.",
+        "egyptian_ar": "وصية لبنيه، قصة يوسف، وصبر على البلاء — ده إطار الآيات."
+      },
+      "quran_passage_ayah_ids": [
+        "2:132",
+        "12:4",
+        "12:13"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 2:132، 12:4، 12:13. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "yusuf",
+      "order_index": 11,
+      "name_ar": "يوسف",
+      "name_en": "Yusuf",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "يوسف عليه السلام ابن يعقوب، أكرمه الله برؤيا وابتلاه مكر إخوته والبئر والعبودية في مصر والسجن، ثم رفع مقامه وأحسن لقاء أهله — كما في سورة يوسف.\n\nهذه الفصول تقتصر على ما ورد في القرآن.",
+        "egyptian_ar": "سيدنا يوسف عليه السلام قصته كلها في سورة يوسف.\n\nمن رؤيا صغير، لمكر إخوانه، للبئر، ولمصر والسجن، وبعدين العز والعفو — القصة قرآنية واضحة.\n\nهنحكي من السورة بس، من غير مشاهد تمثيلية."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقدّمه: إني ليوسف وإني ليوسف وآبائي إبراهيم وإسحاق ويعقوب (12:4–6)؛ فهو في نسل الأنبياء دون تفاصيل نسبية زائدة.",
+        "egyptian_ar": "هو ابن يعقوب، وحفيد إبراهيم وإسحاق — ده ظاهر من أول القصة في 12:4."
+      },
+      "mission_summary": {
+        "classical_ar": "محاور السورة: الرؤيا، المكر، الصبر، العفو، الحكمة في تدبير مصر — مرجع آيات مختصرة: 12:4، 12:21، 12:54، 12:100.",
+        "egyptian_ar": "رؤيا، مكر، صبر، عفو، حكمة — دي خلاصة القصة في السورة."
+      },
+      "quran_passage_ayah_ids": [
+        "12:4",
+        "12:21",
+        "12:54",
+        "12:100"
+      ],
+      "chronology_certainty_note": "الترتيب مستند إلى تسلسل سورة يوسف؛ لا نجزم بتفاصيل زمنية خارج النص.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "ayyub",
+      "order_index": 12,
+      "name_ar": "أيوب",
+      "name_en": "Ayyub",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "أيوب عليه السلام ذكر في القرآن في سياق الصابرين: ابتلاء ثم دعاء وفرج (21:83، 38:41).\n\nتفاصيل طبّية أو زمنية للمرض خارج القرآن لا تُقدَّم كحقائق.",
+        "egyptian_ar": "سيدنا أيوب عليه السلام من الصابرين في القرآن.\n\nربنا ابتلاه، وهو دعا ربه، وجاء الفرج — 21:83 و38:41.\n\nمش هنحدّد نوع المرض أو مدته زيادة عن النص."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يذكره مع الصابرين دون نسب مطوّل في هاتين الآيتين.",
+        "egyptian_ar": "اسمه جاء في سياق الصبر والدعاء؛ من غير نسب طويل في الآيات المختصرة."
+      },
+      "mission_summary": {
+        "classical_ar": "الابتلاء، الدعاء، الفرج — 21:83، 38:41.",
+        "egyptian_ar": "ابتلاء، صبر ودعاء، ثم نعمة — ثلاث نقاط من الآيتين."
+      },
+      "quran_passage_ayah_ids": [
+        "21:83",
+        "38:41"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 21:83، 38:41. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "shuayb",
+      "order_index": 13,
+      "name_ar": "شعيب",
+      "name_en": "Shuayb",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "شعيب عليه السلام دعا أهل مدين إلى إقامة الوزن والقياس وعدم الإفساد في الأرض (7:85، 11:84، 26:177).\n\nالقصة في القرآن: دعوة، تكذيب، عذاب.",
+        "egyptian_ar": "سيدنا شعيب عليه السلام رسول لأهل مدين.\n\nالقرآن ذكر دعوته للعدل في الميزان وترك الإفساد — 7:85 و11:84 و26:177.\n\nبعدين التكذيب والعذاب زي ما القرآن قصّ."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بمدين في سياق الدعوة.",
+        "egyptian_ar": "هو نبي أهل مدين في الآيات — التفاصيل النسبية الزائدة تُراجع."
+      },
+      "mission_summary": {
+        "classical_ar": "العدل في التجارة، التوحيد، العذاب — 7:85، 11:84، 26:177.",
+        "egyptian_ar": "ميزان عادل، دعوة لله، عذاب المعاندين — ده خط الآيات."
+      },
+      "quran_passage_ayah_ids": [
+        "7:85",
+        "11:84",
+        "26:177"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 7:85، 11:84، 26:177. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "musa",
+      "order_index": 14,
+      "name_ar": "موسى",
+      "name_en": "Musa",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "موسى عليه السلام من أكثر الأنبياء ذكرًا في القرآن. يعرض القرآن نشأته في ظل طغيان فرعون، وإلقاءه في التابوت، ورعاية الله له، ثم فراره إلى مدين، ثم الوحي والآيات، ومواجهة فرعون والسحرة، ونجاة بني إسرائيل، والمعاهد بعد العبور.\n\nلا تُنقل تفاصيل التوراة أو الروايات الإسرائيلية كحقائق شرعية.",
+        "egyptian_ar": "خلينا نتعرف على سيدنا موسى عليه السلام.\n\nموسى من أكتر الأنبياء اللي القرآن اتكلم عنهم. القرآن بيمشي معانا في قصته خطوة بخطوة: ولادته وقت ظلم فرعون، والصندوق في النهر، ورعاية ربنا له، وبعدين شبابه في قصر فرعون، وبعدين حادث القتل والهروب لمدين، وبعدين الوحي والمعجزات، ومواجهة فرعون والسحرة، وعبور البحر، والدروس بعد النجاة.\n\nإحنا هنحكي من القرآن بس، من غير اختراع حوارات ولا مشاهد تمثيلية، ومن غير نقل تفاصيل التوراة كحقائق."
+      },
+      "lineage_background": {
+        "classical_ar": "يُذكر في القرآن أنه من بني إسرائيل، وأن أمه أُوحي إليها بحمله وإلقائه في التابوت وإرجاعه إليها لترضعه، كما في القصص وطه.",
+        "egyptian_ar": "القرآن بيقول إن موسى من بني إسرائيل، وأمه جالها وحي تحمله وتلقيه في الصندوق وترجع تاخده ترضعه — ده اللي هنشوفه في سور القصص وطه."
+      },
+      "mission_summary": {
+        "classical_ar": "محاور القرآن: النشأة والرعاية، الوحي والعصا، دعوة فرعون، الآيات والسحرة، إخراج بني إسرائيل، العبور، والعبر بعد النجاة.",
+        "egyptian_ar": "القصة باختصار: رعاية الله له من صغره، رسالته لفرعون بالحق، الآيات والمعجزات، نجاة المؤمنين، ودرس الوفاء بالعهد بعد العبور."
+      },
+      "quran_passage_ayah_ids": [
+        "20:9",
+        "28:7",
+        "26:10",
+        "7:103",
+        "2:51",
+        "10:90",
+        "20:77",
+        "28:3"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من سور القصص وطه والشعراء والأعراف ويونس. لا نجزم بتسلسل زمني مطلق خارج النص.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "harun",
+      "order_index": 15,
+      "name_ar": "هارون",
+      "name_en": "Harun",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "هارون عليه السلام أخو موسى ووزيره في القرآن، سأله موسى أن يشاركه في الرسالة (20:29)، وورد في قصة العجل مع بني إسرائيل (20:90، 7:142).\n\nلا تُزاد تفاصيل خارج النص القرآني.",
+        "egyptian_ar": "سيدنا هارون عليه السلام أخ موسى ونصيره في الدعوة.\n\nالآيات 20:29 و20:90 و7:142 بتحكي طلب موسى لمعونه، وقصة العجل مع القوم.\n\nهنلتزم بالقرآن."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقرنه بموسى أخًا نبيًا.",
+        "egyptian_ar": "في النص هو أخ موسى ونبي؛ ده الإطار الثابت."
+      },
+      "mission_summary": {
+        "classical_ar": "النصرة في الدعوة، قصة العجل، الشفاعة — 20:29، 20:90، 7:142.",
+        "egyptian_ar": "مع موسى في الرسالة، موقف العجل، طلب الشفاعة — من الآيات دي."
+      },
+      "quran_passage_ayah_ids": [
+        "20:29",
+        "20:90",
+        "7:142"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 20:29، 20:90، 7:142. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "dhul_kifl",
+      "order_index": 16,
+      "name_ar": "ذو الكفل",
+      "name_en": "Dhul-Kifl",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "ذو الكفل عليه السلام ذُكر في القرآن مع الصابرين (21:85، 38:48) دون تفصيل سيرة مطوّل.\n\nهويته التفصيلية عند العلماء محل كلام؛ لا نجزم بما لم يثبت في القرآن.",
+        "egyptian_ar": "سيدنا ذو الكفل عليه السلام اسمه جاء في القرآن مع الصابرين — 21:85 و38:48.\n\nالتفاصيل عن حياته مش واسعة في القرآن، فبنقول: ده يحتاج مراجعة علمية قبل أي جزم."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن لا يفصّل نسبه؛ يكتفي بالذكر مع الصابرين.",
+        "egyptian_ar": "النسب مش مفصّل؛ المذكور إنه من الصابرين في الآيات."
+      },
+      "mission_summary": {
+        "classical_ar": "الصبر، الذكر مع الأنبياء الصابرين — 21:85، 38:48.",
+        "egyptian_ar": "صبر وثبات مع جملة الأنبياء الصابرين — ده اللي نقدر نقوله من النص."
+      },
+      "quran_passage_ayah_ids": [
+        "21:85",
+        "38:48"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 21:85، 38:48. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "dawud",
+      "order_index": 17,
+      "name_ar": "داود",
+      "name_en": "Dawud",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "داود عليه السلام ذكر في القرآن بالملك والحكم والتسبيح (2:251، 38:17، 34:10).\n\nلا تُروى قصص موسعة من التوراة أو الأساطير كحقائق.",
+        "egyptian_ar": "سيدنا داود عليه السلام في القرآن: ملك، عدل، وذكر لتسبيح الجبال معه — 2:251 و38:17 و34:10.\n\nهنمشي على الآيات من غير قصص زيادة."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه ببني إسرائيل في سياق الملك والحكم.",
+        "egyptian_ar": "ظهر في سياق بني إسرائيل والملك — كما في الآيات المشار إليها."
+      },
+      "mission_summary": {
+        "classical_ar": "الملك، العدل، التسبيح — 2:251، 38:17، 34:10.",
+        "egyptian_ar": "ملك، قتل جالوت في سياق الآية، تسبيح — محاور القرآن هنا."
+      },
+      "quran_passage_ayah_ids": [
+        "2:251",
+        "38:17",
+        "34:10"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 2:251، 38:17، 34:10. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "sulayman",
+      "order_index": 18,
+      "name_ar": "سليمان",
+      "name_en": "Sulayman",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "سليمان عليه السلام ابن داود في القرآن، آتاه الله ملكًا وعلمًا ونعمًا كثيرة (27:15، 27:16، 34:12، 38:34).\n\nالقصص الزائدة عن طير الجن أو بلقيس تُعرض فقط بقدر ما ورد في القرآن.",
+        "egyptian_ar": "سيدنا سليمان عليه السلام ورث الملك والعلم عن داود — 27:15 و27:16 و34:12 و38:34.\n\nالقرآن ذكر نعم ربنا عليه زي فهم الحيوان والجن في سياق الآيات؛ مش هنزوّد قصص إسرائيلية."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقدّمه ابن داود نبيًا ملكًا.",
+        "egyptian_ar": "ابن داود، نبي وملك — ده ثابت في السورة والآيات."
+      },
+      "mission_summary": {
+        "classical_ar": "الملك، النعم، الشكر، الحكمة — 27:15، 27:16، 34:12، 38:34.",
+        "egyptian_ar": "ملك، نعم كثيرة، حكمة وشكر — خط القرآن في الآيات دي."
+      },
+      "quran_passage_ayah_ids": [
+        "27:15",
+        "27:16",
+        "34:12",
+        "38:34"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 27:15، 27:16، 34:12، 38:34. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "ilyas",
+      "order_index": 19,
+      "name_ar": "إلياس",
+      "name_en": "Ilyas",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "إلياس عليه السلام ذُكر في القرآن من الصابرين المحسنين (37:123، 6:85).\n\nلا تُنقل تفاصيل سيرية طويلة غير ثابتة في الوحي.",
+        "egyptian_ar": "سيدنا إلياس عليه السلام جاء ذكره في القرآن ضمن الأنبياء — 37:123 و6:85.\n\nالتفاصيل في القرآن مختصرة؛ هنحترم ده ومنختارعش حكايات."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يذكره بلا نسب مطوّل في المواضع المشار إليها.",
+        "egyptian_ar": "المذكور اسمه ووصفه في سياق الأنبياء؛ نسب تفصيلي مش هنا."
+      },
+      "mission_summary": {
+        "classical_ar": "الذكر مع الأنبياء، الصبر والإحسان — 37:123، 6:85.",
+        "egyptian_ar": "من الأنبياء الصالحين؛ الصبر والإحسان ثيمة الذكر."
+      },
+      "quran_passage_ayah_ids": [
+        "37:123",
+        "6:85"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 37:123، 6:85. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "al_yasa",
+      "order_index": 20,
+      "name_ar": "اليسع",
+      "name_en": "Al-Yasa",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "اليسع عليه السلام ذكر في القرآن في جملة الأنبياء (6:86، 38:48) دون سيرة مطوّلة.\n\nلا تُدرج الإسرائيليات كحقائق.",
+        "egyptian_ar": "سيدنا اليسع عليه السلام اسمه في القرآن مع الأنبياء — 6:86 و38:48.\n\nالقصة في الوحي مختصرة جدًا؛ بنقول اللي ثبت بس."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يذكره تبعًا لإلياس في بعض المواضع دون تفصيل نسبي.",
+        "egyptian_ar": "ذكره جاء قريبًا من سياق إلياس في بعض الآيات؛ من غير تفاصيل زائدة."
+      },
+      "mission_summary": {
+        "classical_ar": "الذكر في مجموعة الأنبياء — 6:86، 38:48.",
+        "egyptian_ar": "جزء من جملة الأنبياء في الآيتين — ده إطارنا."
+      },
+      "quran_passage_ayah_ids": [
+        "6:86",
+        "38:48"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 6:86، 38:48. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "yunus",
+      "order_index": 21,
+      "name_ar": "يونس",
+      "name_en": "Yunus",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "يونس عليه السلام ذكر في دعوته لقومه وفي قصة الخروج والظلمات ونجاته (10:98، 21:87، 37:139–148).\n\nالقصة قرآنية واضحة: دعوة، غضب، ابتلاء في الظلمات، ثم نجاة ومدح.",
+        "egyptian_ar": "سيدنا يونس عليه السلام — القرآن حكى دعوته وخروجه وابتلاءه ونجاته — 10:98 و21:87 و37:139.\n\nمش هنزوّد تفاصيل مش في السورة."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بقومه في سياق الدعوة والعذاب والنجاة.",
+        "egyptian_ar": "رسول لقومه؛ النص يركز على الدعوة والابتلاء."
+      },
+      "mission_summary": {
+        "classical_ar": "الدعوة، الظلمات، التوبة، النجاة — 10:98، 21:87، 37:139.",
+        "egyptian_ar": "دعوة، غضب وخروج، ظلمات، ثم نجاة — محاور القصة."
+      },
+      "quran_passage_ayah_ids": [
+        "10:98",
+        "21:87",
+        "37:139"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 10:98، 21:87، 37:139. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "zakariya",
+      "order_index": 22,
+      "name_ar": "زكريا",
+      "name_en": "Zakariya",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "زكريا عليه السلام ذكر في القرآن بدعائه ربه لولد يرثه ويورث من آل يعقوب (3:37، 19:2، 21:89)، وبشارة يحيى.",
+        "egyptian_ar": "سيدنا زكريا عليه السلام دعا ربه بخشوع إنه يوهب له ذرية صالحة — 3:37 و19:2 و21:89.\n\nالقرآن ردّ عليه بالبشارة بيحيى. هنمشي على النص."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بآل يعقوب وبخدمة مريم في بعض الآيات.",
+        "egyptian_ar": "من آل يعقوب؛ وذكر خدمته لريّ مريم في سورة آل عمران ومالك."
+      },
+      "mission_summary": {
+        "classical_ar": "الدعاء، البشارة، الوصية — 3:37، 19:2، 21:89.",
+        "egyptian_ar": "دعاء، بشارة بيحيى، ووصية بالعبادة — من الآيات."
+      },
+      "quran_passage_ayah_ids": [
+        "3:37",
+        "19:2",
+        "21:89"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 3:37، 19:2، 21:89. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "yahya",
+      "order_index": 23,
+      "name_ar": "يحيى",
+      "name_en": "Yahya",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "يحيى عليه السلام بشّر به القرآن من زكريا، وصفه بالحكم والعلم والطهارة (3:39، 19:12، 19:15).\n\nلا تُزاد قصص من الأناجيل كحقائق شرعية.",
+        "egyptian_ar": "سيدنا يحيى عليه السلام — ربنا بشّر به زكريا ووصفه في القرآن بحكم وعلم وطهارة — 3:39 و19:12 و19:15.\n\nمن غير نقل تفاصيل إنجيلية كحقائق."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يقدّمه ابن زكريا في سياق البشارة.",
+        "egyptian_ar": "ابن زكريا في النص — البشارة واضحة في سورة مريم وآل عمران."
+      },
+      "mission_summary": {
+        "classical_ar": "البشارة، الحكم، الطهارة، السلام — 3:39، 19:12، 19:15.",
+        "egyptian_ar": "بشارة، حكم وعلم، طهارة، سلام على يوم ولد — محاور الوصف القرآني."
+      },
+      "quran_passage_ayah_ids": [
+        "3:39",
+        "19:12",
+        "19:15"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 3:39، 19:12، 19:15. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "isa",
+      "order_index": 24,
+      "name_ar": "عيسى",
+      "name_en": "Isa",
+      "honorific": "عليه السلام",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "عيسى ابن مريم عليه السلام في القرآن: كليم الله ورسوله وروح منه وكلمة ألقاها إلى مريم (3:45، 4:171، 19:16).\n\nالقرآن يثبت معجزاته بإذن الله (5:110)، وينفي أن يكون إلهًا أو ثالث ثلاثة، وينفي صلبه (4:157).",
+        "egyptian_ar": "سيدنا عيسى عليه السلام في القرآن ابن مريم، رسول وكلمة من الله — مش إله.\n\nالقرآن ذكر معجزاته بإذن ربنا (5:110)، ونفى الصلب (4:157)، ونفى ألوهيته صريحًا (4:171).\n\nهنلتزم بالقرآن فقط — من غير أحداث إنجيلية كحقائق."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن ينسبه إلى مريم دون ذكر أب بشري: إنما عيسى ابن مريم رسول الله وكلمته ألقاها إلى مريم (4:171).",
+        "egyptian_ar": "القرآن قال: عيسى ابن مريم — من غير أب بشري في النص؛ كلمته من الله لها."
+      },
+      "mission_summary": {
+        "classical_ar": "البشارة، الميلاد، الرسالة، المائدة، نفي الصلب والألوهية — 3:45، 5:110، 19:16، 4:157، 4:171.",
+        "egyptian_ar": "بشارة، ولادة، دعوة، معجزات بإذن الله، نفي الصلب، نفي الألوهية — ده إطار الآيات."
+      },
+      "quran_passage_ayah_ids": [
+        "3:45",
+        "5:110",
+        "19:16",
+        "4:157",
+        "4:171"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من آل عمران ومريم والنساء والمائدة؛ لا تفاصيل زمنية من الأناجيل.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Isa content: Quran only — no Gospel events presented as facts.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "prophet_id": "muhammad",
+      "order_index": 25,
+      "name_ar": "محمد",
+      "name_en": "Muhammad",
+      "honorific": "ﷺ",
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "introduction": {
+        "classical_ar": "محمد ﷺ خاتم النبيين في القرآن (33:40)، وهو الرسول الكريم ذو الرحمة والأخلاق العظيمة (9:128، 48:29).\n\nتفاصيل السيرة الكاملة في قسم السيرة بمراجعها؛ هنا إطار قرآني مختصر.",
+        "egyptian_ar": "نبينا محمد ﷺ — القرآن قال إنه خاتم الأنبياء (33:40)، ووصفه برحمة وأخلاق عظيمة (9:128 و48:29).\n\nالقصة التفصيلية في قسم السيرة؛ هنا بس إطار من القرآن."
+      },
+      "lineage_background": {
+        "classical_ar": "القرآن يربطه بقريش في سور مكية ومكية-مدنية؛ النسب التفصيلي في السيرة لا في آيات الختام.",
+        "egyptian_ar": "من قريش — السياق القرآني والسيرة يتكملوا في قسم السيرة."
+      },
+      "mission_summary": {
+        "classical_ar": "خاتم النبوة، الرحمة، الأخلاق، صلاة وزكاة على النبي — 33:40، 48:29، 9:128، 33:56.",
+        "egyptian_ar": "ختام الرسالة، رحمة للعالمين، أخلاق عظيمة، وذكر الصلاة عليه — من الآيات المذكورة."
+      },
+      "quran_passage_ayah_ids": [
+        "33:40",
+        "48:29",
+        "9:128",
+        "33:56"
+      ],
+      "chronology_certainty_note": "الترتيب تعليمي من الآيات: 33:40، 48:29، 9:128، 33:56. لا نجزم بتسلسل زمني خارج النص القرآني.",
+      "sources": [
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Classical work cited thematically; no modern edition text bundled.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_maryam_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 4,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "19:sec:01",
+      "surah_id": 19,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 21,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "زكريا وولادة يحيى",
+      "title_en": "Zakariya and Yahya",
+      "body": {
+        "classical_ar": "دعاء زكريا، بشارة يحيى، ومريم وحراستها.",
+        "egyptian_ar": "زكريا عليه السلام يدعو ربنا وإنه كبر.\n\nربنا يبشره بيحيى ذكر ونبيًا وصيّدًا.\n\nوبنرى مريم في عزلة عبادة تحت حماية ربنا.\n\nالدرس: الدعاء الصادق واليقين بإجابة الله."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "19:sec:02",
+      "surah_id": 19,
+      "order": 2,
+      "ayah_from": 22,
+      "ayah_to": 40,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "مريم وعيسى وإبراهيم",
+      "title_en": "Maryam, Isa, and Ibrahim",
+      "body": {
+        "classical_ar": "ولادة عيسى، معجزة الكلام في المهد، ودعاء إبراهيم.",
+        "egyptian_ar": "مريم تلد عيسى بإذن الله، والناس تتعجب.\n\nالرضيع يتكلم في المهد دفاعًا عن أمه وتوحيدًا لله.\n\nوبعدها نرى إبراهيم يدعو ربّه بالولد الصالح.\n\nربنا يقدر على ما يشاء، والتوحيد ثابت في كل مشهد."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "19:sec:03",
+      "surah_id": 19,
+      "order": 3,
+      "ayah_from": 41,
+      "ayah_to": 65,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "موسى وهارون وإسماعيل",
+      "title_en": "Musa, Harun, and Ismail",
+      "body": {
+        "classical_ar": "ذكر الأنبياء والرحمة والهداية لقومهم.",
+        "egyptian_ar": "السورة تذكر موسى وهارون وإسماعيل باختصار مؤثر.\n\nكل نبي جاء يهدي قومه ويذكرهم برحمة الله.\n\nيعني القصص مش للزينة؛ للهداية والثبات على الحق."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "19:sec:04",
+      "surah_id": 19,
+      "order": 4,
+      "ayah_from": 66,
+      "ayah_to": 98,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "يوم القيامة والوصية",
+      "title_en": "Judgment and closing admonition",
+      "body": {
+        "classical_ar": "جلوس الرسل للشفاعة، صفات المؤمنين، وتحذير من اتباع الأهواء.",
+        "egyptian_ar": "يوم القيامة الناس يفزعون، والأنبياء يشهدون على أممهم.\n\nالمؤمنون هم أهل الرحمة والخشوع.\n\nوالخاتم يحذر من اللي يتبع هواه بغير علم.\n\nيعني آخر السورة بتردّنا للقرآن والسكينة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

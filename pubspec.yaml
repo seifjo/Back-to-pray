@@ -90,6 +90,9 @@ dependencies:
   audio_session: ^0.1.25
   hijri: ^3.0.1
   url_launcher: ^6.3.3
+  record: ^7.2.0
+  path: ^1.9.1
+  crypto: ^3.0.6
 
 dev_dependencies:
   flutter_test:
@@ -126,10 +129,18 @@ flutter:
   # To add assets to your application, add an assets section, like this:
   assets:
     - assets/images/
+    - assets/feature_illustrations/
     - assets/audio/
     - assets/Anashed/
     - assets/quran/
     - assets/hadith/
+    - assets/knowledge/
+    - assets/knowledge/tafsir/
+    - assets/knowledge/tafsir/ayah_by_surah/
+    - assets/knowledge/surah/
+    - assets/knowledge/prophets/
+    - assets/knowledge/seerah/
+    - assets/quiz/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/docs/development/ui/assets-and-images#resolution-aware

@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_muhammad_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 3,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "47:sec:01",
+      "surah_id": 47,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 13,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "نصر الله وتثبيت القلب",
+      "title_en": "نصر الله وتثبيت القلب (1–13)",
+      "body": {
+        "classical_ar": "في سورة محمد، محور «نصر الله وتثبيت القلب» (الآيات 1–13): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «نصر الله وتثبيت القلب» بنمشي في الآيات 1–13 من سورة محمد.\n\nالفكرة اللي بنركز عليها هنا: نصر الله وتثبيت القلب.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "47:sec:02",
+      "surah_id": 47,
+      "order": 2,
+      "ayah_from": 14,
+      "ayah_to": 26,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "الجهاد والأمانة",
+      "title_en": "الجهاد والأمانة (14–26)",
+      "body": {
+        "classical_ar": "في سورة محمد، محور «الجهاد والأمانة» (الآيات 14–26): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «الجهاد والأمانة» بنمشي في الآيات 14–26 من سورة محمد.\n\nالفكرة اللي بنركز عليها هنا: الجهاد والأمانة.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "47:sec:03",
+      "surah_id": 47,
+      "order": 3,
+      "ayah_from": 27,
+      "ayah_to": 38,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "السمع والبصر",
+      "title_en": "السمع والبصر (27–38)",
+      "body": {
+        "classical_ar": "في سورة محمد، محور «السمع والبصر» (الآيات 27–38): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «السمع والبصر» بنمشي في الآيات 27–38 من سورة محمد.\n\nالفكرة اللي بنركز عليها هنا: السمع والبصر.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

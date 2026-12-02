@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_ar_rahman_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 55,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "ayah_count": 78,
+      "revelation_type": "medinan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سُمّيت بالرحمن لافتتاحها به وذكر نعمه.",
+        "egyptian_ar": "سورة الرحمن بتبدأ بـ الرحمن وبتعد نعم ربنا في الكون والخلق."
+      },
+      "main_theme": {
+        "classical_ar": "نعم الله المتكررة: تعليم القرآن، الخلق، الجنتان، ومسؤولية الجن والإنس.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nإيه آيات ربك تكذبان؟\n\nبتعد النعم في السماوات والأرض والبحر.\n\nوبتوصف جنتين للمتقين.\n\nودي سورة شكر وتسبيح."
+      },
+      "objectives": {
+        "classical_ar": "استحضار النعم كمدخل للشكر لا للغرور.",
+        "egyptian_ar": "كل ما نقرأ أي آيات تكذبان نسأل نفسنا: إيه نعمة ربنا اللي ناسي أشكرها؟"
+      },
+      "historical_context": {
+        "classical_ar": "لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع المعتمدة.",
+        "egyptian_ar": "مش هنضيف سبب نزول تفصيلي من غير مصدر ثابت."
+      },
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

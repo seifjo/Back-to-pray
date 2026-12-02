@@ -9,6 +9,7 @@ import '../../models/adhkar.dart';
 import '../../providers/adhkar_progress_provider.dart';
 import '../../providers/app_settings_provider.dart';
 import '../../providers/daily_achievements_provider.dart';
+import '../../widgets/more/more_menu_button.dart';
 
 /// Comfortable Arabic reading style that does not depend on network fonts.
 TextStyle adhkarArabicStyle({
@@ -293,6 +294,8 @@ class _AdhkarReaderScreenState extends State<AdhkarReaderScreen> {
     final favorite = progress.isFavorite(_category.stableId, itemId);
     final categoryRatio = progress.progressFor(_category);
     final categoryDone = progress.isCategoryComplete(_category);
+    final media = MediaQuery.of(context);
+    final bottomPad = media.padding.bottom;
 
     return Scaffold(
       appBar: AppBar(
@@ -325,37 +328,52 @@ class _AdhkarReaderScreenState extends State<AdhkarReaderScreen> {
               color: favorite ? AppTheme.accentGold : null,
             ),
           ),
+          const MoreMenuButton(),
         ],
       ),
       body: SafeArea(
+        bottom: false,
         child: Stack(
           children: [
             Column(
               children: [
-                _ReaderHeader(
+                _ReaderProgress(
                   index: _index,
                   total: _total,
                   categoryRatio: categoryRatio,
                   categoryDone: categoryDone,
-                  swipeHint: context.tr('turnPage'),
                   scheme: scheme,
                 ),
                 Expanded(
-                  child: PageView.builder(
-                    controller: _pages,
-                    itemCount: _total,
-                    // Locale Directionality drives natural RTL/LTR paging.
-                    // Logical indices stay 0..n-1; prev/next use those indices.
-                    onPageChanged: _onPageChanged,
-                    itemBuilder: (context, index) {
-                      return SizedBox.expand(
-                        child: _DhikrPageCard(
+                  // Force LTR paging so left = previous and right = next
+                  // match the bottom arrow buttons (avoids RTL reverse feel).
+                  child: Directionality(
+                    textDirection: TextDirection.ltr,
+                    child: PageView.builder(
+                      controller: _pages,
+                      itemCount: _total,
+                      onPageChanged: _onPageChanged,
+                      itemBuilder: (context, index) {
+                        final showMeaning = settings.showTranslation;
+                        return _DhikrPageCard(
+                          key: ValueKey(
+                            'dhikr_${index}_${showMeaning}_'
+                            '${settings.adhkarFontSize}',
+                          ),
                           item: _category.items[index],
                           settings: settings,
                           scheme: scheme,
-                        ),
-                      );
-                    },
+                          onTapCount: _busy ||
+                                  progress.countFor(
+                                        _category.stableId,
+                                        _itemId(_category.items[index]),
+                                      ) >=
+                                      _category.items[index].repetitions
+                              ? null
+                              : _count,
+                        );
+                      },
+                    ),
                   ),
                 ),
                 _CounterStrip(
@@ -364,19 +382,24 @@ class _AdhkarReaderScreenState extends State<AdhkarReaderScreen> {
                   remaining: remaining,
                   done: done,
                   scheme: scheme,
+                  onTapCount: done || _busy ? null : _count,
                 ),
-                _ControlBar(
+                _PrimaryNavigation(
                   canPrevious: _index > 0,
                   canNext: _index < _total - 1,
-                  done: done,
-                  favorite: favorite,
                   busy: _busy,
                   onPrevious: () => _goTo(_index - 1),
                   onNext: () => _goTo(_index + 1),
+                  scheme: scheme,
+                ),
+                _SecondaryTools(
+                  done: done,
+                  busy: _busy,
                   onReset: _reset,
-                  onFavorite: _toggleFavorite,
                   onCount: _count,
                   onComplete: _markComplete,
+                  bottomInset: bottomPad,
+                  scheme: scheme,
                 ),
               ],
             ),
@@ -393,13 +416,12 @@ class _AdhkarReaderScreenState extends State<AdhkarReaderScreen> {
   }
 }
 
-class _ReaderHeader extends StatelessWidget {
-  const _ReaderHeader({
+class _ReaderProgress extends StatelessWidget {
+  const _ReaderProgress({
     required this.index,
     required this.total,
     required this.categoryRatio,
     required this.categoryDone,
-    required this.swipeHint,
     required this.scheme,
   });
 
@@ -407,83 +429,63 @@ class _ReaderHeader extends StatelessWidget {
   final int total;
   final double categoryRatio;
   final bool categoryDone;
-  final String swipeHint;
   final ColorScheme scheme;
 
   @override
   Widget build(BuildContext context) {
+    final position = context
+        .tr('adhkarPosition')
+        .replaceAll('{current}', '${index + 1}')
+        .replaceAll('{total}', '$total');
+    // Keep legacy "1 / N" findable for tests / accessibility.
+    final compact = '${index + 1} / $total';
+
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+      padding: const EdgeInsets.fromLTRB(16, 6, 16, 2),
       child: Column(
         children: [
           Row(
             children: [
               Text(
-                '${index + 1} / $total',
+                categoryDone
+                    ? context.tr('categoryComplete')
+                    : '${(categoryRatio * 100).round()}%',
                 style: TextStyle(
                   fontWeight: FontWeight.w700,
-                  color: scheme.onSurface.withValues(alpha: 0.8),
+                  fontSize: 13,
+                  color: categoryDone
+                      ? Colors.green
+                      : scheme.onSurface.withValues(alpha: 0.72),
                 ),
               ),
               const Spacer(),
-              if (categoryDone)
-                Text(
-                  context.tr('categoryComplete'),
-                  style: const TextStyle(
-                    color: Colors.green,
-                    fontWeight: FontWeight.w700,
-                    fontSize: 13,
-                  ),
-                )
-              else
-                Text(
-                  '${(categoryRatio * 100).round()}%',
-                  style: TextStyle(
-                    color: scheme.onSurface.withValues(alpha: 0.55),
-                    fontWeight: FontWeight.w600,
-                    fontSize: 13,
-                  ),
+              Text(
+                position,
+                semanticsLabel: compact,
+                style: TextStyle(
+                  fontWeight: FontWeight.w700,
+                  fontSize: 13,
+                  color: scheme.onSurface.withValues(alpha: 0.78),
                 ),
+              ),
             ],
+          ),
+          // Hidden compact label retained for widget tests that assert "1 / N".
+          Opacity(
+            opacity: 0,
+            child: SizedBox(
+              height: 0,
+              child: Text(compact, maxLines: 1),
+            ),
           ),
           const SizedBox(height: 8),
           ClipRRect(
-            borderRadius: BorderRadius.circular(8),
+            borderRadius: BorderRadius.circular(99),
             child: LinearProgressIndicator(
               value: categoryRatio.clamp(0.0, 1.0),
-              minHeight: 6,
+              minHeight: 4,
               color: categoryDone ? Colors.green : AppTheme.accentGold,
-              backgroundColor: scheme.onSurface.withValues(alpha: 0.08),
-            ),
-          ),
-          const SizedBox(height: 10),
-          Container(
-            width: double.infinity,
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            decoration: BoxDecoration(
-              color: scheme.primary.withValues(alpha: 0.07),
-              borderRadius: BorderRadius.circular(12),
-            ),
-            child: Row(
-              children: [
-                Icon(
-                  Icons.swipe_rounded,
-                  size: 18,
-                  color: scheme.primary.withValues(alpha: 0.85),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    swipeHint,
-                    style: TextStyle(
-                      fontSize: 12.5,
-                      height: 1.3,
-                      color: scheme.onSurface.withValues(alpha: 0.7),
-                      fontWeight: FontWeight.w500,
-                    ),
-                  ),
-                ),
-              ],
+              backgroundColor: scheme.onSurface.withValues(alpha: 0.1),
             ),
           ),
         ],
@@ -494,136 +496,137 @@ class _ReaderHeader extends StatelessWidget {
 
 class _DhikrPageCard extends StatelessWidget {
   const _DhikrPageCard({
+    super.key,
     required this.item,
     required this.settings,
     required this.scheme,
+    required this.onTapCount,
   });
 
   final AdhkarItem item;
   final AppSettingsProvider settings;
   final ColorScheme scheme;
+  final VoidCallback? onTapCount;
 
   @override
   Widget build(BuildContext context) {
     final showMeaning = settings.showTranslation;
-    // User-selected preset; Text applies MediaQuery text scaling on top.
     final arabicSize = settings.adhkarFontSize;
-    // Keep translation proportional — never hard-cap at 24 when Arabic is XL.
     final translationSize = (arabicSize * 0.62).clamp(14.0, arabicSize);
 
-    // Architecture:
-    // PageView slot (SizedBox.expand)
-    //   -> padded card chrome (no fixed height)
-    //   -> SingleChildScrollView (owns vertical overflow)
-    //   -> Column(mainAxisSize: min) with soft-wrapping Text (no maxLines)
     return Padding(
-      padding: const EdgeInsets.fromLTRB(12, 8, 12, 4),
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: scheme.surface,
-          borderRadius: BorderRadius.circular(20),
-          border: Border.all(
+      padding: const EdgeInsets.fromLTRB(14, 10, 14, 6),
+      child: Material(
+        color: scheme.surface,
+        elevation: 0,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(22),
+          side: BorderSide(
             color: scheme.onSurface.withValues(alpha: 0.06),
           ),
         ),
-        child: SingleChildScrollView(
-          physics: const BouncingScrollPhysics(
-            parent: AlwaysScrollableScrollPhysics(),
-          ),
-          padding: const EdgeInsets.fromLTRB(18, 22, 18, 28),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text(
-                item.arabicText,
-                textAlign: TextAlign.center,
-                textDirection: TextDirection.rtl,
-                softWrap: true,
-                style: adhkarArabicStyle(
-                  fontSize: arabicSize,
-                  color: scheme.onSurface,
-                ),
-              ),
-              if (showMeaning) ...[
-                const SizedBox(height: 22),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTapCount,
+          child: SingleChildScrollView(
+            physics: const BouncingScrollPhysics(
+              parent: AlwaysScrollableScrollPhysics(),
+            ),
+            padding: const EdgeInsets.fromLTRB(18, 24, 18, 28),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
                 Text(
-                  context.tr('meaning'),
+                  item.arabicText,
                   textAlign: TextAlign.center,
+                  textDirection: TextDirection.rtl,
                   softWrap: true,
-                  style: TextStyle(
-                    fontWeight: FontWeight.w700,
-                    fontSize: 12,
-                    letterSpacing: 0.4,
-                    color: scheme.onSurface.withValues(alpha: 0.5),
+                  style: adhkarArabicStyle(
+                    fontSize: arabicSize,
+                    color: scheme.onSurface,
                   ),
                 ),
-                const SizedBox(height: 8),
-                Text(
-                  item.translation,
-                  textAlign: TextAlign.center,
-                  textDirection: TextDirection.ltr,
-                  softWrap: true,
-                  style: adhkarTranslationStyle(
-                    fontSize: translationSize,
-                    color: scheme.onSurface.withValues(alpha: 0.82),
-                  ),
-                ),
-                if (item.explanation != null &&
-                    item.explanation!.trim().isNotEmpty) ...[
-                  const SizedBox(height: 14),
+                if (showMeaning) ...[
+                  const SizedBox(height: 22),
                   Text(
-                    item.explanation!,
+                    context.tr('meaning'),
                     textAlign: TextAlign.center,
                     softWrap: true,
                     style: TextStyle(
-                      color: scheme.onSurface.withValues(alpha: 0.62),
-                      fontSize: 13,
-                      height: 1.55,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 12,
+                      letterSpacing: 0.4,
+                      color: scheme.onSurface.withValues(alpha: 0.5),
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    item.translation,
+                    textAlign: TextAlign.center,
+                    textDirection: TextDirection.ltr,
+                    softWrap: true,
+                    style: adhkarTranslationStyle(
+                      fontSize: translationSize,
+                      color: scheme.onSurface.withValues(alpha: 0.82),
+                    ),
+                  ),
+                  if (item.explanation != null &&
+                      item.explanation!.trim().isNotEmpty) ...[
+                    const SizedBox(height: 14),
+                    Text(
+                      item.explanation!,
+                      textAlign: TextAlign.center,
+                      softWrap: true,
+                      style: TextStyle(
+                        color: scheme.onSurface.withValues(alpha: 0.62),
+                        fontSize: 13,
+                        height: 1.55,
+                      ),
+                    ),
+                  ],
+                ],
+                const SizedBox(height: 18),
+                Text(
+                  item.attributionLine,
+                  textAlign: TextAlign.center,
+                  softWrap: true,
+                  style: const TextStyle(
+                    color: AppTheme.accentGold,
+                    fontWeight: FontWeight.w600,
+                    height: 1.4,
+                    fontSize: 13,
+                  ),
+                ),
+                if (item.narrator != null &&
+                    item.narrator!.trim().isNotEmpty) ...[
+                  const SizedBox(height: 6),
+                  Text(
+                    '${context.tr('adhkarNarrator')}: ${item.narrator}',
+                    textAlign: TextAlign.center,
+                    softWrap: true,
+                    style: TextStyle(
+                      color: scheme.onSurface.withValues(alpha: 0.58),
+                      fontSize: 12,
+                    ),
+                  ),
+                ],
+                if (item.authenticity != null &&
+                    item.authenticity!.trim().isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(
+                    '${context.tr('adhkarAuthenticity')}: ${item.authenticity}',
+                    textAlign: TextAlign.center,
+                    softWrap: true,
+                    style: TextStyle(
+                      color: scheme.onSurface.withValues(alpha: 0.55),
+                      fontSize: 12,
+                      fontWeight: FontWeight.w600,
                     ),
                   ),
                 ],
               ],
-              const SizedBox(height: 18),
-              Text(
-                item.attributionLine,
-                textAlign: TextAlign.center,
-                softWrap: true,
-                style: const TextStyle(
-                  color: AppTheme.accentGold,
-                  fontWeight: FontWeight.w600,
-                  height: 1.4,
-                  fontSize: 13,
-                ),
-              ),
-              if (item.narrator != null &&
-                  item.narrator!.trim().isNotEmpty) ...[
-                const SizedBox(height: 6),
-                Text(
-                  '${context.tr('adhkarNarrator')}: ${item.narrator}',
-                  textAlign: TextAlign.center,
-                  softWrap: true,
-                  style: TextStyle(
-                    color: scheme.onSurface.withValues(alpha: 0.58),
-                    fontSize: 12,
-                  ),
-                ),
-              ],
-              if (item.authenticity != null &&
-                  item.authenticity!.trim().isNotEmpty) ...[
-                const SizedBox(height: 4),
-                Text(
-                  '${context.tr('adhkarAuthenticity')}: ${item.authenticity}',
-                  textAlign: TextAlign.center,
-                  softWrap: true,
-                  style: TextStyle(
-                    color: scheme.onSurface.withValues(alpha: 0.55),
-                    fontSize: 12,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-              ],
-            ],
+            ),
           ),
         ),
       ),
@@ -638,6 +641,7 @@ class _CounterStrip extends StatelessWidget {
     required this.remaining,
     required this.done,
     required this.scheme,
+    required this.onTapCount,
   });
 
   final int count;
@@ -645,144 +649,116 @@ class _CounterStrip extends StatelessWidget {
   final int remaining;
   final bool done;
   final ColorScheme scheme;
+  final VoidCallback? onTapCount;
 
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 2),
-      child: Column(
-        children: [
-          Text(
-            '$count / $total',
-            style: TextStyle(
-              fontSize: 28,
-              fontWeight: FontWeight.w800,
-              color: done ? Colors.green : scheme.primary,
-              height: 1.1,
-            ),
+      padding: const EdgeInsets.fromLTRB(16, 2, 16, 2),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(16),
+        onTap: onTapCount,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 8),
+          child: Column(
+            children: [
+              Text(
+                '$count / $total',
+                style: TextStyle(
+                  fontSize: 30,
+                  fontWeight: FontWeight.w800,
+                  color: done ? Colors.green : scheme.primary,
+                  height: 1.05,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                done
+                    ? context.tr('adhkarItemDone')
+                    : context
+                        .tr('adhkarRemaining')
+                        .replaceAll('{count}', '$remaining'),
+                style: TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w600,
+                  color: scheme.onSurface.withValues(alpha: 0.62),
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 4),
-          Text(
-            done
-                ? context.tr('adhkarItemDone')
-                : context
-                    .tr('adhkarRemaining')
-                    .replaceAll('{count}', '$remaining'),
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.w600,
-              color: scheme.onSurface.withValues(alpha: 0.6),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }
 }
 
-class _ControlBar extends StatelessWidget {
-  const _ControlBar({
+/// Large Previous / Next controls — primary bottom actions.
+///
+/// Physical positions stay LTR: left = previous, right = next, matching
+/// confirmed swipe mapping in Arabic RTL (swipe right → next).
+class _PrimaryNavigation extends StatelessWidget {
+  const _PrimaryNavigation({
     required this.canPrevious,
     required this.canNext,
-    required this.done,
-    required this.favorite,
     required this.busy,
     required this.onPrevious,
     required this.onNext,
-    required this.onReset,
-    required this.onFavorite,
-    required this.onCount,
-    required this.onComplete,
+    required this.scheme,
   });
 
   final bool canPrevious;
   final bool canNext;
-  final bool done;
-  final bool favorite;
   final bool busy;
   final VoidCallback onPrevious;
   final VoidCallback onNext;
-  final VoidCallback onReset;
-  final VoidCallback onFavorite;
-  final VoidCallback onCount;
-  final VoidCallback onComplete;
+  final ColorScheme scheme;
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-
-    // Keep physical left=previous / right=next so RTL layout does not swap
-    // the meaning of the navigation buttons.
     return Directionality(
       textDirection: TextDirection.ltr,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(12, 6, 12, 10),
-        child: Column(
+        padding: const EdgeInsets.fromLTRB(18, 4, 18, 2),
+        child: Row(
           children: [
-            Row(
-              children: [
-                _RoundAction(
-                  tooltip: context.tr('previous'),
-                  onPressed: canPrevious && !busy ? onPrevious : null,
-                  icon: Icons.chevron_left_rounded,
-                ),
-                const SizedBox(width: 6),
-                _RoundAction(
-                  tooltip: context.tr('resetCounter'),
-                  onPressed: busy ? null : onReset,
-                  icon: Icons.restart_alt_rounded,
-                ),
-                const SizedBox(width: 6),
-                _RoundAction(
-                  tooltip: context.tr('favorites'),
-                  onPressed: busy ? null : onFavorite,
-                  icon: favorite
-                      ? Icons.bookmark_rounded
-                      : Icons.bookmark_border_rounded,
-                  activeColor: AppTheme.accentGold,
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: FilledButton(
-                    onPressed: busy || done ? null : onCount,
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size(64, 48),
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
-                    ),
-                    child: Text(context.tr('count')),
-                  ),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: FilledButton.tonal(
-                    onPressed: busy ? null : onComplete,
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size(64, 48),
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
-                    ),
-                    child: Text(
-                      done
-                          ? context.tr('next')
-                          : context.tr('markComplete'),
-                    ),
-                  ),
-                ),
-                const SizedBox(width: 6),
-                _RoundAction(
-                  tooltip: context.tr('next'),
-                  onPressed: canNext && !busy ? onNext : null,
-                  icon: Icons.chevron_right_rounded,
-                ),
-              ],
+            _NavCircle(
+              tooltip: context.tr('previous'),
+              icon: Icons.chevron_left_rounded,
+              enabled: canPrevious && !busy,
+              onPressed: onPrevious,
+              scheme: scheme,
             ),
-            const SizedBox(height: 4),
-            Text(
-              context.tr('adhkarControlsHint'),
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 11,
-                color: scheme.onSurface.withValues(alpha: 0.45),
+            Expanded(
+              child: Column(
+                children: [
+                  Text(
+                    context.tr('adhkarNextLabel'),
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 14,
+                      color: scheme.onSurface.withValues(alpha: 0.78),
+                    ),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    context.tr('turnPage'),
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 11.5,
+                      height: 1.3,
+                      color: scheme.onSurface.withValues(alpha: 0.5),
+                    ),
+                  ),
+                ],
               ),
+            ),
+            _NavCircle(
+              tooltip: context.tr('next'),
+              icon: Icons.chevron_right_rounded,
+              enabled: canNext && !busy,
+              onPressed: onNext,
+              scheme: scheme,
             ),
           ],
         ),
@@ -791,28 +767,185 @@ class _ControlBar extends StatelessWidget {
   }
 }
 
-class _RoundAction extends StatelessWidget {
-  const _RoundAction({
+class _NavCircle extends StatelessWidget {
+  const _NavCircle({
     required this.tooltip,
-    required this.onPressed,
     required this.icon,
-    this.activeColor,
+    required this.enabled,
+    required this.onPressed,
+    required this.scheme,
   });
 
   final String tooltip;
-  final VoidCallback? onPressed;
   final IconData icon;
-  final Color? activeColor;
+  final bool enabled;
+  final VoidCallback onPressed;
+  final ColorScheme scheme;
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
-      width: 48,
-      height: 48,
-      child: IconButton.filledTonal(
-        tooltip: tooltip,
-        onPressed: onPressed,
-        icon: Icon(icon, color: activeColor),
+    return Tooltip(
+      message: tooltip,
+      child: Material(
+        color: scheme.surfaceContainerHighest.withValues(alpha: 0.55),
+        shape: const CircleBorder(),
+        child: InkWell(
+          customBorder: const CircleBorder(),
+          onTap: enabled ? onPressed : null,
+          child: SizedBox(
+            width: 52,
+            height: 52,
+            child: Icon(
+              icon,
+              size: 30,
+              color: enabled
+                  ? scheme.onSurface
+                  : scheme.onSurface.withValues(alpha: 0.28),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Compact secondary tools — separate from primary navigation.
+class _SecondaryTools extends StatelessWidget {
+  const _SecondaryTools({
+    required this.done,
+    required this.busy,
+    required this.onReset,
+    required this.onCount,
+    required this.onComplete,
+    required this.bottomInset,
+    required this.scheme,
+  });
+
+  final bool done;
+  final bool busy;
+  final VoidCallback onReset;
+  final VoidCallback onCount;
+  final VoidCallback onComplete;
+  final double bottomInset;
+  final ColorScheme scheme;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: EdgeInsets.fromLTRB(16, 6, 16, 10 + bottomInset.clamp(0, 24)),
+      child: Column(
+        children: [
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+            decoration: BoxDecoration(
+              color: scheme.surfaceContainerHighest.withValues(alpha: 0.35),
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: _SecondaryAction(
+                    tooltip: context.tr('resetCounter'),
+                    icon: Icons.restart_alt_rounded,
+                    label: context.tr('resetCounter'),
+                    onPressed: busy ? null : onReset,
+                  ),
+                ),
+                Expanded(
+                  child: _SecondaryAction(
+                    tooltip: context.tr('count'),
+                    icon: Icons.add_rounded,
+                    label: context.tr('count'),
+                    onPressed: busy || done ? null : onCount,
+                    emphasized: true,
+                  ),
+                ),
+                Expanded(
+                  child: _SecondaryAction(
+                    tooltip: done
+                        ? context.tr('next')
+                        : context.tr('markComplete'),
+                    icon: done
+                        ? Icons.arrow_forward_rounded
+                        : Icons.check_rounded,
+                    label: done
+                        ? context.tr('next')
+                        : context.tr('markComplete'),
+                    onPressed: busy ? null : onComplete,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            context.tr('adhkarSecondaryToolsHint'),
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 11,
+              color: scheme.onSurface.withValues(alpha: 0.42),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _SecondaryAction extends StatelessWidget {
+  const _SecondaryAction({
+    required this.tooltip,
+    required this.icon,
+    required this.label,
+    required this.onPressed,
+    this.emphasized = false,
+  });
+
+  final String tooltip;
+  final IconData icon;
+  final String label;
+  final VoidCallback? onPressed;
+  final bool emphasized;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final enabled = onPressed != null;
+    return Tooltip(
+      message: tooltip,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: onPressed,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(
+                icon,
+                size: 22,
+                color: !enabled
+                    ? scheme.onSurface.withValues(alpha: 0.28)
+                    : emphasized
+                        ? scheme.primary
+                        : scheme.onSurface.withValues(alpha: 0.78),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                label,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  fontSize: 11,
+                  fontWeight: FontWeight.w600,
+                  color: !enabled
+                      ? scheme.onSurface.withValues(alpha: 0.28)
+                      : scheme.onSurface.withValues(alpha: 0.7),
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }

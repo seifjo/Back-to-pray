@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 import '../../core/services/islamic_audio_player.dart';
 import '../../core/services/quran_audio_catalog.dart';
@@ -16,6 +15,11 @@ import '../../providers/quran_audio_settings_provider.dart';
 import '../../providers/quran_provider.dart';
 import '../../providers/daily_achievements_provider.dart';
 import '../../providers/quran_race_provider.dart';
+import '../../widgets/more/more_menu_button.dart';
+import '../../widgets/quran/quran_ayah_interactive_text.dart';
+import '../surah_explanations/surah_explanation_detail_screen.dart';
+import 'ayah_tafsir_sheet.dart';
+import 'word_explanation_sheet.dart';
 
 class QuranScreen extends StatefulWidget {
   const QuranScreen({super.key});
@@ -181,6 +185,7 @@ class _QuranScreenState extends State<QuranScreen> {
 
     return Scaffold(
       appBar: AppBar(
+        leading: const MoreMenuButton(),
         title: Text(context.tr('quranTitle'), style: const TextStyle(fontWeight: FontWeight.bold)),
         actions: [
           IconButton(
@@ -346,10 +351,13 @@ class _QuranScreenState extends State<QuranScreen> {
                           ],
                         ),
                         onTap: () {
-                          _stopAudio(); // stop audio when navigating in
+                          // Keep global audio playing when opening the reader.
                           Navigator.push(
                             context,
-                            MaterialPageRoute(builder: (context) => SurahDetailScreen(surah: surah)),
+                            MaterialPageRoute(
+                              builder: (context) =>
+                                  SurahDetailScreen(surah: surah),
+                            ),
                           );
                         },
                       ),
@@ -368,7 +376,24 @@ class _QuranScreenState extends State<QuranScreen> {
 class SurahDetailScreen extends StatefulWidget {
   final Surah surah;
 
-  const SurahDetailScreen({super.key, required this.surah});
+  /// Scroll to this ayah (1-based) when the surah loads.
+  final int? initialAyahNumber;
+
+  /// Temporarily highlight this ayah (and optional range end).
+  final int? highlightAyahNumber;
+  final int? highlightAyahTo;
+
+  /// After scrolling, open tafsir for [initialAyahNumber].
+  final bool openTafsirOnArrive;
+
+  const SurahDetailScreen({
+    super.key,
+    required this.surah,
+    this.initialAyahNumber,
+    this.highlightAyahNumber,
+    this.highlightAyahTo,
+    this.openTafsirOnArrive = false,
+  });
 
   @override
   State<SurahDetailScreen> createState() => _SurahDetailScreenState();
@@ -378,9 +403,14 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
   final QuranService _quranService = QuranService();
   late Future<Surah> _detailFuture;
   late ScrollController _scrollController;
+  final Map<int, GlobalKey> _ayahKeys = {};
   bool _isAutoScrolling = false;
+  bool _didApplyInitialScroll = false;
   Timer? _scrollDebounce;
+  Timer? _highlightClearTimer;
   int _ayahCount = 0;
+  int? _activeHighlightFrom;
+  int? _activeHighlightTo;
 
   // Safe reference for dispose()
   late QuranRaceProvider _raceProvider;
@@ -389,12 +419,14 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
   void initState() {
     super.initState();
     _raceProvider = context.read<QuranRaceProvider>();
-    
+    _activeHighlightFrom = widget.highlightAyahNumber;
+    _activeHighlightTo = widget.highlightAyahTo ?? widget.highlightAyahNumber;
+
     WidgetsBinding.instance.addObserver(this);
     _detailFuture = _quranService.getSurahDetail(widget.surah.number);
     _scrollController = ScrollController();
     _scrollController.addListener(_onScroll);
-    
+
     // Auto-complete daily reading achievement + sync race progress
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _checkDailyAchievements();
@@ -408,6 +440,7 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
   @override
   void dispose() {
     _scrollDebounce?.cancel();
+    _highlightClearTimer?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     // User stopped reading
     _raceProvider.setReadingStatus(false);
@@ -442,6 +475,49 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
   void _onScroll() {
     // Keep empty as we removed auto-save on scroll per user request
     if (_isAutoScrolling || _ayahCount == 0) return;
+  }
+
+  /// Scrolls the ayah list to [ayahNumber] (1-based within the surah).
+  ///
+  /// Uses a coarse jump so the target enters the build window, then
+  /// [Scrollable.ensureVisible] for exact alignment — avoids the old
+  /// fixed 200px estimate that landed on the wrong ayah.
+  Future<void> _scrollToAyah(int ayahNumber, {required int ayahCount}) async {
+    if (!_scrollController.hasClients || !mounted) return;
+    final targetIndex = (ayahNumber - 1).clamp(0, ayahCount - 1);
+    final key = _ayahKeys.putIfAbsent(targetIndex + 1, GlobalKey.new);
+    final maxExtent = _scrollController.position.maxScrollExtent;
+
+    // Coarse jump: average ayah tile ~180–260px depending on length.
+    var estimate = (targetIndex * 200.0).clamp(0.0, maxExtent);
+    _scrollController.jumpTo(estimate);
+    await Future<void>.delayed(const Duration(milliseconds: 32));
+    if (!mounted) return;
+
+    for (var attempt = 0; attempt < 10; attempt++) {
+      final ctx = key.currentContext;
+      if (ctx != null) {
+        await Scrollable.ensureVisible(
+          ctx,
+          alignment: 0.08,
+          duration: attempt == 0
+              ? const Duration(milliseconds: 320)
+              : const Duration(milliseconds: 180),
+          curve: Curves.easeOutCubic,
+        );
+        return;
+      }
+      // Target not built yet — nudge further into the list.
+      if (!_scrollController.hasClients) return;
+      final next = (_scrollController.offset + 420).clamp(
+        0.0,
+        _scrollController.position.maxScrollExtent,
+      );
+      if (next == _scrollController.offset) return;
+      _scrollController.jumpTo(next);
+      await Future<void>.delayed(const Duration(milliseconds: 24));
+      if (!mounted) return;
+    }
   }
 
   void _toggleBookmark(int index, {bool showMessage = false}) {
@@ -599,6 +675,22 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.surah.name),
+        actions: [
+          IconButton(
+            tooltip: context.tr('surahExplOpen'),
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => SurahExplanationDetailScreen(
+                    surahId: widget.surah.number,
+                  ),
+                ),
+              );
+            },
+            icon: const Icon(Icons.auto_stories_outlined),
+          ),
+          const MoreMenuButton(),
+        ],
         bottom: playingAyahIndex != null ? PreferredSize(
           preferredSize: const Size.fromHeight(44),
           child: Container(
@@ -646,21 +738,56 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
           
           final lastAyah = Provider.of<QuranProvider>(context, listen: false).lastAyahNumber;
           final lastSurah = Provider.of<QuranProvider>(context, listen: false).lastSurahNumber;
-          
-          if (lastSurah == widget.surah.number && lastAyah != null && !_isAutoScrolling) {
-            WidgetsBinding.instance.addPostFrameCallback((_) {
-              if (_scrollController.hasClients) {
-                _isAutoScrolling = true;
-                final targetIndex = lastAyah - 1;
-                _scrollController.jumpTo(targetIndex * 200.0);
-                _isAutoScrolling = false;
+
+          // Prefer explicit deep-link target; otherwise resume last-read ayah.
+          final scrollTarget = widget.initialAyahNumber ??
+              (lastSurah == widget.surah.number ? lastAyah : null);
+          if (scrollTarget != null &&
+              !_didApplyInitialScroll &&
+              !_isAutoScrolling) {
+            WidgetsBinding.instance.addPostFrameCallback((_) async {
+              if (!mounted) return;
+              _didApplyInitialScroll = true;
+              _isAutoScrolling = true;
+              final targetIndex =
+                  (scrollTarget - 1).clamp(0, fullSurah.ayahs.length - 1);
+              final targetAyahNo = targetIndex + 1;
+              await _scrollToAyah(targetAyahNo, ayahCount: fullSurah.ayahs.length);
+              if (!mounted) return;
+              _isAutoScrolling = false;
+              if (widget.openTafsirOnArrive) {
+                final ayah = fullSurah.ayahs[targetIndex];
+                final texts = fullSurah.ayahs
+                    .map((a) => a.text)
+                    .toList(growable: false);
+                AyahTafsirSheet.show(
+                  context,
+                  surahNumber: widget.surah.number,
+                  surahNameAr: widget.surah.name,
+                  surahNameEn: widget.surah.englishName,
+                  ayahNumber: ayah.number,
+                  ayahText: ayah.text,
+                  ayahTexts: texts,
+                );
+              }
+              if (_activeHighlightFrom != null) {
+                _highlightClearTimer?.cancel();
+                _highlightClearTimer = Timer(const Duration(seconds: 8), () {
+                  if (!mounted) return;
+                  setState(() {
+                    _activeHighlightFrom = null;
+                    _activeHighlightTo = null;
+                  });
+                });
               }
             });
           }
 
           // Store ayah count for scroll-based tracking
           _ayahCount = fullSurah.ayahs.length;
-          
+          final ayahTexts =
+              fullSurah.ayahs.map((ayah) => ayah.text).toList(growable: false);
+
           return ListView.builder(
             controller: _scrollController,
             itemCount: fullSurah.ayahs.length,
@@ -671,16 +798,48 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
                   builder: (context, quranProvider, child) {
                     final isBookmarked = quranProvider.lastSurahNumber == widget.surah.number && 
                                          quranProvider.lastAyahNumber == index + 1;
-                                         
+                    final ayahNo = index + 1;
+                    final isDeepLinkHighlight = _activeHighlightFrom != null &&
+                        ayahNo >= _activeHighlightFrom! &&
+                        ayahNo <= (_activeHighlightTo ?? _activeHighlightFrom!);
+                    final highlight = isBookmarked || isDeepLinkHighlight;
+                    final fontSize =
+                        context.watch<AppSettingsProvider>().adhkarFontSize;
+                    final onSurface =
+                        Theme.of(context).colorScheme.onSurface;
+                    final ayahKey =
+                        _ayahKeys.putIfAbsent(ayahNo, GlobalKey.new);
+
+                    void openTafsir() {
+                      AyahTafsirSheet.show(
+                        context,
+                        surahNumber: widget.surah.number,
+                        surahNameAr: widget.surah.name,
+                        surahNameEn: widget.surah.englishName,
+                        ayahNumber: ayah.number,
+                        ayahText: ayah.text,
+                        ayahTexts: ayahTexts,
+                      );
+                    }
+
                     return Container(
+                      key: ayahKey,
                       padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 16),
                       margin: const EdgeInsets.symmetric(vertical: 8),
                       decoration: BoxDecoration(
-                        color: isBookmarked ? AppTheme.primaryGreen.withValues(alpha: 0.1) : Colors.transparent,
+                        color: highlight
+                            ? AppTheme.primaryGreen.withValues(
+                                alpha: isDeepLinkHighlight ? 0.16 : 0.1,
+                              )
+                            : Colors.transparent,
                         borderRadius: BorderRadius.circular(16),
                         border: Border.all(
-                          color: isBookmarked ? AppTheme.primaryGreen.withValues(alpha: 0.3) : Colors.transparent,
-                          width: 1,
+                          color: highlight
+                              ? AppTheme.primaryGreen.withValues(
+                                  alpha: isDeepLinkHighlight ? 0.45 : 0.3,
+                                )
+                              : Colors.transparent,
+                          width: isDeepLinkHighlight ? 1.5 : 1,
                         ),
                       ),
                       child: Column(
@@ -689,10 +848,20 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
                           Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
-                              // Bookmark + Audio buttons
+                              // Bookmark + Tafsir + Audio buttons
                               Row(
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
+                                  IconButton(
+                                    tooltip: context.tr('tafsirOpen'),
+                                    icon: Icon(
+                                      Icons.menu_book_rounded,
+                                      size: 24,
+                                      color: AppTheme.primaryGreen
+                                          .withValues(alpha: 0.85),
+                                    ),
+                                    onPressed: openTafsir,
+                                  ),
                                   IconButton(
                                     icon: Icon(
                                       isBookmarked ? Icons.bookmark : Icons.bookmark_border,
@@ -715,35 +884,47 @@ class _SurahDetailScreenState extends State<SurahDetailScreen> with WidgetsBindi
                                   ),
                                 ],
                               ),
-                              Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
-                                decoration: BoxDecoration(
-                                  color: AppTheme.accentGold.withValues(alpha: 0.1),
-                                  borderRadius: BorderRadius.circular(20),
-                                  border: Border.all(color: AppTheme.accentGold.withValues(alpha: 0.3)),
-                                ),
-                                child: Text(
-                                  'الآية ${ayah.number}',
-                                  style: const TextStyle(
-                                    color: AppTheme.accentGold,
-                                    fontWeight: FontWeight.bold,
-                                    fontSize: 12,
+                              InkWell(
+                                onTap: openTafsir,
+                                borderRadius: BorderRadius.circular(20),
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                                  decoration: BoxDecoration(
+                                    color: AppTheme.accentGold.withValues(alpha: 0.1),
+                                    borderRadius: BorderRadius.circular(20),
+                                    border: Border.all(color: AppTheme.accentGold.withValues(alpha: 0.3)),
+                                  ),
+                                  child: Text(
+                                    'الآية ${ayah.number}',
+                                    style: const TextStyle(
+                                      color: AppTheme.accentGold,
+                                      fontWeight: FontWeight.bold,
+                                      fontSize: 12,
+                                    ),
                                   ),
                                 ),
                               ),
                             ],
                           ),
                           const SizedBox(height: 16),
-                          Text(
-                            ayah.text,
-                            style: GoogleFonts.amiri(
-                              fontSize: context.watch<AppSettingsProvider>().adhkarFontSize,
-                              height: 1.9,
-                              color: Theme.of(context).colorScheme.onSurface,
-                              fontWeight: FontWeight.w500,
-                            ),
-                            textAlign: TextAlign.right,
-                            textDirection: TextDirection.rtl,
+                          QuranAyahInteractiveText(
+                            text: ayah.text,
+                            fontSize: fontSize,
+                            color: onSurface,
+                            onAyahLongPress: openTafsir,
+                            onWordTap: (wordIndex, surface) {
+                              WordExplanationSheet.show(
+                                context,
+                                surahNumber: widget.surah.number,
+                                surahNameAr: widget.surah.name,
+                                surahNameEn: widget.surah.englishName,
+                                ayahNumber: ayah.number,
+                                wordIndex: wordIndex,
+                                surfaceAr: surface,
+                                ayahText: ayah.text,
+                                ayahTexts: ayahTexts,
+                              );
+                            },
                           ),
                         ],
                       ),

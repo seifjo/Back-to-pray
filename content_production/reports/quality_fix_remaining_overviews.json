@@ -1,0 +1,597 @@
+{
+  "ok": true,
+  "target_surah_ids": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    21,
+    22,
+    23,
+    26,
+    27,
+    29,
+    30,
+    31,
+    34,
+    35,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    51,
+    52,
+    53,
+    54,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+  ],
+  "bad_markers_overview": [
+    "يعني مش عنوان بس",
+    "تقدم الكلام على نظائرها",
+    "تقدّم نَظيرُها",
+    "سبق الكلام على نظائرها",
+    "سبق الكلام عن نظائرها"
+  ],
+  "bad_markers_section": [
+    "خلينا نفهم المعنى قبل ما نحفظ الأرقام",
+    "تقدم الكلام على نظائرها",
+    "الدرس: نربط اللي قرأناه بالقلب والعمل، ونرجع للمصادر قبل أي تفصيل خلافي."
+  ],
+  "skipped": [],
+  "rewritten_surahs": [
+    {
+      "surah_id": 3,
+      "slug": "ali_imran",
+      "sections": 5
+    },
+    {
+      "surah_id": 4,
+      "slug": "an_nisa",
+      "sections": 4
+    },
+    {
+      "surah_id": 5,
+      "slug": "al_maidah",
+      "sections": 4
+    },
+    {
+      "surah_id": 6,
+      "slug": "al_anam",
+      "sections": 4
+    },
+    {
+      "surah_id": 7,
+      "slug": "al_araf",
+      "sections": 5
+    },
+    {
+      "surah_id": 8,
+      "slug": "al_anfal",
+      "sections": 3
+    },
+    {
+      "surah_id": 9,
+      "slug": "at_tawbah",
+      "sections": 4
+    },
+    {
+      "surah_id": 10,
+      "slug": "yunus",
+      "sections": 4
+    },
+    {
+      "surah_id": 11,
+      "slug": "hud",
+      "sections": 4
+    },
+    {
+      "surah_id": 13,
+      "slug": "ar_rad",
+      "sections": 3
+    },
+    {
+      "surah_id": 15,
+      "slug": "al_hijr",
+      "sections": 3
+    },
+    {
+      "surah_id": 21,
+      "slug": "al_anbiya",
+      "sections": 4
+    },
+    {
+      "surah_id": 22,
+      "slug": "al_hajj",
+      "sections": 3
+    },
+    {
+      "surah_id": 23,
+      "slug": "al_muminun",
+      "sections": 4
+    },
+    {
+      "surah_id": 26,
+      "slug": "ash_shuara",
+      "sections": 6
+    },
+    {
+      "surah_id": 27,
+      "slug": "an_naml",
+      "sections": 3
+    },
+    {
+      "surah_id": 29,
+      "slug": "al_ankabut",
+      "sections": 3
+    },
+    {
+      "surah_id": 30,
+      "slug": "ar_rum",
+      "sections": 3
+    },
+    {
+      "surah_id": 31,
+      "slug": "luqman",
+      "sections": 2
+    },
+    {
+      "surah_id": 34,
+      "slug": "saba",
+      "sections": 3
+    },
+    {
+      "surah_id": 35,
+      "slug": "fatir",
+      "sections": 3
+    },
+    {
+      "surah_id": 37,
+      "slug": "as_saffat",
+      "sections": 5
+    },
+    {
+      "surah_id": 38,
+      "slug": "sad",
+      "sections": 3
+    },
+    {
+      "surah_id": 39,
+      "slug": "az_zumar",
+      "sections": 3
+    },
+    {
+      "surah_id": 40,
+      "slug": "ghafir",
+      "sections": 3
+    },
+    {
+      "surah_id": 41,
+      "slug": "fussilat",
+      "sections": 3
+    },
+    {
+      "surah_id": 42,
+      "slug": "ash_shura",
+      "sections": 3
+    },
+    {
+      "surah_id": 43,
+      "slug": "az_zukhruf",
+      "sections": 3
+    },
+    {
+      "surah_id": 44,
+      "slug": "ad_dukhan",
+      "sections": 3
+    },
+    {
+      "surah_id": 45,
+      "slug": "al_jathiyah",
+      "sections": 3
+    },
+    {
+      "surah_id": 46,
+      "slug": "al_ahqaf",
+      "sections": 2
+    },
+    {
+      "surah_id": 47,
+      "slug": "muhammad",
+      "sections": 3
+    },
+    {
+      "surah_id": 50,
+      "slug": "qaf",
+      "sections": 3
+    },
+    {
+      "surah_id": 51,
+      "slug": "adh_dhariyat",
+      "sections": 3
+    },
+    {
+      "surah_id": 52,
+      "slug": "at_tur",
+      "sections": 3
+    },
+    {
+      "surah_id": 53,
+      "slug": "an_najm",
+      "sections": 3
+    },
+    {
+      "surah_id": 54,
+      "slug": "al_qamar",
+      "sections": 3
+    },
+    {
+      "surah_id": 58,
+      "slug": "al_mujadila",
+      "sections": 2
+    },
+    {
+      "surah_id": 59,
+      "slug": "al_hashr",
+      "sections": 2
+    },
+    {
+      "surah_id": 60,
+      "slug": "al_mumtahanah",
+      "sections": 2
+    },
+    {
+      "surah_id": 61,
+      "slug": "as_saff",
+      "sections": 2
+    },
+    {
+      "surah_id": 62,
+      "slug": "al_jumuah",
+      "sections": 2
+    },
+    {
+      "surah_id": 63,
+      "slug": "al_munafiqun",
+      "sections": 2
+    },
+    {
+      "surah_id": 64,
+      "slug": "at_taghabun",
+      "sections": 2
+    },
+    {
+      "surah_id": 65,
+      "slug": "at_talaq",
+      "sections": 2
+    },
+    {
+      "surah_id": 66,
+      "slug": "at_tahrim",
+      "sections": 2
+    },
+    {
+      "surah_id": 68,
+      "slug": "al_qalam",
+      "sections": 3
+    },
+    {
+      "surah_id": 69,
+      "slug": "al_haqqah",
+      "sections": 3
+    },
+    {
+      "surah_id": 70,
+      "slug": "al_maarij",
+      "sections": 3
+    },
+    {
+      "surah_id": 71,
+      "slug": "nuh",
+      "sections": 2
+    },
+    {
+      "surah_id": 72,
+      "slug": "al_jinn",
+      "sections": 2
+    },
+    {
+      "surah_id": 73,
+      "slug": "al_muzzammil",
+      "sections": 2
+    },
+    {
+      "surah_id": 74,
+      "slug": "al_muddaththir",
+      "sections": 3
+    },
+    {
+      "surah_id": 75,
+      "slug": "al_qiyamah",
+      "sections": 3
+    },
+    {
+      "surah_id": 76,
+      "slug": "al_insan",
+      "sections": 2
+    },
+    {
+      "surah_id": 77,
+      "slug": "al_mursalat",
+      "sections": 3
+    },
+    {
+      "surah_id": 78,
+      "slug": "an_naba",
+      "sections": 3
+    },
+    {
+      "surah_id": 79,
+      "slug": "an_naziat",
+      "sections": 3
+    },
+    {
+      "surah_id": 80,
+      "slug": "abasa",
+      "sections": 3
+    },
+    {
+      "surah_id": 81,
+      "slug": "at_takwir",
+      "sections": 2
+    },
+    {
+      "surah_id": 82,
+      "slug": "al_infitar",
+      "sections": 2
+    },
+    {
+      "surah_id": 83,
+      "slug": "al_mutaffifin",
+      "sections": 3
+    },
+    {
+      "surah_id": 84,
+      "slug": "al_inshiqaq",
+      "sections": 2
+    },
+    {
+      "surah_id": 85,
+      "slug": "al_buruj",
+      "sections": 2
+    },
+    {
+      "surah_id": 86,
+      "slug": "at_tariq",
+      "sections": 2
+    },
+    {
+      "surah_id": 87,
+      "slug": "al_ala",
+      "sections": 2
+    },
+    {
+      "surah_id": 88,
+      "slug": "al_ghashiyah",
+      "sections": 2
+    },
+    {
+      "surah_id": 89,
+      "slug": "al_fajr",
+      "sections": 2
+    },
+    {
+      "surah_id": 90,
+      "slug": "al_balad",
+      "sections": 2
+    },
+    {
+      "surah_id": 91,
+      "slug": "ash_shams",
+      "sections": 2
+    },
+    {
+      "surah_id": 92,
+      "slug": "al_layl",
+      "sections": 2
+    },
+    {
+      "surah_id": 93,
+      "slug": "ad_duha",
+      "sections": 2
+    },
+    {
+      "surah_id": 94,
+      "slug": "ash_sharh",
+      "sections": 1
+    },
+    {
+      "surah_id": 95,
+      "slug": "at_tin",
+      "sections": 1
+    },
+    {
+      "surah_id": 96,
+      "slug": "al_alaq",
+      "sections": 2
+    },
+    {
+      "surah_id": 97,
+      "slug": "al_qadr",
+      "sections": 1
+    },
+    {
+      "surah_id": 98,
+      "slug": "al_bayyinah",
+      "sections": 1
+    }
+  ],
+  "missing_batch_payload": [],
+  "status": "validation_required",
+  "scholarly_approval": "none",
+  "bad_before": {
+    "bad_overview_count": 77,
+    "bad_surah_ids": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      21,
+      22,
+      23,
+      26,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      50,
+      51,
+      52,
+      53,
+      54,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
+  },
+  "count": 77,
+  "validation_ok": true,
+  "validation_stdout": "{\n  \"ok\": true,\n  \"errors\": [],\n  \"stats\": {\n    \"expected_ayahs\": 6236,\n    \"expected_surahs\": 114,\n    \"expected_prophets\": 25,\n    \"uthmani_surahs\": 114,\n    \"uthmani_ayahs\": 6236,\n    \"surah_overview_drafts\": 114,\n    \"surah_section_drafts\": 321,\n    \"ayah_drafts\": 6236\n  }\n}",
+  "promote_ok": true,
+  "surah_sections": 321,
+  "surah_overviews": 114,
+  "bad_after": {
+    "bad_overview_count": 0,
+    "bad_surah_ids": []
+  },
+  "spot_check": {
+    "3": {
+      "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nدي سورة مدنية بتثبّت المؤمن بعد الضغط.\n\nفيها توحيد وتمسك بالكتاب، ودعوة لأهل الكتاب بالعدل، وعبرة من موقف الأمة وقت المحنة زي أحد.\n\nيعني الإيمان ثبات وعمل مش مجرد شعارات.",
+      "has_bad_marker": false
+    },
+    "7": {
+      "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nقصص كتير لأنبياء وأمم اتعصّوا على الحق.\n\nبتعلّمنا نسمع النذير ونكرم الرسول، وإن الغرور بيكسر الإنسان قبل ما يكسر غيره.",
+      "has_bad_marker": false
+    },
+    "50": {
+      "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nإن القرآن تذكرة حقيقية، والموت بيقرب.\n\nوبترسم مشهد يوم القيامة عشان نستيقظ قبل فوات الأوان.",
+      "has_bad_marker": false
+    },
+    "78": {
+      "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nخبر يوم القيامة اللي كافرين كانوا بيهزأوا بيه.\n\nبتوضح مشهد الجنة والنار وبتسأل: إمتى نفوق؟",
+      "has_bad_marker": false
+    }
+  },
+  "flutter_exit_code": 0,
+  "flutter_passed": true
+}

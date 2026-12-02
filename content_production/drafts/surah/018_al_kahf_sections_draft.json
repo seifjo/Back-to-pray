@@ -1,0 +1,233 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_kahf_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 5,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "18:sec:01",
+      "surah_id": 18,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 22,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "افتتاح وقصة الكهف",
+      "title_en": "Opening and the cave",
+      "body": {
+        "classical_ar": "الحمد على التنزيل، أصحاب الكهف والرقود، وبيان حفظ الله للمؤمنين.",
+        "egyptian_ar": "السورة بتبدأ بإن القرآن ما فيه اعوجاج، وإن اللي كفروا أخذوا غير الحق.\n\nوبعدين قصة الشباب اللي لجأوا للكهف قالوا: ربنا آتنا رحمة من عندك.\n\nربنا حفظهم سنين طويلة.\n\nالدرس: الفتنة في الدين أشد، واللجوء لله هو الملجأ."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "18:sec:02",
+      "surah_id": 18,
+      "order": 2,
+      "ayah_from": 23,
+      "ayah_to": 44,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "صاحب الجنتين والغنى",
+      "title_en": "Owner of two gardens",
+      "body": {
+        "classical_ar": "موعظة المال، صاحب الجنتين، ونهاية الغرور بالنعمة.",
+        "egyptian_ar": "القصة التانية عن رجل اتغر بالجنتين والمال.\n\nصاحبه الأقرب يذكّره إن الله خلقه من تراب.\n\nالفتنة في الغنى إن الإنسان ينسى أنها من عند الله.\n\nوالنهاية بتحذّر: المال ما يمنعش عذاب الله لو الكبر ملأ القلب."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "18:sec:03",
+      "surah_id": 18,
+      "order": 3,
+      "ayah_from": 45,
+      "ayah_to": 59,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "تذكير بالآخرة ومقدمة موسى",
+      "title_en": "Hereafter and Musa's journey begins",
+      "body": {
+        "classical_ar": "مثل الحياة الدنيا، ثم سفر موسى مع فتاه ابتغاء العلم.",
+        "egyptian_ar": "ربنا يشبّه الدنيا بماء يظهر زرعه ثم يهشم.\n\nبعدها يبدأ سفر موسى مع فتاه لما رزق حُلمًا.\n\nالدرس: طلب العلم فضل، لكن اللباقة والصبر مع المعلّم جزء من التربية."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "18:sec:04",
+      "surah_id": 18,
+      "order": 4,
+      "ayah_from": 60,
+      "ayah_to": 82,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "موسى وخضر",
+      "title_en": "Musa and al-Khidr",
+      "body": {
+        "classical_ar": "لقاء الخضر، ثلاث فعلات مبهمة، وشرح الحكمة خلفها.",
+        "egyptian_ar": "موسى يوعد أنه ما يسألش لحد ما يُذكر.\n\nوبيتعلّم من خضر أفعال شكلها غريب: خرق السفينة، قتل غلام، إصلاح حائط.\n\nفي الآخر يتبيّن إن ورا كل مشهد حكمة.\n\nيعني ما تنفذش كل اللي شايفه بعينك بس؛ فيه حكمة أوسع."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "18:sec:05",
+      "surah_id": 18,
+      "order": 5,
+      "ayah_from": 83,
+      "ayah_to": 110,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "ذو القرنين والختام",
+      "title_en": "Dhul-Qarnayn and closing",
+      "body": {
+        "classical_ar": "بناء السد، يأجوج ومأجوج، والخاتمة بالتوكل وأهل الجنة.",
+        "egyptian_ar": "ذو القرنين يسافر في الأرض، ويعين ضعيفًا على ظالم.\n\nويبني سدًا يحمي قومًا من يأجوج ومأجوج.\n\nالختام يربط القرآن بالصلاة والدعاء.\n\nالفتنة في السلطة تُضبط بالعدل، والمؤمن يختم بذكر ربنا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

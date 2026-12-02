@@ -1,0 +1,12 @@
+{
+  "duplicate_ayah_ids_count": 0,
+  "duplicate_ayah_ids_sample": {},
+  "missing_fields_count": 0,
+  "missing_fields_sample": [],
+  "items_with_license_caveats": 6236,
+  "license_caveat_counts_by_source": {
+    "mukhtasar_ar": 6236
+  },
+  "published_forbidden_hits": [],
+  "unique_ayah_ids": 6236
+}

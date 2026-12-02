@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_humazah_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "104:sec:01",
+      "surah_id": 104,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 4,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الهمز واللمز وجمع المال",
+      "title_en": "Backbiting and ill-gotten wealth",
+      "body": {
+        "classical_ar": "ويل لكل همّاز لمّاز الذي جمع مالًا وعدّده.",
+        "egyptian_ar": "الويل للي بيغتاب ويبخس الناس، وبيجمع فلوس بطرق غلط ويعتز بيها.\n\nالدرس: اللسان والرزق الحرام اتنين من أسرع الطرق للهلاك."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "104:sec:02",
+      "surah_id": 104,
+      "order": 2,
+      "ayah_from": 5,
+      "ayah_to": 9,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نار الحطمة",
+      "title_en": "The crushing Fire",
+      "body": {
+        "classical_ar": "يحسب أنّ ماله أخلده، كلاّ لينبذن في الحطمة، وما أدراك ما الحطمة، نار الله الموقدة التي تطلع على الأفئدة.",
+        "egyptian_ar": "بيظن إن فلوسه هتخلّده.\n\nلكن الحقيقة: نار قاتلة بيطلع لهبها على القلوب.\n\nيعني العذاب جا من الحاجة اللي الإنسان حبّها وظنّ إنها نجاته."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

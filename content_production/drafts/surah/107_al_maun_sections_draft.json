@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_maun_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "107:sec:01",
+      "surah_id": 107,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 4,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "جحد الدين وإهمال اليتيم والمسكين",
+      "title_en": "Denying the Din and neglecting orphans",
+      "body": {
+        "classical_ar": "أرأيت الذي يكذب بالدين، فذلك الذي يدعّ اليتيم ولا يحضّ على طعام المسكين.",
+        "egyptian_ar": "مين بيكذب يوم الحساب؟\n\nهو اللي بيظلم اليتيم ومبيدعوش لإطعام المحتاج.\n\nيعني الإيمان الحقيقي بيظهر في الرحمة، مش في الشعارات."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "107:sec:02",
+      "surah_id": 107,
+      "order": 2,
+      "ayah_from": 5,
+      "ayah_to": 7,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الغفلة في الصلاة ومنع الماعون",
+      "title_en": "Heedlessness in prayer and withholding small kindness",
+      "body": {
+        "classical_ar": "ويل للمصلين الذين هم عن صلاتهم ساهون، الذين هم يراءون ويمنعون الماعون.",
+        "egyptian_ar": "ويل للمصلين اللي صلاتهم من غير خشوع، وبيبخلوا حتى في إعارة أبسط الحاجات زي الدلو.\n\nالدرس: الصلاة من غير حضور قلب، والبخل في المعروف، علامات على ضعف الإيمان."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

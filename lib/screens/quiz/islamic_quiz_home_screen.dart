@@ -82,6 +82,18 @@ class _IslamicQuizHomeScreenState extends State<IslamicQuizHomeScreen> {
     await _openPlay();
   }
 
+  Future<void> _runMode(Future<bool> Function() starter) async {
+    final ok = await starter();
+    if (!mounted) return;
+    if (!ok) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(context.tr('quizNoQuestions'))),
+      );
+      return;
+    }
+    await _openPlay();
+  }
+
   Future<void> _startRetry() async {
     final provider = context.read<IslamicQuizProvider>();
     final ok = await provider.startRetryIncorrect();
@@ -170,9 +182,94 @@ class _IslamicQuizHomeScreenState extends State<IslamicQuizHomeScreen> {
                           ),
                         ),
                         const SizedBox(height: 16),
+                        Text(
+                          context
+                              .tr('quizBankCount')
+                              .replaceAll('{count}', '${provider.bankSize}'),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w600,
+                            color: scheme.onSurface.withValues(alpha: 0.75),
+                          ),
+                        ),
+                        const SizedBox(height: 10),
                         _DifficultySelector(
                           value: provider.selectedDifficulty,
                           onChanged: provider.setDifficulty,
+                        ),
+                        SwitchListTile.adaptive(
+                          contentPadding: EdgeInsets.zero,
+                          title: Text(context.tr('quizAdaptive')),
+                          value: provider.adaptiveEnabled,
+                          onChanged: provider.setAdaptiveEnabled,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          context.tr('quizModes'),
+                          style: Theme.of(context).textTheme.titleMedium
+                              ?.copyWith(fontWeight: FontWeight.w700),
+                        ),
+                        const SizedBox(height: 8),
+                        Wrap(
+                          spacing: 8,
+                          runSpacing: 8,
+                          children: [
+                            _ModeChip(
+                              label: context.tr('quizModeQuick'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startQuickQuiz(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeStandard'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startStandardQuiz(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeChallenge'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startChallengeQuiz(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeMixed'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startMixedQuiz(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeDaily'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startDailyChallenge(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeExam'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startExamMode(),
+                              ),
+                            ),
+                            _ModeChip(
+                              label: context.tr('quizModeDifficulty'),
+                              onTap: () => _runMode(
+                                () => context
+                                    .read<IslamicQuizProvider>()
+                                    .startDifficultyQuiz(),
+                              ),
+                            ),
+                          ],
                         ),
                         const SizedBox(height: 12),
                         _ProgressBanner(provider: provider),
@@ -668,11 +765,33 @@ class _HistoryTile extends StatelessWidget {
   String _topicKey(QuizTopic topic) {
     return switch (topic) {
       QuizTopic.quran => 'quizTopicQuran',
+      QuizTopic.tafsir => 'quizTopicTafsir',
       QuizTopic.hadith => 'quizTopicHadith',
       QuizTopic.seerah => 'quizTopicSeerah',
       QuizTopic.prophets => 'quizTopicProphets',
+      QuizTopic.aqidah => 'quizTopicAqidah',
+      QuizTopic.worship => 'quizTopicWorship',
+      QuizTopic.manners => 'quizTopicManners',
       QuizTopic.history => 'quizTopicHistory',
       QuizTopic.general => 'quizTopicGeneral',
     };
+  }
+}
+
+class _ModeChip extends StatelessWidget {
+  const _ModeChip({required this.label, required this.onTap});
+
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return ActionChip(
+      label: Text(label),
+      onPressed: onTap,
+      backgroundColor: AppTheme.primaryGreen.withValues(alpha: 0.1),
+      side: BorderSide(color: scheme.outline.withValues(alpha: 0.25)),
+    );
   }
 }

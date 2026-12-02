@@ -8,6 +8,7 @@ import '../../models/quran.dart';
 /// The Uthmani text is bundled with the app, so reading works without internet.
 class QuranService {
   Map<String, List<String>>? _verses;
+  Future<Map<String, List<String>>>? _loading;
 
   Future<List<Surah>> getAllSurahs() async => QuranData.surahs;
 
@@ -17,7 +18,9 @@ class QuranService {
     if (lines == null || lines.isEmpty) {
       throw Exception('Surah $surahNumber is not in the local Quran text');
     }
-    final meta = QuranData.surahs.firstWhere((surah) => surah.number == surahNumber);
+    final meta = QuranData.surahs.firstWhere(
+      (surah) => surah.number == surahNumber,
+    );
     return Surah(
       number: surahNumber,
       name: meta.name,
@@ -32,11 +35,22 @@ class QuranService {
   Future<Map<String, List<String>>> _load() async {
     final existing = _verses;
     if (existing != null) return existing;
+    try {
+      return await (_loading ??= _readBundledVerses());
+    } catch (_) {
+      _loading = null;
+      rethrow;
+    }
+  }
+
+  Future<Map<String, List<String>>> _readBundledVerses() async {
     final raw = await rootBundle.loadString('assets/quran/uthmani.json');
     final decoded = json.decode(raw) as Map<String, dynamic>;
     final verses = <String, List<String>>{
       for (final entry in decoded.entries)
-        entry.key: (entry.value as List).map((line) => line.toString()).toList(),
+        entry.key: (entry.value as List)
+            .map((line) => line.toString())
+            .toList(),
     };
     _verses = verses;
     return verses;

@@ -1,0 +1,245 @@
+{
+  "_meta": {
+    "note": "Educational ayah tafsir for surah 114",
+    "disclaimer": "Educational runtime pack. Classical Mukhtasar text attributed to Tafsir Center for Quranic Studies (https://tafsir.net) under their CC BY 4.0 dataset license claim. Egyptian teaching layer and prophets/Seerah scaffolding are AlNoor originals. Not a substitute for scholarly certification; continuous review welcome.",
+    "count": 6,
+    "scholarly_certification": "pending",
+    "licensing_path": "mukhtasar_cc_by_4_0_and_alnoor_original"
+  },
+  "items": [
+    {
+      "ayah_id": "114:1",
+      "surah_id": 114,
+      "ayah_number": 1,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "قل - أيها الرسول -: أعتصم برب الناس، وأستجير به.",
+        "egyptian_ar": "قول — يا رسول الله —: بعتصم برب الناس وبأستجير بيه."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "الاستعاذة بربوبية الله للناس"
+      ],
+      "benefits_ar": [
+        "اللجوء إلى الله عند الخوف"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "114:2",
+      "surah_id": 114,
+      "ayah_number": 2,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "ملك الناس، يتصرّف فيهم بما يشاء، لا ملك لهم غيره.",
+        "egyptian_ar": "ملك الناس، بيتصرّف فيهم بما يشاء، ومفيش ملك ليهم غيره."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "إثبات ملك الله للخلق"
+      ],
+      "benefits_ar": [
+        "كسر وهم استقلال العبد عن ربه"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "114:3",
+      "surah_id": 114,
+      "ayah_number": 3,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "معبودهم بحقّ، لا معبود لهم بحق غيره.",
+        "egyptian_ar": "معبودهم بحق، ومفيش معبود ليهم بحق غيره."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "توحيد الألوهية مع الربوبية والملك"
+      ],
+      "benefits_ar": [
+        "جمع معاني العياذ بأسماء الله"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "114:4",
+      "surah_id": 114,
+      "ayah_number": 4,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "من شرّ الشيطان الذي يلقي وسوسته إلى الإنسان إذا غفل عن ذكر الله، ويتأخر عنه إذا ذكره.",
+        "egyptian_ar": "من شر الشيطان اللي بيلقي وسوسته للإنسان لما يغفل عن ذكر الله، وبتتأخر عنه لما يذكر الله."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "الوسوسة تقوى مع الغفلة وتضعف مع الذكر"
+      ],
+      "benefits_ar": [
+        "الإكثار من ذكر الله تحصينًا"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "114:5",
+      "surah_id": 114,
+      "ayah_number": 5,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "يلقي بوسوسته إلى قلوب الناس.",
+        "egyptian_ar": "بيلقي بوسوسته في قلوب الناس."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "محل الوسوسة القلب"
+      ],
+      "benefits_ar": [
+        "مراقبة الخواطر"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "114:6",
+      "surah_id": 114,
+      "ayah_number": 6,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "وهو يكون من الإنس كما يكون من الجن.",
+        "egyptian_ar": "والوسواس ممكن يكون من الإنس زي ما يكون من الجن."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "التحذير من وسوسة الإنس والجن"
+      ],
+      "benefits_ar": [
+        "عدم حصر الخطر في الجن فقط"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    }
+  ]
+}

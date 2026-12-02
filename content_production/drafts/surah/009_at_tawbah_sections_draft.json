@@ -1,0 +1,189 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_at_tawbah_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 4,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "9:sec:01",
+      "surah_id": 9,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 33,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "التوبة والبراءة",
+      "title_en": "التوبة والبراءة (1–33)",
+      "body": {
+        "classical_ar": "في سورة التوبة، محور «التوبة والبراءة» (الآيات 1–33): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «التوبة والبراءة» بنمشي في الآيات 1–33 من سورة التوبة.\n\nالفكرة اللي بنركز عليها هنا: التوبة والبراءة.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "9:sec:02",
+      "surah_id": 9,
+      "order": 2,
+      "ayah_from": 34,
+      "ayah_to": 65,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "جهاد الحق",
+      "title_en": "جهاد الحق (34–65)",
+      "body": {
+        "classical_ar": "في سورة التوبة، محور «جهاد الحق» (الآيات 34–65): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «جهاد الحق» بنمشي في الآيات 34–65 من سورة التوبة.\n\nالفكرة اللي بنركز عليها هنا: جهاد الحق.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "9:sec:03",
+      "surah_id": 9,
+      "order": 3,
+      "ayah_from": 66,
+      "ayah_to": 97,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "أهل الكتاب والمنافقون",
+      "title_en": "أهل الكتاب والمنافقون (66–97)",
+      "body": {
+        "classical_ar": "في سورة التوبة، محور «أهل الكتاب والمنافقون» (الآيات 66–97): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «أهل الكتاب والمنافقون» بنمشي في الآيات 66–97 من سورة التوبة.\n\nالفكرة اللي بنركز عليها هنا: أهل الكتاب والمنافقون.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "9:sec:04",
+      "surah_id": 9,
+      "order": 4,
+      "ayah_from": 98,
+      "ayah_to": 129,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "خاتمة الصدق",
+      "title_en": "خاتمة الصدق (98–129)",
+      "body": {
+        "classical_ar": "في سورة التوبة، محور «خاتمة الصدق» (الآيات 98–129): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «خاتمة الصدق» بنمشي في الآيات 98–129 من سورة التوبة.\n\nالفكرة اللي بنركز عليها هنا: خاتمة الصدق.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

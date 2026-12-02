@@ -1,0 +1,233 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_yusuf_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 5,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "12:sec:01",
+      "surah_id": 12,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 22,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الحلم وغيرة الإخوة",
+      "title_en": "The dream and brothers' jealousy",
+      "body": {
+        "classical_ar": "افتتاح بأحسن القصص، حلم يوسف، ودسيسة الإخوة بسبب الغيرة.",
+        "egyptian_ar": "ربنا يفتتح السورة بإنه أحسن القصص.\n\nيوسف عليه السلام يرى حلمًا يبشّر بعزة، وإخوته يغارون.\n\nالدرس: الغيرة اللي تتحول لظلم بتكسر البيت قبل ما تكسر الغير."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "12:sec:02",
+      "surah_id": 12,
+      "order": 2,
+      "ayah_from": 23,
+      "ayah_to": 42,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "البئر ومصر والفتنة",
+      "title_en": "Well, Egypt, and temptation",
+      "body": {
+        "classical_ar": "إلقاؤه في البئر، بيعه في مصر، وفتنة امرأة العزيز ثم براءته.",
+        "egyptian_ar": "الإخوة يرمونه في البئر، وبعدها يباع في مصر.\n\nفي البلاط يُبتلى بفتنة، لكنه يختار عذاب السجن أحبّ إليه.\n\nيعني الشرف أغلى من لحظة هروب من الفتنة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "12:sec:03",
+      "surah_id": 12,
+      "order": 3,
+      "ayah_from": 43,
+      "ayah_to": 57,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "السجن وتفسير الرؤيا",
+      "title_en": "Prison and dream interpretation",
+      "body": {
+        "classical_ar": "تفسير رؤيا الصاحبين، ودعوة أهل السجن إلى التوحيد.",
+        "egyptian_ar": "في السجن يفسر رؤيا صاحبيه: واحد ينجو وواحد يُصلب.\n\nوبيستخدم الفرصة ليدعوهم لرب واحد.\n\nالصبر هنا مش سكون؛ فيه دعوة وعمل صالح في أحلك المكان."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "12:sec:04",
+      "surah_id": 12,
+      "order": 4,
+      "ayah_from": 58,
+      "ayah_to": 82,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "حلم الملك والتولية",
+      "title_en": "King's dream and authority",
+      "body": {
+        "classical_ar": "تفسير رؤيا الملك، خروجه من السجن، وإدارة خزائن الأرض.",
+        "egyptian_ar": "المملكة تحتاج تفسير رؤيا، فيُذكر يوسف ويخرج من السجن.\n\nربنا يرفعه ويجعله أمينًا على خزائن الأرض.\n\nوده تذكير إن التوفيق بإذن الله حتى بعد سنين ابتلاء."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "12:sec:05",
+      "surah_id": 12,
+      "order": 5,
+      "ayah_from": 83,
+      "ayah_to": 111,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "لقاء الإخوة والعفو",
+      "title_en": "Brothers' return and forgiveness",
+      "body": {
+        "classical_ar": "اختبار الإخوة، إظهار الحب لبني يعقوب، والعفو ودعوة العائلة للأمن.",
+        "egyptian_ar": "الإخوة يرجعوا مصر في جوع، ويوسف يختبرهم بحكمة.\n\nفي الآخر يكشف عن نفسه ويغفر.\n\nويأمر بإحضار يعقوب وأهله.\n\nالختام: العفو بعد القوة من قمة الأخلاق، والشكر لربنا على إتمام النعمة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

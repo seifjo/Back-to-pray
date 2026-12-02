@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_balad_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "90:sec:01",
+      "surah_id": 90,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 10,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "قسم بالبلد الحرام",
+      "title_en": "قسم بالبلد الحرام (1–10)",
+      "body": {
+        "classical_ar": "في سورة البلد، محور «قسم بالبلد الحرام» (الآيات 1–10): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «قسم بالبلد الحرام» بنمشي في الآيات 1–10 من سورة البلد.\n\nالفكرة اللي بنركز عليها هنا: قسم بالبلد الحرام.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "90:sec:02",
+      "surah_id": 90,
+      "order": 2,
+      "ayah_from": 11,
+      "ayah_to": 20,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "كف الرقبة واليتيم",
+      "title_en": "كف الرقبة واليتيم (11–20)",
+      "body": {
+        "classical_ar": "في سورة البلد، محور «كف الرقبة واليتيم» (الآيات 11–20): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «كف الرقبة واليتيم» بنمشي في الآيات 11–20 من سورة البلد.\n\nالفكرة اللي بنركز عليها هنا: كف الرقبة واليتيم.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

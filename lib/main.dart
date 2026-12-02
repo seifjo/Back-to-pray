@@ -33,6 +33,14 @@ import 'providers/quran_audio_settings_provider.dart';
 import 'providers/hadith_explanation_provider.dart';
 import 'providers/hadith_provider.dart';
 import 'providers/quran_race_provider.dart';
+import 'providers/tafsir_provider.dart';
+import 'providers/surah_explanation_provider.dart';
+import 'providers/prophet_stories_provider.dart';
+import 'providers/seerah_provider.dart';
+import 'providers/knowledge_search_provider.dart';
+import 'providers/continue_reading_provider.dart';
+import 'features/hifz/providers/hifz_provider.dart';
+import 'core/services/more_quick_access_store.dart';
 import 'core/services/alnoor_audio_handler.dart';
 import 'core/services/islamic_audio_player.dart';
 import 'screens/home/home_screen.dart';
@@ -111,6 +119,29 @@ class BackToPrayerApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => SpiritualJourneyProvider()),
         ChangeNotifierProvider(create: (_) => PrayerProvider()),
         ChangeNotifierProvider(create: (_) => QuranProvider()),
+        ChangeNotifierProvider(create: (_) => TafsirProvider()..ensureReady()),
+        ChangeNotifierProvider(
+          create: (_) => SurahExplanationProvider()..ensureReady(),
+        ),
+        ChangeNotifierProvider(
+          create: (_) => ProphetStoriesProvider()..ensureReady(),
+        ),
+        ChangeNotifierProvider(create: (_) => SeerahProvider()..ensureReady()),
+        ChangeNotifierProvider(create: (_) => KnowledgeSearchProvider()),
+        ChangeNotifierProvider(create: (_) => ContinueReadingProvider()),
+        ChangeNotifierProvider(
+          create: (_) => HifzProvider(
+            cancelReminders: () async {
+              final notifications = NotificationService();
+              for (var id = 4700; id <= 4713; id++) {
+                await notifications.cancelReminder(id);
+              }
+            },
+          ),
+        ),
+        ChangeNotifierProvider(
+          create: (_) => MoreQuickAccessStore()..ensureLoaded(),
+        ),
         ChangeNotifierProvider(create: (_) => GamificationProvider()),
         ChangeNotifierProvider(create: (_) => JourneyProvider()),
         ChangeNotifierProvider(create: (_) => UrgeResistanceProvider()),

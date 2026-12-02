@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_falaq_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "113:sec:01",
+      "surah_id": 113,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الاستعاذة من شر المخلوقات والغاسق",
+      "title_en": "Refuge from creaturely harm and nightfall",
+      "body": {
+        "classical_ar": "يبدأ الخطاب بالأمر بالقول: أعوذ برب الفلق من شر ما خلق، ومن شر غاسق إذا وقب.",
+        "egyptian_ar": "بنبدأ بطلب العوذ برب الفلق.\n\nيعني يا رب احمنا من شر اللي خلقته، ومن شر الليل لما يدخل بظلامه.\n\nالدرس: الحماية الحقيقية من عند ربنا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "113:sec:02",
+      "surah_id": 113,
+      "order": 2,
+      "ayah_from": 4,
+      "ayah_to": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الاستعاذة من النفاثات والحسد",
+      "title_en": "Refuge from sorcery and envy",
+      "body": {
+        "classical_ar": "ثم الاستعاذة من النفاثات في العقد ومن شر حاسد إذا حسد.",
+        "egyptian_ar": "بعد كده بنستعيذ من شر السحر، ومن شر الحاسد لما يحسد.\n\nالمقصود إن المؤمن مايستهترش بالشرور دي، وفي نفس الوقت مايخافش خوف يوصله للوهم؛ بيحتمي بربنا ويعمل بالأسباب المشروعة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

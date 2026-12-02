@@ -1,0 +1,189 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_furqan_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 4,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "25:sec:01",
+      "surah_id": 25,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 20,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الفرقان وتكذيب المشركين",
+      "title_en": "Criterion and denial",
+      "body": {
+        "classical_ar": "نزول القرآن، اعتراضات الكفار، وأنبياء أمثال.",
+        "egyptian_ar": "الكفار قالوا: لولا أوتي الرسول كنوز أو ملك.\n\nالقرآن يفند التشبيه ويذكّر أن الرسل بشر يأكلون.\n\nالحكمة إن الرسالة للتربية مش للعرض."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "25:sec:02",
+      "surah_id": 25,
+      "order": 2,
+      "ayah_from": 21,
+      "ayah_to": 44,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "أهوال القيامة",
+      "title_en": "Scenes of resurrection",
+      "body": {
+        "classical_ar": "تفرق الأزواج، اندحاس جهنّم، والظل والماء.",
+        "egyptian_ar": "يوم القيامة السماء تنشق والكواكب تتساقط.\n\nالظل والماء من رحمة للمؤمنين.\n\nوالكفار يُساقون إلى جهنم جماعات.\n\nالمشهد بيحط الخوف الصالح في القلب."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "25:sec:03",
+      "surah_id": 25,
+      "order": 3,
+      "ayah_from": 45,
+      "ayah_to": 61,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "عباد الرحمن",
+      "title_en": "Servants of the Merciful",
+      "body": {
+        "classical_ar": "الوصف المأثور للمؤمنين المتواضعين والصابرين.",
+        "egyptian_ar": "آيات مشهورة عن عباد الرحمن: يمشون على الأرض هونًا.\n\nواللي يجهل عليهم يقولوا سلامًا.\n\nويقضون الليل لربهم سجدا وقيامًا.\n\nده مشهور عشان نتأسى بيه عمليًا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "25:sec:04",
+      "surah_id": 25,
+      "order": 4,
+      "ayah_from": 62,
+      "ayah_to": 77,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الأنبياء والجزاء",
+      "title_en": "Prophets and recompense",
+      "body": {
+        "classical_ar": "ذكر الأنبياء، شفاعة الرسل، والجزاء العادل.",
+        "egyptian_ar": "ربنا يذكر أنباء الأنبياء.\n\nالكفار يتمنون يوم الحساب أنهم مسلمون.\n\nالجزاء يوم القيامة عدل خالص.\n\nفيه أمل للمتوب ومخافة للمتمادين."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

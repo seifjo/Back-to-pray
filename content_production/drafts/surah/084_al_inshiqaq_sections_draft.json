@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_inshiqaq_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "84:sec:01",
+      "surah_id": 84,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 13,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "الانشقاق والسماء",
+      "title_en": "الانشقاق والسماء (1–13)",
+      "body": {
+        "classical_ar": "في سورة الانشقاق، محور «الانشقاق والسماء» (الآيات 1–13): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «الانشقاق والسماء» بنمشي في الآيات 1–13 من سورة الانشقاق.\n\nالفكرة اللي بنركز عليها هنا: الانشقاق والسماء.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "84:sec:02",
+      "surah_id": 84,
+      "order": 2,
+      "ayah_from": 14,
+      "ayah_to": 25,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "title_ar": "الكتاب والمزن",
+      "title_en": "الكتاب والمزن (14–25)",
+      "body": {
+        "classical_ar": "في سورة الانشقاق، محور «الكتاب والمزن» (الآيات 14–25): عرض تربوي للمعنى العام دون نسخ تفسير آية بآية.",
+        "egyptian_ar": "في «الكتاب والمزن» بنمشي في الآيات 14–25 من سورة الانشقاق.\n\nالفكرة اللي بنركز عليها هنا: الكتاب والمزن.\n\nهنربط المعنى بقلبنا وعملنا، من غير ما نلصق شروح الآيات زي ما هي من المختصر.\n\nاقرأ بهدوء واسأل نفسك: إيه الدرس العملي اللي ربنا بيعلّمهنا في القسم ده؟"
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

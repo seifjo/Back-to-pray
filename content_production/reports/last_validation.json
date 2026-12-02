@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "errors": [],
+  "stats": {
+    "expected_ayahs": 6236,
+    "expected_surahs": 114,
+    "expected_prophets": 25,
+    "uthmani_surahs": 114,
+    "uthmani_ayahs": 6236,
+    "surah_overview_drafts": 114,
+    "surah_section_drafts": 321,
+    "ayah_drafts": 6236
+  }
+}

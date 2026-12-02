@@ -1,0 +1,189 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_ya_sin_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 4,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "36:sec:01",
+      "surah_id": 36,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 12,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "القرآن والتذكير",
+      "title_en": "Quran as reminder",
+      "body": {
+        "classical_ar": "الحروف المقطّعة وتأكيد القرآن على المؤمن.",
+        "egyptian_ar": "يس والقرآن الحكيم.\n\nالنبي ﷺ مرسل على صراط مستقيم.\n\nتنزيل العزيز الرحيم لمنذرين.\n\nالقرآن مش تهديد بس؛ تذكير ورحمة للي يفتح قلبه."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "36:sec:02",
+      "surah_id": 36,
+      "order": 2,
+      "ayah_from": 13,
+      "ayah_to": 32,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "قصة الرسل والقرية",
+      "title_en": "Messengers to a town",
+      "body": {
+        "classical_ar": "إرسال الرسل، قتل الرسول، ونجاة المؤمن.",
+        "egyptian_ar": "رسل لقرية اتردوا.\n\nجاء رجل من أقصى المدينة يدعوهم.\n\nقتلوه وندم القوم.\n\nمؤمن واحد شجاع ممكن يغيّر موازين القرية."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "36:sec:03",
+      "surah_id": 36,
+      "order": 3,
+      "ayah_from": 33,
+      "ayah_to": 50,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "آيات الخلق",
+      "title_en": "Signs in creation",
+      "body": {
+        "classical_ar": "الموتى والأحياء، الليل والنهار، والشمس والقمر.",
+        "egyptian_ar": "آية للموتى كيف نُشِروا.\n\nوالأرض الميتة نحييها.\n\nالشمس والقمر بحسبان.\n\nالتفكر في الكون يقوّي الإيمان بالبعث."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "36:sec:04",
+      "surah_id": 36,
+      "order": 4,
+      "ayah_from": 51,
+      "ayah_to": 83,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "يوم القيامة والختام",
+      "title_en": "Judgment and close",
+      "body": {
+        "classical_ar": "مشاهد القيامة، ترهيب الكافرين، وتسليم للرحمن.",
+        "egyptian_ar": "النفخ في الصور والقيام من الأجداث.\n\nالكافر يقول يا ليتني كنت ترابًا.\n\nالختام: سبحان ربك.\n\nآخر السورة خشوع أمام عظمة الله."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

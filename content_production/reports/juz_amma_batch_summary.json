@@ -1,0 +1,236 @@
+{
+  "built_surahs": [
+    {
+      "surah_id": 67,
+      "ayahs": 30,
+      "name_en": "Al-Mulk"
+    },
+    {
+      "surah_id": 68,
+      "ayahs": 52,
+      "name_en": "Al-Qalam"
+    },
+    {
+      "surah_id": 69,
+      "ayahs": 52,
+      "name_en": "Al-Haqqah"
+    },
+    {
+      "surah_id": 70,
+      "ayahs": 44,
+      "name_en": "Al-Maarij"
+    },
+    {
+      "surah_id": 71,
+      "ayahs": 28,
+      "name_en": "Nuh"
+    },
+    {
+      "surah_id": 72,
+      "ayahs": 28,
+      "name_en": "Al-Jinn"
+    },
+    {
+      "surah_id": 73,
+      "ayahs": 20,
+      "name_en": "Al-Muzzammil"
+    },
+    {
+      "surah_id": 74,
+      "ayahs": 56,
+      "name_en": "Al-Muddaththir"
+    },
+    {
+      "surah_id": 75,
+      "ayahs": 40,
+      "name_en": "Al-Qiyamah"
+    },
+    {
+      "surah_id": 76,
+      "ayahs": 31,
+      "name_en": "Al-Insan"
+    },
+    {
+      "surah_id": 77,
+      "ayahs": 50,
+      "name_en": "Al-Mursalat"
+    },
+    {
+      "surah_id": 78,
+      "ayahs": 40,
+      "name_en": "An-Naba"
+    },
+    {
+      "surah_id": 79,
+      "ayahs": 46,
+      "name_en": "An-Naziat"
+    },
+    {
+      "surah_id": 80,
+      "ayahs": 42,
+      "name_en": "Abasa"
+    },
+    {
+      "surah_id": 81,
+      "ayahs": 29,
+      "name_en": "At-Takwir"
+    },
+    {
+      "surah_id": 82,
+      "ayahs": 19,
+      "name_en": "Al-Infitar"
+    },
+    {
+      "surah_id": 83,
+      "ayahs": 36,
+      "name_en": "Al-Mutaffifin"
+    },
+    {
+      "surah_id": 84,
+      "ayahs": 25,
+      "name_en": "Al-Inshiqaq"
+    },
+    {
+      "surah_id": 85,
+      "ayahs": 22,
+      "name_en": "Al-Buruj"
+    },
+    {
+      "surah_id": 86,
+      "ayahs": 17,
+      "name_en": "At-Tariq"
+    },
+    {
+      "surah_id": 87,
+      "ayahs": 19,
+      "name_en": "Al-Ala"
+    },
+    {
+      "surah_id": 88,
+      "ayahs": 26,
+      "name_en": "Al-Ghashiyah"
+    },
+    {
+      "surah_id": 89,
+      "ayahs": 30,
+      "name_en": "Al-Fajr"
+    },
+    {
+      "surah_id": 90,
+      "ayahs": 20,
+      "name_en": "Al-Balad"
+    },
+    {
+      "surah_id": 91,
+      "ayahs": 15,
+      "name_en": "Ash-Shams"
+    },
+    {
+      "surah_id": 92,
+      "ayahs": 21,
+      "name_en": "Al-Layl"
+    },
+    {
+      "surah_id": 93,
+      "ayahs": 11,
+      "name_en": "Ad-Duha"
+    },
+    {
+      "surah_id": 94,
+      "ayahs": 8,
+      "name_en": "Ash-Sharh"
+    },
+    {
+      "surah_id": 95,
+      "ayahs": 8,
+      "name_en": "At-Tin"
+    },
+    {
+      "surah_id": 96,
+      "ayahs": 19,
+      "name_en": "Al-Alaq"
+    },
+    {
+      "surah_id": 97,
+      "ayahs": 5,
+      "name_en": "Al-Qadr"
+    },
+    {
+      "surah_id": 98,
+      "ayahs": 8,
+      "name_en": "Al-Bayyinah"
+    },
+    {
+      "surah_id": 99,
+      "ayahs": 8,
+      "name_en": "Az-Zalzalah"
+    },
+    {
+      "surah_id": 100,
+      "ayahs": 11,
+      "name_en": "Al-Adiyat"
+    },
+    {
+      "surah_id": 101,
+      "ayahs": 11,
+      "name_en": "Al-Qariah"
+    },
+    {
+      "surah_id": 102,
+      "ayahs": 8,
+      "name_en": "At-Takathur"
+    },
+    {
+      "surah_id": 103,
+      "ayahs": 3,
+      "name_en": "Al-Asr"
+    },
+    {
+      "surah_id": 104,
+      "ayahs": 9,
+      "name_en": "Al-Humazah"
+    },
+    {
+      "surah_id": 105,
+      "ayahs": 5,
+      "name_en": "Al-Fil"
+    },
+    {
+      "surah_id": 106,
+      "ayahs": 4,
+      "name_en": "Quraysh"
+    },
+    {
+      "surah_id": 107,
+      "ayahs": 7,
+      "name_en": "Al-Maun"
+    },
+    {
+      "surah_id": 108,
+      "ayahs": 3,
+      "name_en": "Al-Kawthar"
+    },
+    {
+      "surah_id": 109,
+      "ayahs": 6,
+      "name_en": "Al-Kafirun"
+    },
+    {
+      "surah_id": 110,
+      "ayahs": 3,
+      "name_en": "An-Nasr"
+    },
+    {
+      "surah_id": 111,
+      "ayahs": 5,
+      "name_en": "Al-Masad"
+    },
+    {
+      "surah_id": 113,
+      "ayahs": 5,
+      "name_en": "Al-Falaq"
+    }
+  ],
+  "count": 46,
+  "ayahs": 985
+}

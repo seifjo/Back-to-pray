@@ -51,6 +51,10 @@ android {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.3")
+    // On-device Quran recitation recognition (Tilawi FastConformer via ONNX Runtime).
+    // Pinned to 1.25.1, the verified compatible runtime for the model's
+    // MatMulNBits/ConvInteger operators. minSdk 24 matches the app floor.
+    implementation("com.microsoft.onnxruntime:onnxruntime-android:1.25.1")
 }
 
 flutter {

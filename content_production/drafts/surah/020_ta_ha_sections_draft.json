@@ -1,0 +1,233 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_ta_ha_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 5,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "20:sec:01",
+      "surah_id": 20,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 24,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "مخاطبة موسى والنداء",
+      "title_en": "Musa's call",
+      "body": {
+        "classical_ar": "الحروف المقطّعة، قصة النار المباركة، واختيار موسى رسولًا.",
+        "egyptian_ar": "السورة تبدأ بطمأنينة للنبي ﷺ.\n\nموسى يمر بجانب النار ويسمع: إني أنا ربك.\n\nالعصا واليد تكونان من أول الآيات.\n\nالدرس: العظمة تبدأ بتواضع قلب يسمع لربه."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "20:sec:02",
+      "surah_id": 20,
+      "order": 2,
+      "ayah_from": 25,
+      "ayah_to": 55,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "موسى وفرعون",
+      "title_en": "Musa before Pharaoh",
+      "body": {
+        "classical_ar": "الحجة على فرعون، مجادلة السحرة، وإعلان توحيد بني إسرائيل.",
+        "egyptian_ar": "موسى يدخل على فرعون بالحجة.\n\nالسحرة يتحولون لمؤمنين بعد الحق.\n\nفرعون يتمادى في الكبر.\n\nوده بيورينا إن الحق واضح، لكن العناد يعمي الأقوى."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "20:sec:03",
+      "surah_id": 20,
+      "order": 3,
+      "ayah_from": 56,
+      "ayah_to": 82,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الهجرة وموسى في مدين",
+      "title_en": "Flight and Madyan",
+      "body": {
+        "classical_ar": "الفرار برضى الله، مقابلة شعيب، والزواج والعيش بين الناس.",
+        "egyptian_ar": "موسى يخرج خائفًا يترقب، وربنا يقول لا تخف آمن.\n\nفي مدين يعين امرأتين ويتزوج ويخدم شعيبًا.\n\nيعني الهجرة لله مش فرار خوف؛ فيها تربية وتعامل."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "20:sec:04",
+      "surah_id": 20,
+      "order": 4,
+      "ayah_from": 83,
+      "ayah_to": 104,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "العودة والآيات والطوفان",
+      "title_en": "Return, signs, and sea",
+      "body": {
+        "classical_ar": "العودة إلى فرعون، الآيات المتتابعة، والنجاة بجري البحر.",
+        "egyptian_ar": "موسى يرجع بالرسالة والآيات.\n\nالضربات تتتابع على مصر.\n\nالبحر ينفلق ويغرق الظالمين.\n\nالثقة إن الله ينقذ المؤمنين ولو الظالم أقوى."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "20:sec:05",
+      "surah_id": 20,
+      "order": 5,
+      "ayah_from": 105,
+      "ayah_to": 135,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الوصايا والختام",
+      "title_en": "Counsels and closing",
+      "body": {
+        "classical_ar": "موعظة العبادة والخشوع، والتحذير من يوم القيامة.",
+        "egyptian_ar": "آيات عن الصلاة والذكر والصبر.\n\nوتحذير من الغفلة عن يوم الحساب.\n\nالختام يربط قصة موسى بحياة المؤمن اليوم: عبادة وثبات."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

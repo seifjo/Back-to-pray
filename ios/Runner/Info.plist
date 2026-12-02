@@ -45,6 +45,8 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>يستخدم النور الميكروفون فقط لتسجيل تسميعك الخاص وحفظه على جهازك. / AlNoor uses the microphone only to record your private recitation and keep it on your device.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>

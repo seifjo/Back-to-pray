@@ -15,3 +15,7 @@
 -keep class androidx.work.** { *; }
 -keep class android.support.v4.** { *; }
 -dontwarn com.dexterous.flutterlocalnotifications.**
+
+# ONNX Runtime (Quran recitation recognition) — keep native bindings.
+-keep class ai.onnxruntime.** { *; }
+-dontwarn ai.onnxruntime.**

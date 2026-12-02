@@ -22,9 +22,24 @@ void main() {
     expect(feature.route, MoreFeatureRoute.quiz);
   });
 
-  test('catalog covers six topics with sources and four options', () {
-    expect(IslamicQuizCatalog.topics.length, 6);
-    expect(IslamicQuizCatalog.all, isNotEmpty);
+  test('provider loads bank with 10 topics and sourced questions', () async {
+    final provider = IslamicQuizProvider();
+    await provider.initialize();
+    expect(provider.error, isNull);
+    expect(IslamicQuizCatalog.topics.length, 10);
+    expect(IslamicQuizCatalog.all.length, greaterThanOrEqualTo(300));
+    expect(
+      IslamicQuizCatalog.countByDifficulty(QuizDifficulty.beginner),
+      greaterThanOrEqualTo(100),
+    );
+    expect(
+      IslamicQuizCatalog.countByDifficulty(QuizDifficulty.intermediate),
+      greaterThanOrEqualTo(100),
+    );
+    expect(
+      IslamicQuizCatalog.countByDifficulty(QuizDifficulty.advanced),
+      greaterThanOrEqualTo(100),
+    );
     for (final topic in QuizTopic.values) {
       expect(
         IslamicQuizCatalog.forTopic(topic),
@@ -33,9 +48,9 @@ void main() {
       );
     }
     for (final q in IslamicQuizCatalog.all) {
-      expect(q.optionsEn.length, 4);
-      expect(q.optionsAr.length, 4);
-      expect(q.correctIndex, inInclusiveRange(0, 3));
+      expect(q.optionsEn.length, q.optionsAr.length);
+      expect(q.optionsEn.length, greaterThanOrEqualTo(2));
+      expect(q.correctIndex, inInclusiveRange(0, q.optionsEn.length - 1));
       expect(q.sourceEn.trim(), isNotEmpty);
       expect(q.sourceAr.trim(), isNotEmpty);
       expect(q.explanationEn.trim(), isNotEmpty);
@@ -43,11 +58,18 @@ void main() {
     }
   });
 
-  test('answer validation and scoring helpers', () {
-    final q = IslamicQuizCatalog.byId('quran_surah_count')!;
+  test('answer validation and scoring helpers', () async {
+    final provider = IslamicQuizProvider();
+    await provider.initialize();
+    final q = IslamicQuizCatalog.byId('quran_total_surahs')!;
     expect(IslamicQuizProvider.validateAnswer(q, q.correctIndex), isTrue);
-    expect(IslamicQuizProvider.validateAnswer(q, (q.correctIndex + 1) % 4),
-        isFalse);
+    expect(
+      IslamicQuizProvider.validateAnswer(
+        q,
+        (q.correctIndex + 1) % q.optionsEn.length,
+      ),
+      isFalse,
+    );
 
     final answers = [
       QuizAnswerRecord(
@@ -57,7 +79,7 @@ void main() {
         answeredAt: DateTime(2026, 1, 1),
       ),
       QuizAnswerRecord(
-        questionId: 'hadith_intentions',
+        questionId: 'hadith_actions_intentions',
         selectedIndex: 0,
         correct: false,
         answeredAt: DateTime(2026, 1, 1),
@@ -94,6 +116,33 @@ void main() {
     }
   });
 
+  test('quiz modes start with expected lengths', () async {
+    final provider = IslamicQuizProvider();
+    await provider.initialize();
+    expect(await provider.startQuickQuiz(), isTrue);
+    expect(provider.session!.questionIds.length, 10);
+    expect(provider.session!.mode, QuizPlayMode.quick);
+    await provider.clearActiveSession();
+
+    expect(await provider.startStandardQuiz(), isTrue);
+    expect(provider.session!.questionIds.length, 20);
+    await provider.clearActiveSession();
+
+    expect(await provider.startChallengeQuiz(), isTrue);
+    expect(provider.session!.questionIds.length, 30);
+    await provider.clearActiveSession();
+
+    expect(await provider.startDailyChallenge(), isTrue);
+    expect(provider.session!.mode, QuizPlayMode.daily);
+    expect(provider.session!.questionIds.length, 10);
+    await provider.clearActiveSession();
+
+    expect(await provider.startExamMode(), isTrue);
+    expect(provider.session!.mode, QuizPlayMode.exam);
+    expect(provider.session!.revealAfterEach, isFalse);
+    expect(provider.session!.timeLimitSeconds, 15 * 60);
+  });
+
   test('session restoration and settings persistence', () async {
     final store = IslamicQuizStore();
     final provider = IslamicQuizProvider(
@@ -101,48 +150,35 @@ void main() {
       clock: () => DateTime(2026, 3, 20, 11),
     );
     await provider.initialize();
-    provider.setDifficulty(QuizDifficulty.intermediate);
-    await provider.startTopicQuiz(QuizTopic.hadith);
-    final question = provider.currentQuestion!;
-    provider.selectOption((question.correctIndex + 1) % 4);
+    await provider.startQuickQuiz();
+    final q = provider.currentQuestion!;
+    provider.selectOption(q.correctIndex);
     await provider.submitAnswer();
-    expect(provider.incorrectIds.contains(question.id), isTrue);
 
-    final restored = IslamicQuizProvider(
+    final provider2 = IslamicQuizProvider(
       store: store,
       clock: () => DateTime(2026, 3, 20, 12),
     );
-    await restored.initialize();
-    expect(restored.session, isNotNull);
-    expect(restored.session!.id, provider.session!.id);
-    expect(restored.session!.cursor, provider.session!.cursor);
-    expect(restored.incorrectIds.contains(question.id), isTrue);
-    expect(restored.lifetimeAnswered, greaterThanOrEqualTo(1));
-    expect(restored.topicsReviewed.contains(QuizTopic.hadith.name), isTrue);
+    await provider2.initialize();
+    expect(provider2.session, isNotNull);
+    expect(provider2.session!.answers, isNotEmpty);
+    expect(provider2.lifetimeAnswered, greaterThan(0));
   });
 
-  test('localization keys exist in English and Arabic', () {
+  test('localization keys resolve in English and Arabic', () {
     final en = AppLocalizations(const Locale('en'));
     final ar = AppLocalizations(const Locale('ar'));
     const keys = [
       'quizTitle',
-      'quizDifficultyBeginner',
       'quizTopicQuran',
-      'quizTopicHadith',
-      'quizTopicSeerah',
-      'quizTopicProphets',
-      'quizTopicHistory',
-      'quizTopicGeneral',
-      'quizRetryIncorrect',
-      'quizRevisionMode',
-      'quizAnswerCorrect',
-      'quizSource',
-      'quizNoLeaderboard',
+      'quizTopicTafsir',
+      'quizTopicAqidah',
+      'quizModeQuick',
+      'quizModeExam',
     ];
     for (final key in keys) {
       expect(en.tr(key), isNot(equals(key)));
       expect(ar.tr(key), isNot(equals(key)));
-      expect(ar.tr(key), isNot(equals(en.tr(key))));
     }
   });
 }

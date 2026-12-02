@@ -26,6 +26,10 @@ class MainActivity : AudioServiceActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // Real on-device Quran recitation recognition bridge (ONNX Runtime).
+        QuranAsrBridge(
+            MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "alnoor/quran_asr")
+        )
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "alnoor/device")
             .setMethodCallHandler { call, result ->
                 when (call.method) {

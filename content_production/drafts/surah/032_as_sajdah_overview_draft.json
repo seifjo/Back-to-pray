@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_as_sajdah_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 32,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "ayah_count": 30,
+      "revelation_type": "meccan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سُمّيت بالسجدة لوجود سجدة تلاوة فيها.",
+        "egyptian_ar": "سورة السجدة فيها سجدة تلاوة، واسمها من كده."
+      },
+      "main_theme": {
+        "classical_ar": "الخلق من الطين، البعث، تفاضل الناس في الآخرة، وآيات الله في الأرض.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nالخلق والبعث، والفرق بين الصابرين والمتكبرين.\n\nوفيها دعوة للتفكير في الآيات.\n\nوبتنتهي بسجدة لله."
+      },
+      "objectives": {
+        "classical_ar": "ربط التفكر بالسجود شكرًا.",
+        "egyptian_ar": "نفكّر في الخلق ونسجد شكرًا لربنا."
+      },
+      "historical_context": {
+        "classical_ar": "لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع المعتمدة.",
+        "egyptian_ar": "مش هنضيف سبب نزول تفصيلي من غير مصدر ثابت."
+      },
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

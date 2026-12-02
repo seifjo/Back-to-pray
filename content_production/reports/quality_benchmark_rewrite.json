@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "adam_chapters": 7,
+  "fatihah_sections": 3,
+  "fatihah_ayahs_improved": 7,
+  "seerah_chapter": "lineage:ch:02",
+  "status": "validation_required",
+  "scholarly_approval": "none",
+  "note": "Benchmarks rewritten for review; promote separately for educational runtime visibility."
+}

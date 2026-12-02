@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_kawthar_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 1,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "108:sec:01",
+      "surah_id": 108,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "العطاء والشكر وقطع الشماتة",
+      "title_en": "Gift, gratitude, and cutting off spite",
+      "body": {
+        "classical_ar": "الآيات تخبر عن عطاء الكوثر، ثم تأمر بالصلاة والنحر لرب الله، ثم تقرر أن مبغض النبي هو الأبتر.",
+        "egyptian_ar": "خلينا نفهم السورة كلها مرة واحدة لأنها قصيرة.\n\nربنا بيذكّر نبيه إنه أعطاه الخير الكثير.\n\nوبعدين بيأمره يصلي وينحر شكرًا لربه.\n\nوبعدين بيطمّنه إن اللي بيشمّت فيه هو اللي مقطوع عن الخير.\n\nالدرس لينا: النعمة الكبيرة تُقابَل بشكر عملي، مش بكلام بس."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

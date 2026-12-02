@@ -63,7 +63,8 @@ void main() {
     final (_, progress) = await pumpReader(tester);
 
     expect(find.text('0 / 1'), findsOneWidget);
-    expect(find.textContaining('Swipe left or right'), findsOneWidget);
+    expect(find.textContaining('Swipe right or tap Next'), findsOneWidget);
+    expect(find.textContaining('Dhikr 1 of'), findsOneWidget);
 
     await tester.tap(find.byIcon(Icons.bookmark_border_rounded).first);
     await tester.pump();
@@ -94,6 +95,17 @@ void main() {
 
   testWidgets('Arabic locale shows Arabic swipe hint', (tester) async {
     await pumpReader(tester, locale: const Locale('ar'));
-    expect(find.textContaining('اسحب يمينًا أو يسارًا'), findsOneWidget);
+    expect(find.textContaining('اسحب لليمين أو اضغط التالي'), findsOneWidget);
+    expect(find.textContaining('الذكر التالي'), findsOneWidget);
+  });
+
+  testWidgets('secondary tools stay separate from primary nav circles',
+      (tester) async {
+    await pumpReader(tester);
+    expect(find.byIcon(Icons.chevron_left_rounded), findsOneWidget);
+    expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
+    expect(find.byIcon(Icons.restart_alt_rounded), findsOneWidget);
+    expect(find.byIcon(Icons.add_rounded), findsOneWidget);
+    expect(find.textContaining('Extra tools in a separate row'), findsOneWidget);
   });
 }

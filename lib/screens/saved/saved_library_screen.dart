@@ -23,7 +23,14 @@ import '../dua/dua_library_screen.dart';
 import '../hadith/hadith_detail_screen.dart';
 import '../hadith/hadith_explanation_screen.dart';
 import '../hadith/hadith_library_screen.dart';
+import '../prophets/prophet_detail_screen.dart';
+import '../prophets/prophets_library_screen.dart';
 import '../quran/quran_screen.dart';
+import '../seerah/seerah_library_screen.dart';
+import '../seerah/seerah_period_detail_screen.dart';
+import '../surah_explanations/surah_explanation_detail_screen.dart';
+import '../surah_explanations/surah_explanations_library_screen.dart';
+import '../knowledge/knowledge_search_screen.dart';
 
 class SavedLibraryScreen extends StatefulWidget {
   const SavedLibraryScreen({super.key});
@@ -133,12 +140,50 @@ class _SavedLibraryScreenState extends State<SavedLibraryScreen> {
       case SavedContentType.quranBookmark:
         final surahNumber =
             int.tryParse(item.routeArgs['surahNumber'] ?? '') ?? 0;
+        final ayahNumber =
+            int.tryParse(item.routeArgs['ayahNumber'] ?? '') ;
         for (final s in QuranData.surahs) {
           if (s.number == surahNumber) {
-            return SurahDetailScreen(surah: s);
+            return SurahDetailScreen(
+              surah: s,
+              initialAyahNumber: ayahNumber,
+              highlightAyahNumber: ayahNumber,
+            );
           }
         }
         return null;
+      case SavedContentType.ayahTafsir:
+      case SavedContentType.wordExplanation:
+        final surahNumber = int.tryParse(item.routeArgs['surahId'] ?? '') ?? 0;
+        final ayahNumber = int.tryParse(item.routeArgs['ayahNumber'] ?? '');
+        for (final s in QuranData.surahs) {
+          if (s.number == surahNumber) {
+            return SurahDetailScreen(
+              surah: s,
+              initialAyahNumber: ayahNumber,
+              highlightAyahNumber: ayahNumber,
+              openTafsirOnArrive:
+                  item.type == SavedContentType.ayahTafsir,
+            );
+          }
+        }
+        return null;
+      case SavedContentType.surahSection:
+        final surahId = int.tryParse(item.routeArgs['surahId'] ?? '') ?? 1;
+        return SurahExplanationDetailScreen(
+          surahId: surahId,
+          initialSectionId: item.routeArgs['sectionId'] ?? item.sourceId,
+        );
+      case SavedContentType.prophetChapter:
+        return ProphetDetailScreen(
+          prophetId: item.routeArgs['prophetId'] ?? '',
+          initialChapterId: item.routeArgs['chapterId'] ?? item.sourceId,
+        );
+      case SavedContentType.seerahChapter:
+        return SeerahPeriodDetailScreen(
+          periodId: item.routeArgs['periodId'] ?? '',
+          initialChapterId: item.routeArgs['chapterId'] ?? item.sourceId,
+        );
     }
   }
 
@@ -161,6 +206,12 @@ class _SavedLibraryScreenState extends State<SavedLibraryScreen> {
         await context.read<AsmaProvider>().initialize();
       case SavedContentType.quranBookmark:
         await context.read<QuranProvider>().clearLastRead();
+      case SavedContentType.ayahTafsir:
+      case SavedContentType.wordExplanation:
+      case SavedContentType.surahSection:
+      case SavedContentType.prophetChapter:
+      case SavedContentType.seerahChapter:
+        break;
     }
   }
 
@@ -172,8 +223,15 @@ class _SavedLibraryScreenState extends State<SavedLibraryScreen> {
       SavedContentType.adhkar => const AdhkarScreen(),
       SavedContentType.dua => const DuaLibraryScreen(),
       SavedContentType.namesOfAllah => const AsmaLibraryScreen(),
-      SavedContentType.quranBookmark => const QuranScreen(),
-      null => const HadithLibraryScreen(),
+      SavedContentType.quranBookmark ||
+      SavedContentType.ayahTafsir ||
+      SavedContentType.wordExplanation =>
+        const QuranScreen(),
+      SavedContentType.surahSection =>
+        const SurahExplanationsLibraryScreen(),
+      SavedContentType.prophetChapter => const ProphetsLibraryScreen(),
+      SavedContentType.seerahChapter => const SeerahLibraryScreen(),
+      null => const KnowledgeSearchScreen(),
     };
     Navigator.of(context).push(
       MaterialPageRoute(builder: (_) => page),
@@ -373,6 +431,10 @@ class _TypeFilters extends StatelessWidget {
       (type: SavedContentType.dua, labelKey: 'savedFilterDuas'),
       (type: SavedContentType.quranBookmark, labelKey: 'savedFilterQuran'),
       (type: SavedContentType.namesOfAllah, labelKey: 'savedFilterAsma'),
+      (type: SavedContentType.ayahTafsir, labelKey: 'savedFilterTafsir'),
+      (type: SavedContentType.surahSection, labelKey: 'savedFilterSurahExpl'),
+      (type: SavedContentType.prophetChapter, labelKey: 'savedFilterProphets'),
+      (type: SavedContentType.seerahChapter, labelKey: 'savedFilterSeerah'),
     ];
 
     return SingleChildScrollView(
@@ -627,6 +689,12 @@ IconData _iconFor(SavedContentType type) {
     SavedContentType.dua => Icons.volunteer_activism_rounded,
     SavedContentType.quranBookmark => Icons.menu_book_outlined,
     SavedContentType.namesOfAllah => Icons.brightness_5_rounded,
+    SavedContentType.ayahTafsir ||
+    SavedContentType.wordExplanation =>
+      Icons.translate_rounded,
+    SavedContentType.surahSection => Icons.auto_stories_outlined,
+    SavedContentType.prophetChapter => Icons.auto_awesome_outlined,
+    SavedContentType.seerahChapter => Icons.timeline_rounded,
   };
 }
 
@@ -639,5 +707,11 @@ String _typeLabel(BuildContext context, SavedContentType type) {
     SavedContentType.dua => context.tr('savedFilterDuas'),
     SavedContentType.quranBookmark => context.tr('savedFilterQuran'),
     SavedContentType.namesOfAllah => context.tr('savedFilterAsma'),
+    SavedContentType.ayahTafsir ||
+    SavedContentType.wordExplanation =>
+      context.tr('savedFilterTafsir'),
+    SavedContentType.surahSection => context.tr('savedFilterSurahExpl'),
+    SavedContentType.prophetChapter => context.tr('savedFilterProphets'),
+    SavedContentType.seerahChapter => context.tr('savedFilterSeerah'),
   };
 }

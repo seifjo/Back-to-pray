@@ -1,0 +1,576 @@
+{
+  "built_surahs": [
+    {
+      "surah_id": 1,
+      "ayahs": 7,
+      "name_en": "Al-Fatihah"
+    },
+    {
+      "surah_id": 2,
+      "ayahs": 286,
+      "name_en": "Al-Baqarah"
+    },
+    {
+      "surah_id": 3,
+      "ayahs": 200,
+      "name_en": "Ali-Imran"
+    },
+    {
+      "surah_id": 4,
+      "ayahs": 176,
+      "name_en": "An-Nisa"
+    },
+    {
+      "surah_id": 5,
+      "ayahs": 120,
+      "name_en": "Al-Maidah"
+    },
+    {
+      "surah_id": 6,
+      "ayahs": 165,
+      "name_en": "Al-Anam"
+    },
+    {
+      "surah_id": 7,
+      "ayahs": 206,
+      "name_en": "Al-Araf"
+    },
+    {
+      "surah_id": 8,
+      "ayahs": 75,
+      "name_en": "Al-Anfal"
+    },
+    {
+      "surah_id": 9,
+      "ayahs": 129,
+      "name_en": "At-Tawbah"
+    },
+    {
+      "surah_id": 10,
+      "ayahs": 109,
+      "name_en": "Yunus"
+    },
+    {
+      "surah_id": 11,
+      "ayahs": 123,
+      "name_en": "Hud"
+    },
+    {
+      "surah_id": 12,
+      "ayahs": 111,
+      "name_en": "Yusuf"
+    },
+    {
+      "surah_id": 13,
+      "ayahs": 43,
+      "name_en": "Ar-Rad"
+    },
+    {
+      "surah_id": 14,
+      "ayahs": 52,
+      "name_en": "Ibrahim"
+    },
+    {
+      "surah_id": 15,
+      "ayahs": 99,
+      "name_en": "Al-Hijr"
+    },
+    {
+      "surah_id": 16,
+      "ayahs": 128,
+      "name_en": "An-Nahl"
+    },
+    {
+      "surah_id": 17,
+      "ayahs": 111,
+      "name_en": "Al-Isra"
+    },
+    {
+      "surah_id": 18,
+      "ayahs": 110,
+      "name_en": "Al-Kahf"
+    },
+    {
+      "surah_id": 19,
+      "ayahs": 98,
+      "name_en": "Maryam"
+    },
+    {
+      "surah_id": 20,
+      "ayahs": 135,
+      "name_en": "Ta-Ha"
+    },
+    {
+      "surah_id": 21,
+      "ayahs": 112,
+      "name_en": "Al-Anbiya"
+    },
+    {
+      "surah_id": 22,
+      "ayahs": 78,
+      "name_en": "Al-Hajj"
+    },
+    {
+      "surah_id": 23,
+      "ayahs": 118,
+      "name_en": "Al-Muminun"
+    },
+    {
+      "surah_id": 24,
+      "ayahs": 64,
+      "name_en": "An-Nur"
+    },
+    {
+      "surah_id": 25,
+      "ayahs": 77,
+      "name_en": "Al-Furqan"
+    },
+    {
+      "surah_id": 26,
+      "ayahs": 227,
+      "name_en": "Ash-Shuara"
+    },
+    {
+      "surah_id": 27,
+      "ayahs": 93,
+      "name_en": "An-Naml"
+    },
+    {
+      "surah_id": 28,
+      "ayahs": 88,
+      "name_en": "Al-Qasas"
+    },
+    {
+      "surah_id": 29,
+      "ayahs": 69,
+      "name_en": "Al-Ankabut"
+    },
+    {
+      "surah_id": 30,
+      "ayahs": 60,
+      "name_en": "Ar-Rum"
+    },
+    {
+      "surah_id": 31,
+      "ayahs": 34,
+      "name_en": "Luqman"
+    },
+    {
+      "surah_id": 32,
+      "ayahs": 30,
+      "name_en": "As-Sajdah"
+    },
+    {
+      "surah_id": 33,
+      "ayahs": 73,
+      "name_en": "Al-Ahzab"
+    },
+    {
+      "surah_id": 34,
+      "ayahs": 54,
+      "name_en": "Saba"
+    },
+    {
+      "surah_id": 35,
+      "ayahs": 45,
+      "name_en": "Fatir"
+    },
+    {
+      "surah_id": 36,
+      "ayahs": 83,
+      "name_en": "Ya-Sin"
+    },
+    {
+      "surah_id": 37,
+      "ayahs": 182,
+      "name_en": "As-Saffat"
+    },
+    {
+      "surah_id": 38,
+      "ayahs": 88,
+      "name_en": "Sad"
+    },
+    {
+      "surah_id": 39,
+      "ayahs": 75,
+      "name_en": "Az-Zumar"
+    },
+    {
+      "surah_id": 40,
+      "ayahs": 85,
+      "name_en": "Ghafir"
+    },
+    {
+      "surah_id": 41,
+      "ayahs": 54,
+      "name_en": "Fussilat"
+    },
+    {
+      "surah_id": 42,
+      "ayahs": 53,
+      "name_en": "Ash-Shura"
+    },
+    {
+      "surah_id": 43,
+      "ayahs": 89,
+      "name_en": "Az-Zukhruf"
+    },
+    {
+      "surah_id": 44,
+      "ayahs": 59,
+      "name_en": "Ad-Dukhan"
+    },
+    {
+      "surah_id": 45,
+      "ayahs": 37,
+      "name_en": "Al-Jathiyah"
+    },
+    {
+      "surah_id": 46,
+      "ayahs": 35,
+      "name_en": "Al-Ahqaf"
+    },
+    {
+      "surah_id": 47,
+      "ayahs": 38,
+      "name_en": "Muhammad"
+    },
+    {
+      "surah_id": 48,
+      "ayahs": 29,
+      "name_en": "Al-Fath"
+    },
+    {
+      "surah_id": 49,
+      "ayahs": 18,
+      "name_en": "Al-Hujurat"
+    },
+    {
+      "surah_id": 50,
+      "ayahs": 45,
+      "name_en": "Qaf"
+    },
+    {
+      "surah_id": 51,
+      "ayahs": 60,
+      "name_en": "Adh-Dhariyat"
+    },
+    {
+      "surah_id": 52,
+      "ayahs": 49,
+      "name_en": "At-Tur"
+    },
+    {
+      "surah_id": 53,
+      "ayahs": 62,
+      "name_en": "An-Najm"
+    },
+    {
+      "surah_id": 54,
+      "ayahs": 55,
+      "name_en": "Al-Qamar"
+    },
+    {
+      "surah_id": 55,
+      "ayahs": 78,
+      "name_en": "Ar-Rahman"
+    },
+    {
+      "surah_id": 56,
+      "ayahs": 96,
+      "name_en": "Al-Waqiah"
+    },
+    {
+      "surah_id": 57,
+      "ayahs": 29,
+      "name_en": "Al-Hadid"
+    },
+    {
+      "surah_id": 58,
+      "ayahs": 22,
+      "name_en": "Al-Mujadila"
+    },
+    {
+      "surah_id": 59,
+      "ayahs": 24,
+      "name_en": "Al-Hashr"
+    },
+    {
+      "surah_id": 60,
+      "ayahs": 13,
+      "name_en": "Al-Mumtahanah"
+    },
+    {
+      "surah_id": 61,
+      "ayahs": 14,
+      "name_en": "As-Saff"
+    },
+    {
+      "surah_id": 62,
+      "ayahs": 11,
+      "name_en": "Al-Jumuah"
+    },
+    {
+      "surah_id": 63,
+      "ayahs": 11,
+      "name_en": "Al-Munafiqun"
+    },
+    {
+      "surah_id": 64,
+      "ayahs": 18,
+      "name_en": "At-Taghabun"
+    },
+    {
+      "surah_id": 65,
+      "ayahs": 12,
+      "name_en": "At-Talaq"
+    },
+    {
+      "surah_id": 66,
+      "ayahs": 12,
+      "name_en": "At-Tahrim"
+    },
+    {
+      "surah_id": 67,
+      "ayahs": 30,
+      "name_en": "Al-Mulk"
+    },
+    {
+      "surah_id": 68,
+      "ayahs": 52,
+      "name_en": "Al-Qalam"
+    },
+    {
+      "surah_id": 69,
+      "ayahs": 52,
+      "name_en": "Al-Haqqah"
+    },
+    {
+      "surah_id": 70,
+      "ayahs": 44,
+      "name_en": "Al-Maarij"
+    },
+    {
+      "surah_id": 71,
+      "ayahs": 28,
+      "name_en": "Nuh"
+    },
+    {
+      "surah_id": 72,
+      "ayahs": 28,
+      "name_en": "Al-Jinn"
+    },
+    {
+      "surah_id": 73,
+      "ayahs": 20,
+      "name_en": "Al-Muzzammil"
+    },
+    {
+      "surah_id": 74,
+      "ayahs": 56,
+      "name_en": "Al-Muddaththir"
+    },
+    {
+      "surah_id": 75,
+      "ayahs": 40,
+      "name_en": "Al-Qiyamah"
+    },
+    {
+      "surah_id": 76,
+      "ayahs": 31,
+      "name_en": "Al-Insan"
+    },
+    {
+      "surah_id": 77,
+      "ayahs": 50,
+      "name_en": "Al-Mursalat"
+    },
+    {
+      "surah_id": 78,
+      "ayahs": 40,
+      "name_en": "An-Naba"
+    },
+    {
+      "surah_id": 79,
+      "ayahs": 46,
+      "name_en": "An-Naziat"
+    },
+    {
+      "surah_id": 80,
+      "ayahs": 42,
+      "name_en": "Abasa"
+    },
+    {
+      "surah_id": 81,
+      "ayahs": 29,
+      "name_en": "At-Takwir"
+    },
+    {
+      "surah_id": 82,
+      "ayahs": 19,
+      "name_en": "Al-Infitar"
+    },
+    {
+      "surah_id": 83,
+      "ayahs": 36,
+      "name_en": "Al-Mutaffifin"
+    },
+    {
+      "surah_id": 84,
+      "ayahs": 25,
+      "name_en": "Al-Inshiqaq"
+    },
+    {
+      "surah_id": 85,
+      "ayahs": 22,
+      "name_en": "Al-Buruj"
+    },
+    {
+      "surah_id": 86,
+      "ayahs": 17,
+      "name_en": "At-Tariq"
+    },
+    {
+      "surah_id": 87,
+      "ayahs": 19,
+      "name_en": "Al-Ala"
+    },
+    {
+      "surah_id": 88,
+      "ayahs": 26,
+      "name_en": "Al-Ghashiyah"
+    },
+    {
+      "surah_id": 89,
+      "ayahs": 30,
+      "name_en": "Al-Fajr"
+    },
+    {
+      "surah_id": 90,
+      "ayahs": 20,
+      "name_en": "Al-Balad"
+    },
+    {
+      "surah_id": 91,
+      "ayahs": 15,
+      "name_en": "Ash-Shams"
+    },
+    {
+      "surah_id": 92,
+      "ayahs": 21,
+      "name_en": "Al-Layl"
+    },
+    {
+      "surah_id": 93,
+      "ayahs": 11,
+      "name_en": "Ad-Duha"
+    },
+    {
+      "surah_id": 94,
+      "ayahs": 8,
+      "name_en": "Ash-Sharh"
+    },
+    {
+      "surah_id": 95,
+      "ayahs": 8,
+      "name_en": "At-Tin"
+    },
+    {
+      "surah_id": 96,
+      "ayahs": 19,
+      "name_en": "Al-Alaq"
+    },
+    {
+      "surah_id": 97,
+      "ayahs": 5,
+      "name_en": "Al-Qadr"
+    },
+    {
+      "surah_id": 98,
+      "ayahs": 8,
+      "name_en": "Al-Bayyinah"
+    },
+    {
+      "surah_id": 99,
+      "ayahs": 8,
+      "name_en": "Az-Zalzalah"
+    },
+    {
+      "surah_id": 100,
+      "ayahs": 11,
+      "name_en": "Al-Adiyat"
+    },
+    {
+      "surah_id": 101,
+      "ayahs": 11,
+      "name_en": "Al-Qariah"
+    },
+    {
+      "surah_id": 102,
+      "ayahs": 8,
+      "name_en": "At-Takathur"
+    },
+    {
+      "surah_id": 103,
+      "ayahs": 3,
+      "name_en": "Al-Asr"
+    },
+    {
+      "surah_id": 104,
+      "ayahs": 9,
+      "name_en": "Al-Humazah"
+    },
+    {
+      "surah_id": 105,
+      "ayahs": 5,
+      "name_en": "Al-Fil"
+    },
+    {
+      "surah_id": 106,
+      "ayahs": 4,
+      "name_en": "Quraysh"
+    },
+    {
+      "surah_id": 107,
+      "ayahs": 7,
+      "name_en": "Al-Maun"
+    },
+    {
+      "surah_id": 108,
+      "ayahs": 3,
+      "name_en": "Al-Kawthar"
+    },
+    {
+      "surah_id": 109,
+      "ayahs": 6,
+      "name_en": "Al-Kafirun"
+    },
+    {
+      "surah_id": 110,
+      "ayahs": 3,
+      "name_en": "An-Nasr"
+    },
+    {
+      "surah_id": 111,
+      "ayahs": 5,
+      "name_en": "Al-Masad"
+    },
+    {
+      "surah_id": 112,
+      "ayahs": 4,
+      "name_en": "Al-Ikhlas"
+    },
+    {
+      "surah_id": 113,
+      "ayahs": 5,
+      "name_en": "Al-Falaq"
+    },
+    {
+      "surah_id": 114,
+      "ayahs": 6,
+      "name_en": "An-Nas"
+    }
+  ],
+  "count": 114,
+  "ayahs": 6236
+}

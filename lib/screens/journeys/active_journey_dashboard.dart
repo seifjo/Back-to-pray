@@ -4,6 +4,7 @@ import '../../providers/journey_provider.dart';
 import '../../providers/gamification_provider.dart';
 import '../../providers/rewards_provider.dart';
 import '../../core/theme/app_theme.dart';
+import '../../models/active_journey.dart';
 import '../../models/journey.dart';
 import '../emergency/emergency_adhkar_screen.dart';
 import '../stats/advanced_stats_screen.dart';
@@ -24,7 +25,7 @@ class ActiveJourneyDashboard extends StatelessWidget {
         final journey = sourceJourney == null
             ? null
             : JourneyL10n.localize(sourceJourney, !context.isArabic);
-        final activeJourney = journeyProvider. activeJourney;
+        final activeJourney = journeyProvider.activeJourney;
 
         if (journey == null || activeJourney == null) {
           return const Center(child: Text('لا توجد رحلة نشطة'));
@@ -243,6 +244,11 @@ class ActiveJourneyDashboard extends StatelessWidget {
                     ),
                   ),
                 ),
+
+              const SizedBox(height: 24),
+
+              if (activeJourney.status == JourneyStatus.active)
+                _buildRecoveryRemindersCard(context, journeyProvider, activeJourney),
 
               const SizedBox(height: 32),
 
@@ -517,6 +523,205 @@ class ActiveJourneyDashboard extends StatelessWidget {
         ),
       ],
     );
+  }
+
+  Widget _buildRecoveryRemindersCard(
+    BuildContext context,
+    JourneyProvider provider,
+    ActiveJourney journey,
+  ) {
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              context.tr('recoveryRemindersTitle'),
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              context.tr('recoveryRemindersPrivacy'),
+              style: TextStyle(
+                fontSize: 13,
+                color: const Color(0xFF64748B),
+              ),
+            ),
+            const SizedBox(height: 12),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: Text(context.tr('recoveryDailyCheckIn')),
+              subtitle: Text(context.tr('recoveryDailyCheckInHelp')),
+              value: journey.dailyCheckInEnabled,
+              onChanged: (enabled) async {
+                final ok = await provider.updateReminderSettings(
+                  dailyCheckInEnabled: enabled,
+                );
+                if (!ok && context.mounted) {
+                  _showRecoveryPermissionSnack(context);
+                }
+              },
+            ),
+            if (journey.dailyCheckInEnabled)
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                title: Text(context.tr('recoveryCheckInTime')),
+                trailing: Text(
+                  TimeOfDay(
+                    hour: journey.dailyCheckInHour,
+                    minute: journey.dailyCheckInMinute,
+                  ).format(context),
+                ),
+                onTap: () async {
+                  final picked = await showTimePicker(
+                    context: context,
+                    initialTime: TimeOfDay(
+                      hour: journey.dailyCheckInHour,
+                      minute: journey.dailyCheckInMinute,
+                    ),
+                  );
+                  if (picked == null) return;
+                  final ok = await provider.updateReminderSettings(
+                    dailyCheckInEnabled: true,
+                    dailyCheckInHour: picked.hour,
+                    dailyCheckInMinute: picked.minute,
+                  );
+                  if (!ok && context.mounted) {
+                    _showRecoveryPermissionSnack(context);
+                  }
+                },
+              ),
+            const Divider(),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: Text(context.tr('recoveryMotivationReminders')),
+              subtitle: Text(context.tr('recoveryMotivationRemindersHelp')),
+              value: journey.motivationRemindersEnabled,
+              onChanged: (enabled) async {
+                final ok = await provider.updateReminderSettings(
+                  motivationRemindersEnabled: enabled,
+                );
+                if (!ok && context.mounted) {
+                  _showRecoveryPermissionSnack(context);
+                }
+              },
+            ),
+            if (journey.motivationRemindersEnabled) ...[
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: Text(
+                  context.tr('recoveryMotivationInterval'),
+                  style: const TextStyle(fontWeight: FontWeight.w600),
+                ),
+              ),
+              const SizedBox(height: 8),
+              SegmentedButton<int>(
+                segments: [
+                  ButtonSegment(
+                    value: 2,
+                    label: Text(context.tr('recoveryMotivationInterval2h')),
+                  ),
+                  ButtonSegment(
+                    value: 3,
+                    label: Text(context.tr('recoveryMotivationInterval3h')),
+                  ),
+                ],
+                selected: {journey.motivationIntervalHours},
+                onSelectionChanged: (value) async {
+                  final ok = await provider.updateReminderSettings(
+                    motivationRemindersEnabled: true,
+                    motivationIntervalHours: value.first,
+                  );
+                  if (!ok && context.mounted) {
+                    _showRecoveryPermissionSnack(context);
+                  }
+                },
+              ),
+              const SizedBox(height: 12),
+              Text(
+                context.tr('recoveryMotivationWindow'),
+                style: const TextStyle(fontWeight: FontWeight.w600),
+              ),
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                title: Text(context.tr('recoveryMotivationWindowStart')),
+                trailing: Text(
+                  TimeOfDay(
+                    hour: journey.motivationStartHour,
+                    minute: journey.motivationStartMinute,
+                  ).format(context),
+                ),
+                onTap: () => _pickMotivationBoundary(
+                  context,
+                  provider,
+                  journey,
+                  isStart: true,
+                ),
+              ),
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                title: Text(context.tr('recoveryMotivationWindowEnd')),
+                trailing: Text(
+                  TimeOfDay(
+                    hour: journey.motivationEndHour,
+                    minute: journey.motivationEndMinute,
+                  ).format(context),
+                ),
+                onTap: () => _pickMotivationBoundary(
+                  context,
+                  provider,
+                  journey,
+                  isStart: false,
+                ),
+              ),
+              Text(
+                context.tr('recoveryQuietHoursNote'),
+                style: TextStyle(
+                  fontSize: 12,
+                  color: const Color(0xFF64748B),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  void _showRecoveryPermissionSnack(BuildContext context) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(context.tr('recoveryNotificationPermission'))),
+    );
+  }
+
+  Future<void> _pickMotivationBoundary(
+    BuildContext context,
+    JourneyProvider provider,
+    ActiveJourney journey, {
+    required bool isStart,
+  }) async {
+    final initial = isStart
+        ? TimeOfDay(
+            hour: journey.motivationStartHour,
+            minute: journey.motivationStartMinute,
+          )
+        : TimeOfDay(
+            hour: journey.motivationEndHour,
+            minute: journey.motivationEndMinute,
+          );
+    final picked = await showTimePicker(context: context, initialTime: initial);
+    if (picked == null) return;
+    final ok = await provider.updateReminderSettings(
+      motivationRemindersEnabled: true,
+      motivationStartHour: isStart ? picked.hour : null,
+      motivationStartMinute: isStart ? picked.minute : null,
+      motivationEndHour: isStart ? null : picked.hour,
+      motivationEndMinute: isStart ? null : picked.minute,
+    );
+    if (!ok && context.mounted) {
+      _showRecoveryPermissionSnack(context);
+    }
   }
 
   Widget _buildStatCard(String label, String value, IconData icon) {

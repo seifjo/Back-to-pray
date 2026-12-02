@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_ikhlas_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "112:sec:01",
+      "surah_id": 112,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الله الأحد الصمد",
+      "title_en": "Allah, the One, the Self-Sufficient",
+      "body": {
+        "classical_ar": "الآيتان تثبتان وحدانية الله وصمديته: هو الأحد الذي لا شريك له، والصمد الذي يُقصد في الحوائج.",
+        "egyptian_ar": "خلينا نبدأ من أول السورة.\n\nربنا بيأمرنا إننا نقول: الله أحد. يعني واحد لا شريك له.\n\nوبعدين: الله الصمد. يعني اللي كل الخلق بيحتاجوه، وهو غني عن الجميع.\n\nالمعنى بسيط وعميق في نفس الوقت: التوحيد أول حاجة في الدين."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "112:sec:02",
+      "surah_id": 112,
+      "order": 2,
+      "ayah_from": 3,
+      "ayah_to": 4,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نفي الولد والكفء",
+      "title_en": "Negating offspring and equals",
+      "body": {
+        "classical_ar": "الآيتان تنفيان عن الله الولادة والمماثلة: لم يلد ولم يولد، ولم يكن له كفوًا أحد.",
+        "egyptian_ar": "بعد إثبات الوحدانية، السورة بتنفي الأفكار الغلط عن ربنا.\n\nمفيش ولد، ومفيش والد، ومفيش حد يساويه.\n\nوده بيعلّمنا ننزّه ربنا عن أي تشبيه بالخلق."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import '../../models/prayer_times.dart';
 import '../../providers/app_settings_provider.dart';
 import '../../providers/hijri_calendar_provider.dart';
 import '../../providers/prayer_provider.dart';
+import '../../providers/journey_provider.dart';
 import '../../providers/spiritual_journey_provider.dart';
 import '../../providers/worship_tracker_provider.dart';
 import '../../core/services/data_export_service.dart';
@@ -44,6 +45,7 @@ class SettingsScreen extends StatelessWidget {
                 final hijri = context.read<HijriCalendarProvider>();
                 final worship = context.read<WorshipTrackerProvider>();
                 final journeys = context.read<SpiritualJourneyProvider>();
+                final recovery = context.read<JourneyProvider>();
                 await settings.setLocale(Locale(value.first));
                 // Refresh scheduled notification text to match the new language.
                 try {
@@ -57,6 +59,9 @@ class SettingsScreen extends StatelessWidget {
                 } catch (_) {}
                 try {
                   await journeys.resyncReminders();
+                } catch (_) {}
+                try {
+                  await recovery.resyncReminders();
                 } catch (_) {}
               },
             ),

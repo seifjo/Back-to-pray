@@ -1,0 +1,36 @@
+{
+  "pipeline_before_detect": {
+    "duplicate_source_context_chapter_hits": 99,
+    "short_lessons_count": 180,
+    "identical_lessons_chapter_hits": 2,
+    "thin_seerah_egyptian_under_140": 5,
+    "seerah_needing_deepen": 35
+  },
+  "pipeline_after_rewrite": {
+    "duplicate_source_context_chapter_hits": 0,
+    "short_lessons_count": 0,
+    "identical_lessons_chapter_hits": 0,
+    "thin_seerah_egyptian_under_140": 0,
+    "seerah_needing_deepen": 0
+  },
+  "prophets_chapters_total": 130,
+  "seerah_chapters_total": 42,
+  "duplicate_source_context_groups": 0,
+  "duplicate_source_context_chapter_hits": 0,
+  "duplicate_source_context_samples": [],
+  "short_lessons_count": 0,
+  "short_lessons_sample": [],
+  "identical_lessons_groups": 0,
+  "identical_lessons_chapter_hits": 0,
+  "identical_lessons_samples": [],
+  "thin_seerah_egyptian_under_140": 0,
+  "thin_seerah_sample": [],
+  "seerah_needing_deepen": 0,
+  "seerah_deepen_sample": [],
+  "thresholds": {
+    "short_lesson_min_chars": 15,
+    "thin_seerah_egyptian": 140,
+    "deepen_egyptian_min": 280,
+    "deepen_classical_min": 180
+  }
+}

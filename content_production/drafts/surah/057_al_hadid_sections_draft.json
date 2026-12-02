@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_hadid_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 3,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "57:sec:01",
+      "surah_id": 57,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 11,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "ملك الله والحديد",
+      "title_en": "Sovereignty and iron",
+      "body": {
+        "classical_ar": "تسبيح الله، خلق السماوات، وأنزل الحديد فيه قوة.",
+        "egyptian_ar": "سبح لله ملك الحق.\n\nهو أول وآخر.\n\nأنزل الحديد فيه بأس شديد ومنافع.\n\nالعلم والقوة مسؤولية إذا أُعطيت لله."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "57:sec:02",
+      "surah_id": 57,
+      "order": 2,
+      "ayah_from": 12,
+      "ayah_to": 18,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الإنفاق والرسل",
+      "title_en": "Spending and messengers",
+      "body": {
+        "classical_ar": "الحث على الإنفاق، وعدم اتباع المنفقين الكاذبين.",
+        "egyptian_ar": "يوم تأتون الله جماعًا نزل عليكم الحديد للذكر.\n\nالإنفاق في سبيل الله يغفر ويقرب.\n\nوده بيعلّمنا إن المال وسيلة للجنة مش هدف."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "57:sec:03",
+      "surah_id": 57,
+      "order": 3,
+      "ayah_from": 19,
+      "ayah_to": 29,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "أهل النور والختام",
+      "title_en": "People of light",
+      "body": {
+        "classical_ar": "صفة المؤمنين يوم القيامة، الرحمة، والنصر.",
+        "egyptian_ar": "أصحاب النور يمشون على الصراط.\n\nالمؤمنون والمؤمنات أولياء بعض.\n\nالختام: الحمد لله.\n\nالإيمان يصنع نورًا في الدنيا والآخرة."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "_meta": {
+    "note": "Educational ayah tafsir for surah 112",
+    "disclaimer": "Educational runtime pack. Classical Mukhtasar text attributed to Tafsir Center for Quranic Studies (https://tafsir.net) under their CC BY 4.0 dataset license claim. Egyptian teaching layer and prophets/Seerah scaffolding are AlNoor originals. Not a substitute for scholarly certification; continuous review welcome.",
+    "count": 4,
+    "scholarly_certification": "pending",
+    "licensing_path": "mukhtasar_cc_by_4_0_and_alnoor_original"
+  },
+  "items": [
+    {
+      "ayah_id": "112:1",
+      "surah_id": 112,
+      "ayah_number": 1,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "قل - أيها الرسول -: هو الله المنفرد بالألوهية، لا إله غيره.",
+        "egyptian_ar": "قول — يا رسول الله —: هو الله المتفرّد بالألوهية، مفيش إله تاني بحق غيره."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "توحيد الألوهية"
+      ],
+      "benefits_ar": [
+        "تصحيح الاعتقاد بنفي الشريك"
+      ],
+      "editorial_notes": [
+        "Some reports mention occasion of revelation; not asserted here without verified isnad/collection numbers."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft; CC BY claim on HF dataset — confirm before Published. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "112:2",
+      "surah_id": 112,
+      "ayah_number": 2,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "هو السيّد الذي انتهى إليه السُّؤْدَد في صفات الكمال والجمال، الذي تصمد إليه الخلائق.",
+        "egyptian_ar": "هو السيد اللي الكمال كله بيرجع له، والخلق كلها بتقصده وتلجأ له."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "معنى الصمد في الحاجة إلى الله"
+      ],
+      "benefits_ar": [
+        "قطع تعلق القلب بغير الله"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "112:3",
+      "surah_id": 112,
+      "ayah_number": 3,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "الذي لم يلد أحدًا، ولم يلده أحد، فلا ولد له - سبحانه - ولا والد.",
+        "egyptian_ar": "ماولدش حد، وماحدّش ولده؛ مفيش ولد لله سبحانه ولا والد."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "نفي الوالدية والمولودية عن الله"
+      ],
+      "benefits_ar": [
+        "رد عقائد نسبة الولد إلى الله"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    },
+    {
+      "ayah_id": "112:4",
+      "surah_id": 112,
+      "ayah_number": 4,
+      "available": true,
+      "status": "published",
+      "version": "0.1.0+edu",
+      "body": {
+        "classical_ar": "ولم يكن له مماثل في خلقه.",
+        "egyptian_ar": "ومفيش له مثيل من خلقه."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "نفي المثيل والكفء"
+      ],
+      "benefits_ar": [
+        "تمام التوحيد بنفي التشبيه"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "reviewer_status": "published"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only; Quran text already bundled in AlNoor.",
+          "reviewer_status": "published"
+        }
+      ]
+    }
+  ]
+}

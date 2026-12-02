@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -8,12 +9,28 @@ import '../../models/notification_preferences.dart';
 import '../../models/prayer_times.dart';
 import 'notification_preferences_store.dart';
 import 'prayer_notification_planner.dart';
+import 'recovery_reminder_planner.dart';
+
+int worshipReminderNotificationId(String activityId) {
+  final slot = activityId.hashCode & 0x3ff;
+  if (slot >= 600 && slot <= 615) return 4800 + slot - 600;
+  return 4100 + slot;
+}
+
+class NotificationInitializationResult {
+  const NotificationInitializationResult({required this.succeeded, this.error});
+
+  final bool succeeded;
+  final String? error;
+}
 
 /// Schedules the five daily prayer reminders from calculated prayer times.
 class NotificationService {
   static final NotificationService instance = NotificationService._();
 
-  factory NotificationService({NotificationPreferencesStore? preferencesStore}) {
+  factory NotificationService({
+    NotificationPreferencesStore? preferencesStore,
+  }) {
     return instance;
   }
 
@@ -27,18 +44,51 @@ class NotificationService {
 
   bool _timezoneReady = false;
   bool _initialized = false;
+  bool _permissionsRequested = false;
+  String? _initializationError;
+  Future<NotificationInitializationResult>? _initializationFuture;
+
+  String? get initializationError => _initializationError;
+
+  @visibleForTesting
+  void resetForTest() {
+    _timezoneReady = false;
+    _initialized = false;
+    _permissionsRequested = false;
+    _initializationError = null;
+    _initializationFuture = null;
+  }
 
   NotificationService._({NotificationPreferencesStore? preferencesStore})
-      : _preferencesStore =
-            preferencesStore ?? NotificationPreferencesStore();
+    : _preferencesStore = preferencesStore ?? NotificationPreferencesStore();
 
   Future<void> initialize() async {
-    if (_initialized) return;
+    final result = await ensureReady();
+    if (result.succeeded && !_permissionsRequested) {
+      _permissionsRequested = true;
+      await requestPermissions();
+    }
+  }
+
+  Future<NotificationInitializationResult> ensureReady() {
+    if (_initialized) {
+      return Future.value(
+        const NotificationInitializationResult(succeeded: true),
+      );
+    }
+    return _initializationFuture ??= _initialize().whenComplete(() {
+      _initializationFuture = null;
+    });
+  }
+
+  Future<NotificationInitializationResult> _initialize() async {
+    _initializationError = null;
     try {
       await _ensureLocalTimezone();
 
-      const androidSettings =
-          AndroidInitializationSettings('@drawable/ic_stat_alnoor');
+      const androidSettings = AndroidInitializationSettings(
+        '@drawable/ic_stat_alnoor',
+      );
       const iosSettings = DarwinInitializationSettings(
         requestAlertPermission: false,
         requestBadgePermission: false,
@@ -51,20 +101,26 @@ class NotificationService {
           iOS: iosSettings,
         ),
       );
-      await requestPermissions();
+      await _migrateLegacyWorshipReminderIds();
       _initialized = true;
+      return const NotificationInitializationResult(succeeded: true);
     } catch (e) {
+      final error = e.toString();
+      _initializationError = error;
       // Keep the app usable if notifications cannot start.
       // ignore: avoid_print
       print('Error initializing NotificationService: $e');
+      return NotificationInitializationResult(succeeded: false, error: error);
     }
   }
 
   Future<bool> requestPermissions() async {
     try {
       var granted = true;
-      final android = _notifications.resolvePlatformSpecificImplementation<
-          AndroidFlutterLocalNotificationsPlugin>();
+      final android = _notifications
+          .resolvePlatformSpecificImplementation<
+            AndroidFlutterLocalNotificationsPlugin
+          >();
       if (android != null) {
         final requested = await android.requestNotificationsPermission();
         if (requested != null) granted = requested;
@@ -75,10 +131,13 @@ class NotificationService {
         }
       }
 
-      final ios = _notifications.resolvePlatformSpecificImplementation<
-          IOSFlutterLocalNotificationsPlugin>();
+      final ios = _notifications
+          .resolvePlatformSpecificImplementation<
+            IOSFlutterLocalNotificationsPlugin
+          >();
       if (ios != null) {
-        granted = await ios.requestPermissions(
+        granted =
+            await ios.requestPermissions(
               alert: true,
               badge: true,
               sound: true,
@@ -93,13 +152,17 @@ class NotificationService {
   }
 
   Future<bool?> notificationsEnabled() async {
-    final android = _notifications.resolvePlatformSpecificImplementation<
-        AndroidFlutterLocalNotificationsPlugin>();
+    final android = _notifications
+        .resolvePlatformSpecificImplementation<
+          AndroidFlutterLocalNotificationsPlugin
+        >();
     if (android != null) {
       return android.areNotificationsEnabled();
     }
-    final ios = _notifications.resolvePlatformSpecificImplementation<
-        IOSFlutterLocalNotificationsPlugin>();
+    final ios = _notifications
+        .resolvePlatformSpecificImplementation<
+          IOSFlutterLocalNotificationsPlugin
+        >();
     if (ios != null) {
       final options = await ios.checkPermissions();
       return options?.isEnabled;
@@ -144,10 +207,9 @@ class NotificationService {
     ];
 
     try {
-      final scheduled = await const MethodChannel('alnoor/device').invokeMethod<bool>(
-        'schedulePrayerAlerts',
-        {'alerts': payload},
-      );
+      final scheduled = await const MethodChannel(
+        'alnoor/device',
+      ).invokeMethod<bool>('schedulePrayerAlerts', {'alerts': payload});
       if (scheduled == true) return;
     } catch (_) {}
 
@@ -198,37 +260,90 @@ class NotificationService {
     await _notifications.cancelAll();
   }
 
+  Future<bool> scheduleZonedReminder({
+    required int id,
+    required String title,
+    required String body,
+    required DateTime when,
+    required String channelId,
+    required String channelName,
+    required String channelDescription,
+    String? payload,
+    DateTimeComponents? matchDateTimeComponents,
+  }) async {
+    await _ensureLocalTimezone();
+    return _zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledTime: tz.TZDateTime.from(when, tz.local),
+      details: NotificationDetails(
+        android: AndroidNotificationDetails(
+          channelId,
+          channelName,
+          channelDescription: channelDescription,
+          importance: Importance.defaultImportance,
+          priority: Priority.defaultPriority,
+          icon: '@drawable/ic_stat_alnoor',
+        ),
+        iOS: const DarwinNotificationDetails(),
+      ),
+      payload: payload,
+      matchDateTimeComponents: matchDateTimeComponents,
+    );
+  }
+
+  Future<void> cancelReminder(int id) => _notifications.cancel(id);
+
   Future<void> showTestNotification({AdhanSoundMode? soundMode}) async {
     await initialize();
     final preferences = await _preferencesStore.load();
     final language = await _languageCode();
     final mode = soundMode ?? preferences.soundMode;
-    final title =
-        language == 'en' ? 'Al Noor notification test' : 'تجربة تنبيه النور';
+    final title = language == 'en'
+        ? 'Al Noor notification test'
+        : 'تجربة تنبيه النور';
     final body = language == 'en'
         ? 'This is a preview of your selected prayer alert.'
         : 'هذه معاينة لتنبيه الصلاة حسب إعدادك.';
     final stop = language == 'en' ? 'Stop' : 'إيقاف';
-    final posted = await const MethodChannel('alnoor/device').invokeMethod<bool>(
-      'previewPrayerAlert',
-      {
-        'id': 9001,
-        'title': title,
-        'body': body,
-        'mode': mode.name,
-        'sound': 'adhan',
-        'stop': stop,
-      },
-    );
+    final posted = await const MethodChannel('alnoor/device')
+        .invokeMethod<bool>('previewPrayerAlert', {
+          'id': 9001,
+          'title': title,
+          'body': body,
+          'mode': mode.name,
+          'sound': 'adhan',
+          'stop': stop,
+        });
     if (posted != true) {
       throw Exception('notification');
     }
   }
 
-  static const _worshipReminderBaseId = 4100;
+  static const _legacyWorshipCollisionMigrationKey =
+      'worship_reminder_collision_migration_v1';
 
-  int _worshipReminderId(String activityId) {
-    return _worshipReminderBaseId + (activityId.hashCode & 0x3ff);
+  int _worshipReminderId(String activityId) =>
+      worshipReminderNotificationId(activityId);
+
+  Future<void> _migrateLegacyWorshipReminderIds() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getBool(_legacyWorshipCollisionMigrationKey) == true) return;
+    Object? firstError;
+    for (var id = 4700; id <= 4715; id++) {
+      try {
+        await _notifications.cancel(id);
+      } catch (error) {
+        firstError ??= error;
+      }
+    }
+    if (firstError != null) {
+      throw StateError(
+        'Unable to migrate legacy worship reminder IDs: $firstError',
+      );
+    }
+    await prefs.setBool(_legacyWorshipCollisionMigrationKey, true);
   }
 
   Future<void> cancelWorshipTrackerReminder(String activityId) async {
@@ -342,6 +457,126 @@ class NotificationService {
     } catch (_) {}
   }
 
+  static const int _recoveryDailyCheckInId = 4199;
+
+  Future<void> cancelRecoveryDailyCheckIn() async {
+    try {
+      await _notifications.cancel(_recoveryDailyCheckInId);
+    } catch (_) {}
+  }
+
+  Future<void> cancelRecoveryMotivationSlots() async {
+    for (
+      var id = RecoveryReminderPlanner.motivationIdBase;
+      id <= RecoveryReminderPlanner.motivationIdMax;
+      id++
+    ) {
+      try {
+        await _notifications.cancel(id);
+      } catch (_) {}
+    }
+  }
+
+  Future<void> cancelAllRecoveryReminders() async {
+    await cancelRecoveryDailyCheckIn();
+    await cancelRecoveryMotivationSlots();
+  }
+
+  /// Privacy-safe daily nudge — no journey or habit identifiers in copy.
+  Future<void> scheduleRecoveryDailyCheckIn({
+    required int hour,
+    required int minute,
+  }) async {
+    await _ensureLocalTimezone();
+    final now = DateTime.now();
+    var when = DateTime(now.year, now.month, now.day, hour, minute);
+    if (!when.isAfter(now)) {
+      when = when.add(const Duration(days: 1));
+    }
+    final language = await _languageCode();
+    final copy = NotificationCopy.recoveryCheckIn(language);
+
+    const androidDetails = AndroidNotificationDetails(
+      'recovery_support',
+      'Recovery support',
+      channelDescription:
+          'Optional discreet reminders for your recovery journey',
+      importance: Importance.defaultImportance,
+      priority: Priority.defaultPriority,
+    );
+
+    await cancelRecoveryDailyCheckIn();
+    try {
+      await _zonedSchedule(
+        id: _recoveryDailyCheckInId,
+        title: copy.title,
+        body: copy.body,
+        scheduledTime: tz.TZDateTime.from(when, tz.local),
+        details: const NotificationDetails(
+          android: androidDetails,
+          iOS: DarwinNotificationDetails(),
+        ),
+        payload: 'recovery_check_in',
+        matchDateTimeComponents: DateTimeComponents.time,
+      );
+    } catch (_) {}
+  }
+
+  /// One-shot motivation slots in ID band 4200–4299.
+  Future<void> scheduleRecoveryMotivationSlots({
+    required int intervalHours,
+    required int startHour,
+    required int startMinute,
+    required int endHour,
+    required int endMinute,
+    required int quietStartHour,
+    required int quietEndHour,
+    DateTime? now,
+  }) async {
+    await _ensureLocalTimezone();
+    await cancelRecoveryMotivationSlots();
+    final language = await _languageCode();
+    final titles = NotificationCopy.recoveryMotivationTitles(language);
+    final bodies = NotificationCopy.recoveryMotivationBodies(language);
+    final slots = RecoveryReminderPlanner.planMotivationSlots(
+      now: now ?? DateTime.now(),
+      intervalHours: intervalHours,
+      startHour: startHour,
+      startMinute: startMinute,
+      endHour: endHour,
+      endMinute: endMinute,
+      quietStartHour: quietStartHour,
+      quietEndHour: quietEndHour,
+    );
+
+    const androidDetails = AndroidNotificationDetails(
+      'recovery_support',
+      'Recovery support',
+      channelDescription:
+          'Optional discreet reminders for your recovery journey',
+      importance: Importance.defaultImportance,
+      priority: Priority.defaultPriority,
+    );
+
+    for (var i = 0; i < slots.length; i++) {
+      final title = titles[i % titles.length];
+      final body = bodies[i % bodies.length];
+      try {
+        await _zonedSchedule(
+          id: RecoveryReminderPlanner.motivationNotificationId(i),
+          title: title,
+          body: body,
+          scheduledTime: tz.TZDateTime.from(slots[i], tz.local),
+          details: const NotificationDetails(
+            android: androidDetails,
+            iOS: DarwinNotificationDetails(),
+          ),
+          payload: 'recovery_motivation',
+        );
+      } catch (_) {}
+    }
+  }
+
   Future<void> scheduleEndOfDayReminder({int hour = 22, int minute = 0}) async {
     await _ensureLocalTimezone();
     final now = DateTime.now();
@@ -441,7 +676,7 @@ class NotificationService {
     }
   }
 
-  Future<void> _zonedSchedule({
+  Future<bool> _zonedSchedule({
     required int id,
     required String title,
     required String body,
@@ -463,6 +698,7 @@ class NotificationService {
         payload: payload,
         matchDateTimeComponents: matchDateTimeComponents,
       );
+      return true;
     } catch (_) {
       await _notifications.zonedSchedule(
         id,
@@ -476,6 +712,7 @@ class NotificationService {
         payload: payload,
         matchDateTimeComponents: matchDateTimeComponents,
       );
+      return false;
     }
   }
 
@@ -609,32 +846,26 @@ class NotificationCopy {
   }
 
   static String hijriBody(String language) => pick(
-        language,
-        en: 'Reminder for an upcoming Islamic occasion.',
-        ar: 'تذكير بمناسبة إسلامية قادمة.',
-      );
+    language,
+    en: 'Reminder for an upcoming Islamic occasion.',
+    ar: 'تذكير بمناسبة إسلامية قادمة.',
+  );
 
   static String worshipBody(String language) => pick(
-        language,
-        en:
-            'A gentle reminder for your personal checklist. Mark it only when you are ready.',
-        ar:
-            'تذكير لطيف بقائمتك الشخصية. سجّلها فقط عندما تكون مستعدًا.',
-      );
+    language,
+    en: 'A gentle reminder for your personal checklist. Mark it only when you are ready.',
+    ar: 'تذكير لطيف بقائمتك الشخصية. سجّلها فقط عندما تكون مستعدًا.',
+  );
 
   static String journeyBody(String language) => pick(
-        language,
-        en: 'A gentle reminder for your spiritual journey.',
-        ar: 'تذكير لطيف برحلتك الروحية.',
-      );
+    language,
+    en: 'A gentle reminder for your spiritual journey.',
+    ar: 'تذكير لطيف برحلتك الروحية.',
+  );
 
   static ({String title, String body}) endOfDay(String language) {
     return (
-      title: pick(
-        language,
-        en: 'End of day reminder',
-        ar: 'تذكير نهاية اليوم',
-      ),
+      title: pick(language, en: 'End of day reminder', ar: 'تذكير نهاية اليوم'),
       body: pick(
         language,
         en: 'Did you complete your commitment today? Record your progress now.',
@@ -656,9 +887,67 @@ class NotificationCopy {
     );
   }
 
-  static String achievementBody(String language, int xpReward) => pick(
-        language,
-        en: '+$xpReward XP',
-        ar: '+$xpReward نقطة',
-      );
+  static String achievementBody(String language, int xpReward) =>
+      pick(language, en: '+$xpReward XP', ar: '+$xpReward نقطة');
+
+  static ({String title, String body}) recoveryCheckIn(String language) => (
+    title: pick(language, en: 'Al Noor', ar: 'النور'),
+    body: pick(
+      language,
+      en: 'Open your journey and log today when you are ready.',
+      ar: 'افتح رحلتك وسجّل إحصائيات يومك',
+    ),
+  );
+
+  static List<String> recoveryMotivationTitles(String language) =>
+      language == 'en'
+      ? const [
+          'Al Noor',
+          'A gentle reminder',
+          'Al Noor',
+          'Stay present',
+          'Al Noor',
+          'You matter',
+        ]
+      : const [
+          'النور',
+          'تذكير لطيف',
+          'النور',
+          'ابقَ حاضرًا',
+          'النور',
+          'أنت تستحق العناية',
+        ];
+
+  static List<String> recoveryMotivationBodies(String language) {
+    if (language == 'en') {
+      return const [
+        'A quiet moment for yourself. Open the app when it feels right.',
+        'Strength grows step by step. Keep going at your own pace.',
+        'Today is a new chance. You do not have to be perfect.',
+        'Pause, breathe, and remember why you started.',
+        'Small choices add up. You are not alone in this.',
+        'Be kind to yourself. Progress is not always visible.',
+        'When it feels hard, reach for something good instead.',
+        'Your effort matters, even on difficult days.',
+        'Hope is allowed. Take the next gentle step.',
+        'Consistency is built slowly — one day at a time.',
+        'You have come farther than you think.',
+        'Mercy and patience are part of the path.',
+      ];
+    }
+    return const [
+      'لحظة هادئة لنفسك. افتح التطبيق عندما تشعر بالراحة.',
+      'القوة تُبنى خطوة بخطوة. تابع على وتيرتك.',
+      'يوم جديد وفرصة جديدة. لا يلزم أن تكون مثاليًا.',
+      'توقف، تنفس، وتذكر لماذا بدأت.',
+      'الخيارات الصغيرة تتراكم. لست وحدك.',
+      'كن لطيفًا مع نفسك. التقدم ليس دائمًا ظاهرًا.',
+      'عندما يصعب الأمر، اختر شيئًا خيرًا بدلًا منه.',
+      'جهدك له قيمة حتى في الأيام الصعبة.',
+      'الأمل مسموح. خذ الخطوة التالية بلطف.',
+      'الثبات يُبنى ببطء — يومًا بعد يوم.',
+      'قطعت مسافة أبعد مما تظن.',
+      'الرحمة والصبر جزء من الطريق.',
+    ];
+  }
 }

@@ -22,7 +22,8 @@ void main() {
     expect(nasheed.kind, IslamicAudioKind.nasheed);
     expect(surah.id, isNot(equals(nasheed.id)));
     expect(surah.streamUrl, isNotEmpty);
-    expect(nasheed.streamUrl, contains('archive.org'));
+    expect(nasheed.streamUrl, startsWith('assets/Anashed/'));
+    expect(nasheed.streamUrl.toLowerCase().endsWith('.mp3'), isTrue);
   });
 
   test('surah queue continues from selected surah', () {

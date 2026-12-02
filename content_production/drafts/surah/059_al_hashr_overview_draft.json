@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_al_hashr_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 59,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "ayah_count": 24,
+      "revelation_type": "medinan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سُمّيت سورة الحشر في التفسير المعروف بهذا الاسم.",
+        "egyptian_ar": "سورة الحشر اسمها معروف، ومش هنختلق سبب تسمية من غير مصدر ثابت."
+      },
+      "main_theme": {
+        "classical_ar": "تأديب الخونة، فضل الهجرة، وأسماء الله.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nأمانة المجتمع وفضل من نصر الدين.\n\nيعني نقرأ سورة الحشر لنفهم رسالتها ونطبّق درسها، مش عشان ننسخ تفسير آية بآية."
+      },
+      "objectives": {
+        "classical_ar": "فهم المحور التربوي للسورة قبل التفصيل.",
+        "egyptian_ar": "نمشي في الحشر محور محور ونفهم دروسها عمليًا."
+      },
+      "historical_context": {
+        "classical_ar": "لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع المعتمدة.",
+        "egyptian_ar": "مش هنضيف سبب نزول تفصيلي من غير مصدر ثابت."
+      },
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

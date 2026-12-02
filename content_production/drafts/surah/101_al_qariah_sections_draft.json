@@ -1,0 +1,101 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_al_qariah_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 2,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "101:sec:01",
+      "surah_id": 101,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "ما القارعة؟",
+      "title_en": "What is the Striking Calamity?",
+      "body": {
+        "classical_ar": "يسأل عن القارعة ويقرر أنه أمر هائل، وأن الناس يومئذ كالفراش المبثوث والجبال كالعهن المصبوغ.",
+        "egyptian_ar": "السورة بتسأل: إيه يا ترى القارعة؟\n\nوالجواب إنه يوم هائل.\n\nالناس هيبقوا زي الفراش المتناثر، والجبال هتبقى زي الصوف الملوّن المنفوش.\n\nيعني المشهد مشع للقلوب عشان نوقظ إيماننا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "101:sec:02",
+      "surah_id": 101,
+      "order": 2,
+      "ayah_from": 6,
+      "ayah_to": 11,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "ثقل الميزان وخفته",
+      "title_en": "Heavy scales and light scales",
+      "body": {
+        "classical_ar": "فأما من ثقلت موازينه فهو في عيشة راضية، وأما من خفت موازينه فأمه هاوية.",
+        "egyptian_ar": "مين يثقل ميزانه يدخل نعيم مستقر.\n\nومين يخف ميزانه النار هي مصيره.\n\nالدرس واضح: اعمل للميزان من دلوقتي، مش يوم ما يبقى متأخر."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

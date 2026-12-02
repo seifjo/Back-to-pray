@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_an_nahl_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 16,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "ayah_count": 128,
+      "revelation_type": "meccan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سُمّيت بالنحل لذكر خلقه وامتنان الله به على الناس.",
+        "egyptian_ar": "سورة النحل اسمها من النحل، وربنا بيذكر فيها إزاي النحلة نعمة وحكمة."
+      },
+      "main_theme": {
+        "classical_ar": "آيات الله في الخلق، تحريم الظلم، الحث على العدل والصبر والشكر.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nآيات الله في السماوات والأرض والحيوان، وبعدين أحكام ووصايا بالعدل.\n\nفيها تحذير من الظلم، ودعوة للشكر والصبر.\n\nيعني الكون كله يعلّمنا التوحيد."
+      },
+      "objectives": {
+        "classical_ar": "ملاحظة نعم الله في الخلق كمدخل للعبادة.",
+        "egyptian_ar": "نفتح عينينا على نعم ربنا في الطبيعة قبل ما ندخل الأحكام."
+      },
+      "historical_context": {
+        "classical_ar": "لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع المعتمدة.",
+        "egyptian_ar": "مش هنضيف سبب نزول تفصيلي من غير مصدر ثابت."
+      },
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

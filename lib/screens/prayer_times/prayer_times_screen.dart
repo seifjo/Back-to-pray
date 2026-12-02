@@ -6,6 +6,7 @@ import '../../providers/prayer_provider.dart';
 import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/prayer_times.dart';
+import '../../widgets/more/more_menu_button.dart';
 import '../settings/settings_screen.dart';
 
 /// Prayer Times Screen
@@ -42,6 +43,7 @@ class _PrayerTimesScreenState extends State<PrayerTimesScreen> {
     final use24Hour = context.watch<AppSettingsProvider>().use24HourClock;
     return Scaffold(
       appBar: AppBar(
+        leading: const MoreMenuButton(),
         title: Text(context.tr('prayerTimes'), style: const TextStyle(fontWeight: FontWeight.bold)),
         actions: [
           IconButton(

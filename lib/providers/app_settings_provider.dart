@@ -131,10 +131,11 @@ class AppSettingsProvider extends ChangeNotifier {
   }
 
   Future<void> setShowTranslation(bool value) async {
+    if (_showTranslation == value) return;
     _showTranslation = value;
+    notifyListeners();
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(_showTranslationKey, value);
-    notifyListeners();
   }
 
   Future<void> setUse24HourClock(bool value) async {

@@ -1,6 +1,7 @@
 import 'package:back_to_prayer/core/services/hadith_preferences_store.dart';
 import 'package:back_to_prayer/core/services/saved_library_repository.dart';
 import 'package:back_to_prayer/data/more_features_catalog.dart';
+import 'package:back_to_prayer/features/hifz/screens/hifz_feature_screen.dart';
 import 'package:back_to_prayer/l10n/app_localizations.dart';
 import 'package:back_to_prayer/models/saved_library.dart';
 import 'package:back_to_prayer/providers/saved_library_provider.dart';
@@ -19,6 +20,11 @@ import 'package:back_to_prayer/screens/quran_race/quran_race_screen.dart';
 import 'package:back_to_prayer/screens/quiz/islamic_quiz_home_screen.dart';
 import 'package:back_to_prayer/screens/nasheed/nasheed_library_screen.dart';
 import 'package:back_to_prayer/screens/saved/saved_library_screen.dart';
+import 'package:back_to_prayer/screens/knowledge/knowledge_search_screen.dart';
+import 'package:back_to_prayer/screens/prophets/prophets_library_screen.dart';
+import 'package:back_to_prayer/screens/seerah/seerah_library_screen.dart';
+import 'package:back_to_prayer/screens/surah_explanations/surah_explanation_detail_screen.dart';
+import 'package:back_to_prayer/screens/surah_explanations/surah_explanations_library_screen.dart';
 import 'package:back_to_prayer/screens/tasbeeh/tasbeeh_screen.dart';
 import 'package:back_to_prayer/screens/worship/worship_tracker_screen.dart';
 import 'package:flutter/material.dart';
@@ -63,16 +69,32 @@ void main() {
           MoreFeatureRoute.tasbeeh => const TasbeehScreen(),
           MoreFeatureRoute.duaLibrary => const DuaLibraryScreen(),
           MoreFeatureRoute.namesOfAllah => const AsmaLibraryScreen(),
+          MoreFeatureRoute.surahExplanations =>
+              const SurahExplanationsLibraryScreen(),
+          MoreFeatureRoute.prophets => const ProphetsLibraryScreen(),
+          MoreFeatureRoute.seerah => const SeerahLibraryScreen(),
+          MoreFeatureRoute.knowledgeSearch => const KnowledgeSearchScreen(),
           MoreFeatureRoute.hijriCalendar => const HijriCalendarScreen(),
           MoreFeatureRoute.quiz => const IslamicQuizHomeScreen(),
           MoreFeatureRoute.savedLibrary => const SavedLibraryScreen(),
           MoreFeatureRoute.nasheedLibrary => const NasheedLibraryScreen(),
+          MoreFeatureRoute.quranHifz => const HifzFeatureScreen(),
         };
 
     expect(pageFor(MoreFeatureRoute.hadith), isA<HadithLibraryScreen>());
     expect(pageFor(MoreFeatureRoute.tasbeeh), isA<TasbeehScreen>());
     expect(pageFor(MoreFeatureRoute.duaLibrary), isA<DuaLibraryScreen>());
     expect(pageFor(MoreFeatureRoute.namesOfAllah), isA<AsmaLibraryScreen>());
+    expect(
+      pageFor(MoreFeatureRoute.surahExplanations),
+      isA<SurahExplanationsLibraryScreen>(),
+    );
+    expect(pageFor(MoreFeatureRoute.prophets), isA<ProphetsLibraryScreen>());
+    expect(pageFor(MoreFeatureRoute.seerah), isA<SeerahLibraryScreen>());
+    expect(
+      pageFor(MoreFeatureRoute.knowledgeSearch),
+      isA<KnowledgeSearchScreen>(),
+    );
     expect(pageFor(MoreFeatureRoute.worshipTracker), isA<WorshipTrackerScreen>());
     expect(pageFor(MoreFeatureRoute.journeys), isA<JourneysScreen>());
     expect(pageFor(MoreFeatureRoute.race), isA<QuranRaceScreen>());
@@ -83,6 +105,13 @@ void main() {
     expect(pageFor(MoreFeatureRoute.nasheedLibrary), isA<NasheedLibraryScreen>());
     expect(pageFor(MoreFeatureRoute.qibla), isA<QiblaScreen>());
     expect(pageFor(MoreFeatureRoute.adhkar), isA<AdhkarScreen>());
+  });
+
+  test('More and Quran surah explanation entry share the same detail type', () {
+    const fromMore = SurahExplanationDetailScreen(surahId: 1);
+    const fromQuran = SurahExplanationDetailScreen(surahId: 1);
+    expect(fromMore.surahId, fromQuran.surahId);
+    expect(fromMore.runtimeType, fromQuran.runtimeType);
   });
 
   test('home shell keeps Quran and More Features tabs', () {
@@ -144,6 +173,13 @@ void main() {
       'featureQuiz',
       'featureSavedLibrary',
       'featureNasheedLibrary',
+      'featureProphets',
+      'prophetsTitle',
+      'featureSeerah',
+      'seerahTitle',
+      'featureKnowledgeSearch',
+      'knowledgeSearchTitle',
+      'continueReadingTitle',
       'featureQibla',
       'quizTitle',
       'hijriTitle',

@@ -4,13 +4,27 @@ import 'dart:convert';
 import '../models/active_journey.dart';
 import '../models/journey.dart';
 import '../data/journey_content.dart';
+import '../core/services/recovery_reminder_notifications.dart';
 import './gamification_provider.dart';
 
 /// Journey Provider
 /// Manages active journey tracking and progress
 class JourneyProvider extends ChangeNotifier {
+  JourneyProvider({
+    RecoveryReminderNotifications? notifications,
+    DateTime Function()? clock,
+  })  : _notifications =
+            notifications ?? NotificationRecoveryReminders(),
+        _clock = clock ?? DateTime.now {
+    _loadActiveJourney();
+  }
+
+  final RecoveryReminderNotifications _notifications;
+  final DateTime Function() _clock;
+
   ActiveJourney? _activeJourney;
   GamificationProvider? _gamificationProvider;
+  bool _permissionPrompted = false;
 
   ActiveJourney? get activeJourney => _activeJourney;
   bool get hasActiveJourney => _activeJourney != null;
@@ -19,10 +33,6 @@ class JourneyProvider extends ChangeNotifier {
   /// Inject gamification provider for coordination
   void setGamificationProvider(GamificationProvider provider) {
     _gamificationProvider = provider;
-  }
-
-  JourneyProvider() {
-    _loadActiveJourney();
   }
 
   /// Load active journey from storage
@@ -34,6 +44,7 @@ class JourneyProvider extends ChangeNotifier {
       if (journeyJson != null) {
         final json = jsonDecode(journeyJson) as Map<String, dynamic>;
         _activeJourney = ActiveJourney.fromJson(json);
+        await _syncRecoveryReminders();
         notifyListeners();
       }
     } catch (e) {
@@ -57,21 +68,25 @@ class JourneyProvider extends ChangeNotifier {
     }
   }
 
+  Future<void> _persistAndSync() async {
+    await _saveActiveJourney();
+    await _syncRecoveryReminders();
+    notifyListeners();
+  }
+
   /// Start a new journey
   Future<void> startJourney(String journeyId) async {
     _activeJourney = ActiveJourney(
       journeyId: journeyId,
-      startDate: DateTime.now(),
+      startDate: _clock(),
       currentStreak: 0,
       totalDays: 0,
       status: JourneyStatus.active,
     );
 
-    // Also update gamification provider
     await _gamificationProvider?.startJourney(journeyId);
 
-    await _saveActiveJourney();
-    notifyListeners();
+    await _persistAndSync();
   }
 
   /// Log daily commitment (clean day)
@@ -80,26 +95,22 @@ class JourneyProvider extends ChangeNotifier {
       throw StateError('No active journey');
     }
 
-    // Check if already logged today
     if (_activeJourney!.isTodayLogged()) {
       return {'alreadyLogged': true};
     }
 
-    // Create check-in record
     final checkIn = JourneyCheckIn(
-      date: DateTime.now(),
+      date: _clock(),
       wasSuccessful: true,
     );
 
-    // Update journey
     _activeJourney = _activeJourney!.copyWith(
       currentStreak: _activeJourney!.currentStreak + 1,
       totalDays: _activeJourney!.totalDays + 1,
-      lastCheckIn: DateTime.now(),
+      lastCheckIn: _clock(),
       checkIns: [..._activeJourney!.checkIns, checkIn],
     );
 
-    // Coordinate with gamification provider
     final result = await _gamificationProvider?.completeCleanDay() ?? {};
 
     await _saveActiveJourney();
@@ -119,21 +130,18 @@ class JourneyProvider extends ChangeNotifier {
       throw StateError('No active journey');
     }
 
-    // Create check-in record
     final checkIn = JourneyCheckIn(
-      date: DateTime.now(),
+      date: _clock(),
       wasSuccessful: false,
       note: note,
     );
 
-    // Reset streak but keep total days
     _activeJourney = _activeJourney!.copyWith(
       currentStreak: 0,
-      lastCheckIn: DateTime.now(),
+      lastCheckIn: _clock(),
       checkIns: [..._activeJourney!.checkIns, checkIn],
     );
 
-    // Coordinate with gamification provider
     await _gamificationProvider?.handleRelapse();
 
     await _saveActiveJourney();
@@ -163,7 +171,6 @@ class JourneyProvider extends ChangeNotifier {
       }
     }
 
-    // If completed all stages, return last one
     return journey.stages.isNotEmpty ? journey.stages.last : null;
   }
 
@@ -189,7 +196,8 @@ class JourneyProvider extends ChangeNotifier {
     if (journey == null || _activeJourney == null) return 0.0;
 
     final totalDays = journey.recommendedDays;
-    final progress = (_activeJourney!.totalDays / totalDays * 100).clamp(0.0, 100.0);
+    final progress =
+        (_activeJourney!.totalDays / totalDays * 100).clamp(0.0, 100.0);
     return progress;
   }
 
@@ -215,8 +223,7 @@ class JourneyProvider extends ChangeNotifier {
       status: JourneyStatus.paused,
     );
 
-    await _saveActiveJourney();
-    notifyListeners();
+    await _persistAndSync();
   }
 
   /// Resume journey
@@ -227,8 +234,7 @@ class JourneyProvider extends ChangeNotifier {
       status: JourneyStatus.active,
     );
 
-    await _saveActiveJourney();
-    notifyListeners();
+    await _persistAndSync();
   }
 
   /// Complete journey
@@ -239,39 +245,144 @@ class JourneyProvider extends ChangeNotifier {
       status: JourneyStatus.completed,
     );
 
-    await _saveActiveJourney();
-    notifyListeners();
+    await _persistAndSync();
   }
 
-  /// Start the same journey again from day one.
+  /// Start the same journey again from day one (keeps reminder preferences).
   Future<void> restartJourney() async {
     if (_activeJourney == null) return;
+    final prefs = _activeJourney!;
     _activeJourney = ActiveJourney(
-      journeyId: _activeJourney!.journeyId,
-      startDate: DateTime.now(),
+      journeyId: prefs.journeyId,
+      startDate: _clock(),
       status: JourneyStatus.active,
+      motivationRemindersEnabled: prefs.motivationRemindersEnabled,
+      motivationIntervalHours: prefs.motivationIntervalHours,
+      motivationStartHour: prefs.motivationStartHour,
+      motivationStartMinute: prefs.motivationStartMinute,
+      motivationEndHour: prefs.motivationEndHour,
+      motivationEndMinute: prefs.motivationEndMinute,
+      dailyCheckInEnabled: prefs.dailyCheckInEnabled,
+      dailyCheckInHour: prefs.dailyCheckInHour,
+      dailyCheckInMinute: prefs.dailyCheckInMinute,
+      quietHoursStartHour: prefs.quietHoursStartHour,
+      quietHoursEndHour: prefs.quietHoursEndHour,
     );
-    await _saveActiveJourney();
-    notifyListeners();
+    await _persistAndSync();
   }
 
   /// Reset journey (for testing or user request)
   Future<void> resetJourney() async {
     _activeJourney = null;
+    await _notifications.cancelAllRecoveryReminders();
     await _saveActiveJourney();
     notifyListeners();
   }
 
-  /// Get success rate
+  int get bestStreak => _activeJourney?.bestStreak ?? 0;
+
+  int get successfulDays => _activeJourney?.successfulDays ?? 0;
+
+  int get difficultDays => _activeJourney?.difficultDays ?? 0;
+
+  /// Days without a check-in are neither success nor failure.
+  int get unrecordedDays => _activeJourney?.unrecordedDays(_clock()) ?? 0;
+
+  /// Success among recorded days only — missing check-ins are excluded.
   double getSuccessRate() {
-    if (_activeJourney == null || _activeJourney!.checkIns.isEmpty) {
-      return 0.0;
+    final journey = _activeJourney;
+    if (journey == null) return 0.0;
+    final recorded = journey.successfulDays + journey.difficultDays;
+    if (recorded == 0) return 0.0;
+    return (journey.successfulDays / recorded * 100);
+  }
+
+  /// Update recovery reminder preferences and re-sync schedules.
+  Future<bool> updateReminderSettings({
+    bool? motivationRemindersEnabled,
+    int? motivationIntervalHours,
+    int? motivationStartHour,
+    int? motivationStartMinute,
+    int? motivationEndHour,
+    int? motivationEndMinute,
+    bool? dailyCheckInEnabled,
+    int? dailyCheckInHour,
+    int? dailyCheckInMinute,
+    int? quietHoursStartHour,
+    int? quietHoursEndHour,
+  }) async {
+    if (_activeJourney == null) return false;
+    var interval = motivationIntervalHours ?? _activeJourney!.motivationIntervalHours;
+    if (interval != 2 && interval != 3) interval = 3;
+
+    _activeJourney = _activeJourney!.copyWith(
+      motivationRemindersEnabled: motivationRemindersEnabled,
+      motivationIntervalHours: interval,
+      motivationStartHour: motivationStartHour,
+      motivationStartMinute: motivationStartMinute,
+      motivationEndHour: motivationEndHour,
+      motivationEndMinute: motivationEndMinute,
+      dailyCheckInEnabled: dailyCheckInEnabled,
+      dailyCheckInHour: dailyCheckInHour,
+      dailyCheckInMinute: dailyCheckInMinute,
+      quietHoursStartHour: quietHoursStartHour,
+      quietHoursEndHour: quietHoursEndHour,
+    );
+    await _persistAndSync();
+    final updated = _activeJourney!;
+    final wants = updated.dailyCheckInEnabled || updated.motivationRemindersEnabled;
+    if (!wants) return true;
+    final enabled = await _notifications.notificationsEnabled();
+    return enabled != false;
+  }
+
+  /// Re-schedule recovery reminders using the current app language.
+  Future<void> resyncReminders() => _syncRecoveryReminders();
+
+  Future<void> _syncRecoveryReminders() async {
+    final journey = _activeJourney;
+    if (journey == null || journey.status != JourneyStatus.active) {
+      await _notifications.cancelAllRecoveryReminders();
+      return;
     }
 
-    final successful = _activeJourney!.checkIns
-        .where((c) => c.wasSuccessful)
-        .length;
-    
-    return (successful / _activeJourney!.checkIns.length * 100);
+    final wantsAny =
+        journey.dailyCheckInEnabled || journey.motivationRemindersEnabled;
+    if (wantsAny && !_permissionPrompted) {
+      final granted = await _notifications.requestPermissions();
+      _permissionPrompted = true;
+      if (!granted) {
+        await _notifications.cancelAllRecoveryReminders();
+        return;
+      }
+    }
+
+    try {
+      if (journey.dailyCheckInEnabled) {
+        await _notifications.scheduleRecoveryDailyCheckIn(
+          hour: journey.dailyCheckInHour,
+          minute: journey.dailyCheckInMinute,
+        );
+      } else {
+        await _notifications.cancelRecoveryDailyCheckIn();
+      }
+
+      if (journey.motivationRemindersEnabled) {
+        await _notifications.scheduleRecoveryMotivationSlots(
+          intervalHours: journey.motivationIntervalHours,
+          startHour: journey.motivationStartHour,
+          startMinute: journey.motivationStartMinute,
+          endHour: journey.motivationEndHour,
+          endMinute: journey.motivationEndMinute,
+          quietStartHour: journey.quietHoursStartHour,
+          quietEndHour: journey.quietHoursEndHour,
+          now: _clock(),
+        );
+      } else {
+        await _notifications.cancelRecoveryMotivationSlots();
+      }
+    } catch (e) {
+      debugPrint('Recovery reminder sync failed: $e');
+    }
   }
 }

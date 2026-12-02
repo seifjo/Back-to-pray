@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "chapters_deepened": 9,
+  "chapter_ids": [
+    "lineage:ch:03",
+    "pre_prophethood:ch:01",
+    "isra_miraj:ch:01",
+    "isra_miraj:ch:02",
+    "isra_miraj:ch:03",
+    "hijrah:ch:01",
+    "madinah_community:ch:02",
+    "treaties_openings:ch:01",
+    "farewell:ch:03"
+  ],
+  "length_samples": [
+    {
+      "chapter_id": "lineage:ch:03",
+      "egyptian_before": 508,
+      "egyptian_after": 666,
+      "classical_after": 589
+    },
+    {
+      "chapter_id": "pre_prophethood:ch:01",
+      "egyptian_before": 432,
+      "egyptian_after": 590,
+      "classical_after": 564
+    },
+    {
+      "chapter_id": "isra_miraj:ch:01",
+      "egyptian_before": 414,
+      "egyptian_after": 673,
+      "classical_after": 622
+    },
+    {
+      "chapter_id": "isra_miraj:ch:02",
+      "egyptian_before": 444,
+      "egyptian_after": 703,
+      "classical_after": 612
+    },
+    {
+      "chapter_id": "isra_miraj:ch:03",
+      "egyptian_before": 472,
+      "egyptian_after": 731,
+      "classical_after": 646
+    },
+    {
+      "chapter_id": "hijrah:ch:01",
+      "egyptian_before": 436,
+      "egyptian_after": 594,
+      "classical_after": 578
+    },
+    {
+      "chapter_id": "madinah_community:ch:02",
+      "egyptian_before": 412,
+      "egyptian_after": 570,
+      "classical_after": 530
+    },
+    {
+      "chapter_id": "treaties_openings:ch:01",
+      "egyptian_before": 423,
+      "egyptian_after": 581,
+      "classical_after": 534
+    }
+  ],
+  "before": {
+    "thin_seerah_egyptian_under_140": 0,
+    "seerah_needing_deepen": 0
+  },
+  "after": {
+    "thin_seerah_egyptian_under_140": 0,
+    "seerah_needing_deepen": 0
+  }
+}

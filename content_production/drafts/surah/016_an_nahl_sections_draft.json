@@ -1,0 +1,233 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_an_nahl_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 5,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "16:sec:01",
+      "surah_id": 16,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 26,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الحق وأمر بالعدل",
+      "title_en": "Truth and justice",
+      "body": {
+        "classical_ar": "إنزال القرآن بالحق، الأمر بالعدل والإحسان، وتذكير بالخلق من العدم.",
+        "egyptian_ar": "الآيات بتقول: جاءكم أمر الله فلا تستعجلوا.\n\nوأمر بالعدل والإحسان.\n\nربنا خلقكم من تراب.\n\nيعني الإيمان يبدأ بإننا نعرف منين جينا ونعرف مين خالقنا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "16:sec:02",
+      "surah_id": 16,
+      "order": 2,
+      "ayah_from": 27,
+      "ayah_to": 50,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "نعم الله والبحر",
+      "title_en": "Divine favors and the sea",
+      "body": {
+        "classical_ar": "الأنعام، السفن، أمن الليل والنهار، والنعمة في الأكل.",
+        "egyptian_ar": "ربنا سخّر لكم الليل والنهار والشمس والقمر.\n\nوسخّر البحر عشان السفن.\n\nوأنعم عليكم في الحيوان والمأكل.\n\nالشكر مش كلمة؛ شكر بالاستخدام الحلال والعدل."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "16:sec:03",
+      "surah_id": 16,
+      "order": 3,
+      "ayah_from": 51,
+      "ayah_to": 76,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "النحل والنعم",
+      "title_en": "The bee and blessings",
+      "body": {
+        "classical_ar": "خلق النحل وشرابه، ومثل المؤمن والجنة.",
+        "egyptian_ar": "في الآيات الشهيرة: ربنا علّم النحل فتصنع من بطونه شربًا مختلف الألوان.\n\nومثل المؤمن صاحب النور والحياة.\n\nيعني حتى أصغر مخلوق فيه درس: التعاون والطاعة لربنا."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "16:sec:04",
+      "surah_id": 16,
+      "order": 4,
+      "ayah_from": 77,
+      "ayah_to": 100,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الظلم والأحكام",
+      "title_en": "Wrongdoing and rulings",
+      "body": {
+        "classical_ar": "تحريم الظلم، قصة قوم صالح وتركهم للناقة.",
+        "egyptian_ar": "ربنا يحذر من الظلم ومن قتل النفس بغير حق.\n\nوبيتذكر قومًا شقوا الناقة فعُوقبوا.\n\nالعدوان على نعم الله أو على عباده فيه عواقب."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "16:sec:05",
+      "surah_id": 16,
+      "order": 5,
+      "ayah_from": 101,
+      "ayah_to": 128,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الدعوة والختام",
+      "title_en": "Invitation and closing",
+      "body": {
+        "classical_ar": "دعوة لاتباع الحق، الثواب والعقاب، والصبر على البلاء.",
+        "egyptian_ar": "السورة بتدعو لاتباع ما أنزل الله.\n\nوتبشر الصابرين بالأجر.\n\nالختام: ادعوا ربكم تضرعًا وخفية.\n\nيعني الدعاء والخشية هما واجهة القلب المؤمن."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

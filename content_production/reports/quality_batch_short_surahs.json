@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "rewritten_surahs": [
+    {
+      "surah_id": 112,
+      "slug": "al_ikhlas",
+      "sections": 2
+    },
+    {
+      "surah_id": 113,
+      "slug": "al_falaq",
+      "sections": 2
+    },
+    {
+      "surah_id": 114,
+      "slug": "an_nas",
+      "sections": 2
+    },
+    {
+      "surah_id": 108,
+      "slug": "al_kawthar",
+      "sections": 1
+    },
+    {
+      "surah_id": 103,
+      "slug": "al_asr",
+      "sections": 1
+    },
+    {
+      "surah_id": 106,
+      "slug": "quraysh",
+      "sections": 1
+    }
+  ],
+  "count": 6,
+  "status": "validation_required",
+  "scholarly_approval": "none"
+}

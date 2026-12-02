@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "pack_id": "surah_sections_ar_rahman_v04_quality",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "count": 3,
+    "created": "2026-11-18"
+  },
+  "items": [
+    {
+      "section_id": "55:sec:01",
+      "surah_id": 55,
+      "order": 1,
+      "ayah_from": 1,
+      "ayah_to": 30,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الرحمن والخلق",
+      "title_en": "Ar-Rahman and creation",
+      "body": {
+        "classical_ar": "تعليم القرآن، خلق الإنسان، الشمس والقمر، والنجم والشجر.",
+        "egyptian_ar": "الرحمن علّم القرآن وخلق الإنسان.\n\nوالشمس والقمر بحسبان.\n\nوالسماء رفعها والميزان.\n\nكل آية بتسأل: أي نعمة تكذبون؟\n\nيعني النعم كتير لدرجة إن الإنكار مش منطقي."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "55:sec:02",
+      "surah_id": 55,
+      "order": 2,
+      "ayah_from": 31,
+      "ayah_to": 45,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "سؤال الجن والإنس",
+      "title_en": "Jinn and humankind questioned",
+      "body": {
+        "classical_ar": "ما شاء منكم أن يغفر وما شاء أن يعذب.",
+        "egyptian_ar": "سيسأل من في السماوات والأرض.\n\nربنا يغفر ويعذب كما يشاء.\n\nالدرس: التوحيد يعني إن الحكم لله وحده."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    },
+    {
+      "section_id": "55:sec:03",
+      "surah_id": 55,
+      "order": 3,
+      "ayah_from": 46,
+      "ayah_to": 78,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "title_ar": "الجنتان والجن",
+      "title_en": "Two gardens and closing",
+      "body": {
+        "classical_ar": "وصف الجنتين، أهل الجنتين، والختام بالنعم.",
+        "egyptian_ar": "لمن خاف مقام ربه جنتان.\n\nفيهما عينان تجريان وثمار وفاكهة.\n\nوالجن والإنس يُحاسبون.\n\nالختام: تبارك اسم ربك.\n\nالشكر ينتهي بتسبيح الاسم العظيم."
+      },
+      "lessons_ar": [
+        "افهم المعنى قبل الحفظ الآلي",
+        "ارجع للمصادر عند أي تفصيل خلافي"
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.0-draft-quality",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ],
+      "editorial_notes": [
+        "Quality rewrite batch: Egyptian teaching voice; no invented asbab.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ]
+    }
+  ]
+}

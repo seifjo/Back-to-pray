@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "pack_id": "surah_overview_an_naba_v041_quality_fix",
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17"
+  },
+  "items": [
+    {
+      "surah_id": 78,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.1-draft-quality-fix",
+      "ayah_count": 40,
+      "revelation_type": "meccan",
+      "revelation_source": "Educational classification common in many curricula; record scholarly disagreement before Published if attested.",
+      "name_explanation": {
+        "classical_ar": "سُمّيت النبأ لسؤال الكفار عن النبأ العظيم يوم القيامة.",
+        "egyptian_ar": "سورة النبأ بتسأل عن خبر الآخرة العظيم، واسمها من كده."
+      },
+      "main_theme": {
+        "classical_ar": "النبأ العظيم يوم القيامة، أهوال الحساب، الفرق بين أهل الجنة وأهل الجحيم.",
+        "egyptian_ar": "السورة بتتكلم عن إيه؟\n\nخبر يوم القيامة اللي كافرين كانوا بيهزأوا بيه.\n\nبتوضح مشهد الجنة والنار وبتسأل: إمتى نفوق؟"
+      },
+      "objectives": {
+        "classical_ar": "إيقاظ القلب لعظمة يوم الجمع.",
+        "egyptian_ar": "نستعد للآخرة بالعمل مش بالجدال."
+      },
+      "historical_context": {
+        "classical_ar": "لا يُزاد سبب نزول تفصيلي هنا قبل تثبيت المراجع المعتمدة.",
+        "egyptian_ar": "مش هنضيف سبب نزول تفصيلي من غير مصدر ثابت."
+      },
+      "editorial_notes": [
+        "Quality fix: Egyptian teaching overviews; Mukhtasar-dump scrub (2026-11-18).",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Thematic educational layer; confirm edition before Published.",
+          "content_version": "0.4.1-draft-quality-fix",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "quran_uthmani_ref",
+          "name_ar": "المصحف العثماني (مرجع التطبيق)",
+          "name_en": "Bundled Uthmani Quran reference",
+          "license_note": "Reference IDs only.",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

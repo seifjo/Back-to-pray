@@ -1,0 +1,437 @@
+{
+  "_meta": {
+    "pack_id": "tafsir_ayah_fatihah_pilot",
+    "surah_id": 1,
+    "status": "validation_required",
+    "ai_assisted": true,
+    "scholarly_approval": "none",
+    "must_not_publish_without_human_review": true,
+    "created": "2026-11-17",
+    "classical_layer_basis": "Arabic Al-Mukhtasar (Tafsir Center) via spa5k mirror; treat as draft pending license confirmation + scholarly review",
+    "egyptian_layer_basis": "Original accessible Egyptian teaching paraphrase of the classical meanings; not a scholarly fatwa",
+    "quran_text": "Referenced from bundled Uthmani only; not duplicated as authority"
+  },
+  "items": [
+    {
+      "ayah_id": "1:1",
+      "surah_id": 1,
+      "ayah_number": 1,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "باسم الله أبدأ قراءة القرآن، مستعينًا به تعالى متبركًا بذكر اسمه. وقد تضمنت البسملة ثلاثة من أسماء الله الحسنى، وهي: الله؛ أي: المعبود بحق، وهو أخص أسماء الله تعالى، ولا يسمى به غيره سبحانه. الرحمن؛ أي: ذو الرحمة الواسعة. فهو الرحمن بذاته. الرحيم؛ أي: ذو الرحمة الواصلة. فهو يرحم برحمته من شاء من خلقه ومنهم المؤمنون من عباده.",
+        "egyptian_ar": "بنبدأ قراءة القرآن باسم الله، وبنطلب عونه، ونتبرّك بذكر اسمه.\n\nالبسملة فيها أسماء عظيمة: (الله) المعبود بحق، و(الرحمن) و(الرحيم) اللي بيبينوا سعة رحمة ربنا.\n\nالمقصود هنا إن أي بداية طيبة تبدأ بالاستعانة بربنا."
+      },
+      "vocabulary": [
+        {
+          "term": "الله",
+          "classical_ar": "المعبود بحق، أخص أسمائه سبحانه",
+          "egyptian_ar": "الاسم الخاص بالله، المعبود بحق"
+        },
+        {
+          "term": "الرَّحْمَٰنِ",
+          "classical_ar": "ذو الرحمة الواسعة",
+          "egyptian_ar": "صاحب الرحمة الواسعة"
+        },
+        {
+          "term": "الرَّحِيمِ",
+          "classical_ar": "ذو الرحمة الواصلة لمن شاء",
+          "egyptian_ar": "اللي رحمته بتوصل لمين يشاء"
+        }
+      ],
+      "context": {
+        "classical_ar": "افتتاح السورة والقرآن بالبسملة على وجه الاستعانة والتبرك.",
+        "egyptian_ar": "دي بداية السورة والقرآن: بنفتح باسم الله طلبًا لعونه وتبرّكًا."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "افتتاح الأعمال باسم الله استعانة وتبركًا",
+        "توحيد الله في الألوهية من خلال اسمه الأخص"
+      ],
+      "benefits_ar": [
+        "تعويد اللسان والقلب على ذكر الله قبل القراءة"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "HF dataset tafsircenter/tafsir-mcp-data reports CC BY 4.0 with attribution. Confirm edition + redistribution for app bundle before Published. Retrieved via spa5k mirror 2026-11-17 for draft only.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:2",
+      "surah_id": 1,
+      "ayah_number": 2,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "الثناء الكامل، وجميع أنواع المحامد من صفات الجلال والكمال هي لله وحده دون من سواه؛ إذ هو رب كل شيء وخالقه ومدبره. والعالمون جمع عالَم، وهم كل ما سوى الله تعالى.",
+        "egyptian_ar": "هنا بنحمد ربنا حمدًا كاملًا.\n\nالحمد معناه إن المدح الكامل لله وحده، لأنه رب العالمين: خالق كل حاجة ومدبّرها.\n\nومن الآية دي بنتعلم إن الشكر والحمد يرجعوا لربنا قبل أي حد."
+      },
+      "vocabulary": [
+        {
+          "term": "الْحَمْدُ",
+          "classical_ar": "الثناء الكامل بأنواع المحامد",
+          "egyptian_ar": "المدح الكامل بكل أنواعه"
+        },
+        {
+          "term": "رَبِّ",
+          "classical_ar": "المالك المربي المدبر",
+          "egyptian_ar": "المالك والمربي والمدبّر"
+        },
+        {
+          "term": "الْعَالَمِينَ",
+          "classical_ar": "كل ما سوى الله",
+          "egyptian_ar": "كل المخلوقات غير الله"
+        }
+      ],
+      "context": {
+        "classical_ar": "إثبات الحمد المطلق لله بربوبيته للخلق.",
+        "egyptian_ar": "الآية بتثبت إن الحمد كله لله لأنه رب العالمين."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "صرف الحمد لله وحده",
+        "الربوبية تشمل الخلق والتدبير"
+      ],
+      "benefits_ar": [
+        "تربية القلب على شكر الله في السراء والضراء"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "work_ar": "المختصر في تفسير القرآن الكريم",
+          "work_en": "Concise Tafsir of the Noble Quran",
+          "url": "https://tafsir.net",
+          "license_note": "CC BY 4.0 claimed on HF tafsircenter/tafsir-mcp-data; confirm before Published. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:3",
+      "surah_id": 1,
+      "ayah_number": 3,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "ثناء على الله تعالى بعد حمده في الآية السابقة بصفتي الرحمة الواسعة والواصلة.",
+        "egyptian_ar": "بعد الحمد، السورة بتذكّرنا إن ربنا الرحمن الرحيم.\n\nيعني رحمته واسعة، وهو رحيم بعباده.\n\nوده بيربط القلب بالرجاء، قبل ما نفكر في الحساب والطلب."
+      },
+      "vocabulary": [],
+      "context": {
+        "classical_ar": "تكرار لبيان سعة رحمة الله بعد إثبات الربوبية.",
+        "egyptian_ar": "بتأكد سعة رحمة الله بعد ما أثبتنا إنه رب العالمين."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "الجمع بين الربوبية والرحمة في معرفة الله"
+      ],
+      "benefits_ar": [
+        "طمأنة العبد برحمة ربه مع تعظيمه"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft use pending license confirmation. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "work_ar": "تفسير القرآن العظيم",
+          "work_en": "Tafsir al-Quran al-Azim",
+          "license_note": "Classical Arabic work generally public domain; no specific edition page cited (do not invent pages).",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:4",
+      "surah_id": 1,
+      "ayah_number": 4,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "تمجيد لله تعالى بأنه المالك لكل ما في يوم القيامة، حيث لا تملك نفس لنفس شيئًا. فـ«يوم الدين»: يوم الجزاء والحساب.",
+        "egyptian_ar": "ربنا هو مالك يوم الدين، يعني يوم الحساب والجزاء.\n\nالآية بتخلّينا نفتكر إن الدنيا مش آخر حاجة، وإن الحكم الكامل يومها لله.\n\nعلشان كده الحمد والعبادة ليهم معنى أعمق."
+      },
+      "vocabulary": [
+        {
+          "term": "مَالِكِ",
+          "classical_ar": "المتصرف المالك",
+          "egyptian_ar": "المالك المتصرف"
+        },
+        {
+          "term": "يَوْمِ الدِّينِ",
+          "classical_ar": "يوم الجزاء والحساب",
+          "egyptian_ar": "يوم الحساب والجزاء"
+        }
+      ],
+      "context": {
+        "classical_ar": "بيان ملك الله ليوم الجزاء.",
+        "egyptian_ar": "الآية بتوضح ملك الله ليوم الحساب."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "الاستعداد ليوم الجزاء",
+        "انفراد الله بالملك يوم القيامة"
+      ],
+      "benefits_ar": [
+        "كسر الاعتماد على الخلق يوم لا ينفع إلا العمل الصالح"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:5",
+      "surah_id": 1,
+      "ayah_number": 5,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "نخصُّك وحدك بأنواع العبادة والطاعة، فلا نشرك معك غيرك، ومنك وحدك نطلب العون في كل شؤوننا، فبِيَدِكَ الخير كله، ولا مُعين سواك.",
+        "egyptian_ar": "دي من أهم آيات السورة عمليًا.\n\nبنقول لربنا: نعبدك وحدك، ونطلب العون منك وحدك.\n\nيعني مفيش عبادة لغير الله، ومفيش اعتماد حقيقي يغني عن ربنا.\n\nوده بيعلّمنا توحيد العمل والطلب."
+      },
+      "vocabulary": [
+        {
+          "term": "نَعْبُدُ",
+          "classical_ar": "نخصك بأنواع العبادة",
+          "egyptian_ar": "بنخصّك بالعبادة"
+        },
+        {
+          "term": "نَسْتَعِينُ",
+          "classical_ar": "نطلب العون منك وحدك",
+          "egyptian_ar": "بنطلب العون منك وحدك"
+        }
+      ],
+      "context": {
+        "classical_ar": "جمع بين توحيد العبادة وتوحيد الاستعانة.",
+        "egyptian_ar": "الآية بتجمع توحيد العبادة مع توحيد طلب العون."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "إفراد الله بالعبادة",
+        "إفراد الله بالاستعانة"
+      ],
+      "benefits_ar": [
+        "علاج الرياء والتعلق بالخلق"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:6",
+      "surah_id": 1,
+      "ayah_number": 6,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "دُلَّنا إلى الصراط المستقيم، واسلك بنا فيه، وثبِّتنا عليه، وزدنا هدى. و(الصراط المستقيم) هو الطريق الواضح الذي لا اعوجاج فيه، وهو الإسلام الذي أرسل الله به محمدًا صلى الله عليه وسلم.",
+        "egyptian_ar": "بعد ما وحدنا العبادة والاستعانة، بنطلب أهم حاجة: الهداية.\n\nاهدنا الصراط المستقيم معناها: يا رب دلّنا وثبّتنا على الطريق الصح.\n\nوده دعاء بنحتاجه كل يوم، مش مرة واحدة في العمر."
+      },
+      "vocabulary": [
+        {
+          "term": "اهْدِنَا",
+          "classical_ar": "دلنا واسلك بنا وثبتنا وزدنا",
+          "egyptian_ar": "ورّينا وادخلنا وثبّتنا وزدنا"
+        },
+        {
+          "term": "الصِّرَاطَ الْمُسْتَقِيمَ",
+          "classical_ar": "طريق الإسلام الواضح",
+          "egyptian_ar": "طريق الإسلام الواضح المستقيم"
+        }
+      ],
+      "context": {
+        "classical_ar": "طلب أعظم الحاجات بعد التوحيد: الهداية للطريق المستقيم.",
+        "egyptian_ar": "بعد التوحيد بنطلب أهم حاجة: الهداية للصراط المستقيم."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "دوام طلب الهداية حتى بعد الإسلام",
+        "تعريف الصراط بالإسلام المنزل على النبي ﷺ"
+      ],
+      "benefits_ar": [
+        "جعل الدعاء بالهداية عادة في الصلاة"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    },
+    {
+      "ayah_id": "1:7",
+      "surah_id": 1,
+      "ayah_number": 7,
+      "available": true,
+      "status": "validation_required",
+      "version": "0.4.0-draft-quality",
+      "body": {
+        "classical_ar": "طريق الذين أنعمت عليهم من عبادك بهدايتهم؛ كالنبيين والصدِّيقين والشهداء والصالحين وحَسُنَ أولئك رفيقًا، غير طريق المغضوب عليهم الذين عرفوا الحق ولم يتبعوه كاليهود، وغير طريق الضالين عن الحق الذين لم يهتدوا إليه لتفريطهم في طلب الحق والاهتداء إليه كالنصارى.",
+        "egyptian_ar": "السورة بتوضّح الصراط المستقيم أكتر: طريق اللي ربنا أنعم عليهم.\n\nوبنسأل ربنا إننا ما نمشيش في طريق المغضوب عليهم ولا الضالين.\n\nالخلاصة: عايزين طريق الهداية الواضح، وعايزين نثبت عليه."
+      },
+      "vocabulary": [
+        {
+          "term": "أَنْعَمْتَ عَلَيْهِمْ",
+          "classical_ar": "الذين هداهم الله",
+          "egyptian_ar": "اللي ربنا هداهم"
+        },
+        {
+          "term": "الْمَغْضُوبِ عَلَيْهِمْ",
+          "classical_ar": "من عرف الحق ولم يتبعه",
+          "egyptian_ar": "اللي عرف الحق وما تبعوش"
+        },
+        {
+          "term": "الضَّالِّينَ",
+          "classical_ar": "من ضل عن الحق بتفريط",
+          "egyptian_ar": "اللي تاه عن الحق بتقصير"
+        }
+      ],
+      "context": {
+        "classical_ar": "تفصيل الصراط المستقيم وبيان ما يضاده.",
+        "egyptian_ar": "تفصيل معنى الصراط المستقيم وإيه اللي عكسه."
+      },
+      "asbab_al_nuzul": {
+        "classical_ar": "",
+        "egyptian_ar": ""
+      },
+      "lessons_ar": [
+        "طلب طريق المنعم عليهم",
+        "الحذر من ترك الحق بعد معرفته ومن الضلال عن طلبه"
+      ],
+      "benefits_ar": [
+        "مراقبة النفس بين العلم والعمل"
+      ],
+      "editorial_notes": [
+        "Quality rewrite 2026-11-18: Egyptian storytelling; Quran-anchored; no invented dialogue.",
+        "Awaiting qualified human scholarly review before scholarly certification."
+      ],
+      "sources": [
+        {
+          "source_id": "mukhtasar_ar",
+          "name_ar": "المختصر في التفسير",
+          "name_en": "Al-Mukhtasar fi al-Tafsir",
+          "author_ar": "مركز تفسير للدراسات القرآنية",
+          "author_en": "Tafsir Center for Quranic Studies",
+          "url": "https://tafsir.net",
+          "license_note": "Draft pending confirmation. Access 2026-11-17.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        },
+        {
+          "source_id": "ibn_kathir_ar_pd",
+          "name_ar": "تفسير القرآن العظيم",
+          "name_en": "Tafsir Ibn Kathir",
+          "author_ar": "ابن كثير",
+          "author_en": "Ibn Kathir",
+          "license_note": "Cited thematically; no fabricated page numbers.",
+          "content_version": "0.1.0-draft",
+          "reviewer_status": "validation_required"
+        }
+      ]
+    }
+  ]
+}

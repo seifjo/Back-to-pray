@@ -1,0 +1,827 @@
+{
+  "ok": true,
+  "overview_scan": [
+    {
+      "surah_id": 1,
+      "file": "001_al_fatihah_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 2,
+      "file": "002_al_baqarah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 3,
+      "file": "003_ali_imran_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 4,
+      "file": "004_an_nisa_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 5,
+      "file": "005_al_maidah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 6,
+      "file": "006_al_anam_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 7,
+      "file": "007_al_araf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 8,
+      "file": "008_al_anfal_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 9,
+      "file": "009_at_tawbah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 10,
+      "file": "010_yunus_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 11,
+      "file": "011_hud_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 12,
+      "file": "012_yusuf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 13,
+      "file": "013_ar_rad_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 14,
+      "file": "014_ibrahim_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 15,
+      "file": "015_al_hijr_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 16,
+      "file": "016_an_nahl_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 17,
+      "file": "017_al_isra_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 18,
+      "file": "018_al_kahf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 19,
+      "file": "019_maryam_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 20,
+      "file": "020_ta_ha_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 21,
+      "file": "021_al_anbiya_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 22,
+      "file": "022_al_hajj_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 23,
+      "file": "023_al_muminun_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 24,
+      "file": "024_an_nur_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 25,
+      "file": "025_al_furqan_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 26,
+      "file": "026_ash_shuara_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 27,
+      "file": "027_an_naml_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 28,
+      "file": "028_al_qasas_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 29,
+      "file": "029_al_ankabut_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 30,
+      "file": "030_ar_rum_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 31,
+      "file": "031_luqman_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 32,
+      "file": "032_as_sajdah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 33,
+      "file": "033_al_ahzab_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 34,
+      "file": "034_saba_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 35,
+      "file": "035_fatir_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 36,
+      "file": "036_ya_sin_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 37,
+      "file": "037_as_saffat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 38,
+      "file": "038_sad_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 39,
+      "file": "039_az_zumar_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 40,
+      "file": "040_ghafir_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 41,
+      "file": "041_fussilat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 42,
+      "file": "042_ash_shura_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 43,
+      "file": "043_az_zukhruf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 44,
+      "file": "044_ad_dukhan_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 45,
+      "file": "045_al_jathiyah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 46,
+      "file": "046_al_ahqaf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 47,
+      "file": "047_muhammad_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 48,
+      "file": "048_al_fath_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 49,
+      "file": "049_al_hujurat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 50,
+      "file": "050_qaf_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 51,
+      "file": "051_adh_dhariyat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 52,
+      "file": "052_at_tur_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 53,
+      "file": "053_an_najm_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 54,
+      "file": "054_al_qamar_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 55,
+      "file": "055_ar_rahman_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 56,
+      "file": "056_al_waqiah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 57,
+      "file": "057_al_hadid_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 58,
+      "file": "058_al_mujadila_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 59,
+      "file": "059_al_hashr_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 60,
+      "file": "060_al_mumtahanah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 61,
+      "file": "061_as_saff_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 62,
+      "file": "062_al_jumuah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 63,
+      "file": "063_al_munafiqun_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 64,
+      "file": "064_at_taghabun_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 65,
+      "file": "065_at_talaq_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 66,
+      "file": "066_at_tahrim_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 67,
+      "file": "067_al_mulk_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 68,
+      "file": "068_al_qalam_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 69,
+      "file": "069_al_haqqah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 70,
+      "file": "070_al_maarij_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 71,
+      "file": "071_nuh_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 72,
+      "file": "072_al_jinn_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 73,
+      "file": "073_al_muzzammil_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 74,
+      "file": "074_al_muddaththir_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 75,
+      "file": "075_al_qiyamah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 76,
+      "file": "076_al_insan_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 77,
+      "file": "077_al_mursalat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 78,
+      "file": "078_an_naba_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 79,
+      "file": "079_an_naziat_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 80,
+      "file": "080_abasa_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 81,
+      "file": "081_at_takwir_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 82,
+      "file": "082_al_infitar_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 83,
+      "file": "083_al_mutaffifin_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 84,
+      "file": "084_al_inshiqaq_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 85,
+      "file": "085_al_buruj_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 86,
+      "file": "086_at_tariq_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 87,
+      "file": "087_al_ala_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 88,
+      "file": "088_al_ghashiyah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 89,
+      "file": "089_al_fajr_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 90,
+      "file": "090_al_balad_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 91,
+      "file": "091_ash_shams_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 92,
+      "file": "092_al_layl_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 93,
+      "file": "093_ad_duha_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 94,
+      "file": "094_ash_sharh_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 95,
+      "file": "095_at_tin_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 96,
+      "file": "096_al_alaq_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 97,
+      "file": "097_al_qadr_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 98,
+      "file": "098_al_bayyinah_overview_draft.json",
+      "version": "0.3.0-draft",
+      "needs_rewrite": true
+    },
+    {
+      "surah_id": 99,
+      "file": "099_az_zalzalah_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 100,
+      "file": "100_al_adiyat_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 101,
+      "file": "101_al_qariah_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 102,
+      "file": "102_at_takathur_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 103,
+      "file": "103_al_asr_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 104,
+      "file": "104_al_humazah_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 105,
+      "file": "105_al_fil_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 106,
+      "file": "106_quraysh_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 107,
+      "file": "107_al_maun_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 108,
+      "file": "108_al_kawthar_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 109,
+      "file": "109_al_kafirun_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 110,
+      "file": "110_an_nasr_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 111,
+      "file": "111_al_masad_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 112,
+      "file": "112_al_ikhlas_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 113,
+      "file": "113_al_falaq_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    },
+    {
+      "surah_id": 114,
+      "file": "114_an_nas_overview_draft.json",
+      "version": "0.4.0-draft-quality",
+      "needs_rewrite": false
+    }
+  ],
+  "overview_needs_rewrite_count": 97,
+  "target_surah_ids": [
+    2,
+    12,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24,
+    25,
+    28,
+    32,
+    33,
+    36,
+    48,
+    49,
+    55,
+    56,
+    57,
+    67
+  ],
+  "skipped": [],
+  "rewritten_surahs": [
+    {
+      "surah_id": 2,
+      "slug": "al_baqarah",
+      "sections": 6
+    },
+    {
+      "surah_id": 12,
+      "slug": "yusuf",
+      "sections": 5
+    },
+    {
+      "surah_id": 14,
+      "slug": "ibrahim",
+      "sections": 3
+    },
+    {
+      "surah_id": 16,
+      "slug": "an_nahl",
+      "sections": 5
+    },
+    {
+      "surah_id": 17,
+      "slug": "al_isra",
+      "sections": 5
+    },
+    {
+      "surah_id": 18,
+      "slug": "al_kahf",
+      "sections": 5
+    },
+    {
+      "surah_id": 19,
+      "slug": "maryam",
+      "sections": 4
+    },
+    {
+      "surah_id": 20,
+      "slug": "ta_ha",
+      "sections": 5
+    },
+    {
+      "surah_id": 24,
+      "slug": "an_nur",
+      "sections": 4
+    },
+    {
+      "surah_id": 25,
+      "slug": "al_furqan",
+      "sections": 4
+    },
+    {
+      "surah_id": 28,
+      "slug": "al_qasas",
+      "sections": 4
+    },
+    {
+      "surah_id": 32,
+      "slug": "as_sajdah",
+      "sections": 3
+    },
+    {
+      "surah_id": 33,
+      "slug": "al_ahzab",
+      "sections": 4
+    },
+    {
+      "surah_id": 36,
+      "slug": "ya_sin",
+      "sections": 4
+    },
+    {
+      "surah_id": 48,
+      "slug": "al_fath",
+      "sections": 3
+    },
+    {
+      "surah_id": 49,
+      "slug": "al_hujurat",
+      "sections": 2
+    },
+    {
+      "surah_id": 55,
+      "slug": "ar_rahman",
+      "sections": 3
+    },
+    {
+      "surah_id": 56,
+      "slug": "al_waqiah",
+      "sections": 4
+    },
+    {
+      "surah_id": 57,
+      "slug": "al_hadid",
+      "sections": 3
+    },
+    {
+      "surah_id": 67,
+      "slug": "al_mulk",
+      "sections": 3
+    }
+  ],
+  "status": "validation_required",
+  "scholarly_approval": "none",
+  "count": 20,
+  "validation_ok": true,
+  "validation_stdout": "{\n  \"ok\": true,\n  \"errors\": [],\n  \"stats\": {\n    \"expected_ayahs\": 6236,\n    \"expected_surahs\": 114,\n    \"expected_prophets\": 25,\n    \"uthmani_surahs\": 114,\n    \"uthmani_ayahs\": 6236,\n    \"surah_overview_drafts\": 114,\n    \"surah_section_drafts\": 336,\n    \"ayah_drafts\": 6236\n  }\n}",
+  "promote_ok": true,
+  "surah_sections": 336,
+  "surah_overviews": 114,
+  "phase7_surah_sections_updated": 336,
+  "flutter_passed": true,
+  "flutter_exit_code": 0,
+  "flutter_tests": "phase7_qa_integrity_test.dart + surah_explanations_test.dart (10 passed)"
+}

@@ -10,7 +10,11 @@ import 'dua_preferences_store.dart';
 import 'hadith_explanation_service.dart';
 import 'hadith_preferences_store.dart';
 import 'hadith_service.dart';
+import 'knowledge/knowledge_progress_store.dart';
 import 'saved_library_meta_store.dart';
+import '../../data/prophets_catalog.dart';
+import '../../data/seerah_catalog.dart';
+import '../../models/knowledge/knowledge.dart';
 
 /// Aggregates saved IDs from existing module stores without copying full records.
 class SavedLibraryRepository {
@@ -23,6 +27,7 @@ class SavedLibraryRepository {
     DuaPreferencesStore? duaStore,
     AsmaPreferencesStore? asmaStore,
     SavedLibraryMetaStore? metaStore,
+    KnowledgeProgressStore? knowledgeProgress,
     DateTime Function()? clock,
   })  : _hadithStore = hadithStore ?? HadithPreferencesStore(),
         _explanationService = explanationService ?? HadithExplanationService(),
@@ -30,6 +35,7 @@ class SavedLibraryRepository {
         _duaStore = duaStore ?? DuaPreferencesStore(),
         _asmaStore = asmaStore ?? AsmaPreferencesStore(),
         _metaStore = metaStore ?? SavedLibraryMetaStore(),
+        _knowledgeProgress = knowledgeProgress ?? KnowledgeProgressStore(),
         _clock = clock ?? DateTime.now;
 
   final HadithPreferencesStore _hadithStore;
@@ -38,6 +44,7 @@ class SavedLibraryRepository {
   final DuaPreferencesStore _duaStore;
   final AsmaPreferencesStore _asmaStore;
   final SavedLibraryMetaStore _metaStore;
+  final KnowledgeProgressStore _knowledgeProgress;
   final DateTime Function() _clock;
 
   bool _hadithReady = false;
@@ -87,6 +94,8 @@ class SavedLibraryRepository {
 
     final quran = await _loadQuranBookmark(meta, now);
     if (quran != null) items.add(quran);
+
+    items.addAll(await _loadKnowledgeBookmarks(meta, now));
 
     final liveKeys = items.map((i) => i.libraryKey).toSet();
     meta.removeWhere((key, _) => !liveKeys.contains(key));
@@ -166,11 +175,239 @@ class SavedLibraryRepository {
         await prefs.remove('last_surah_number');
         await prefs.remove('last_ayah_number');
         await prefs.remove('last_surah_name');
+      case SavedContentType.ayahTafsir:
+        await _removeKnowledgeBookmark(
+          KnowledgeProgressKeys.tafsirBookmarks,
+          item.sourceId,
+        );
+      case SavedContentType.wordExplanation:
+        await _removeKnowledgeBookmark(
+          KnowledgeProgressKeys.wordBookmarks,
+          item.sourceId,
+        );
+      case SavedContentType.surahSection:
+        await _removeKnowledgeBookmark(
+          KnowledgeProgressKeys.surahSectionBookmarks,
+          item.sourceId,
+        );
+      case SavedContentType.prophetChapter:
+        await _removeKnowledgeBookmark(
+          KnowledgeProgressKeys.prophetChapterBookmarks,
+          item.sourceId,
+        );
+      case SavedContentType.seerahChapter:
+        await _removeKnowledgeBookmark(
+          KnowledgeProgressKeys.seerahChapterBookmarks,
+          item.sourceId,
+        );
     }
 
     final meta = await _metaStore.load();
     meta.remove(item.libraryKey);
     await _metaStore.save(meta);
+  }
+
+  Future<void> _removeKnowledgeBookmark(String prefsKey, String id) async {
+    final set = await _knowledgeProgress.loadBookmarks(prefsKey);
+    set.remove(id);
+    await _knowledgeProgress.saveBookmarks(prefsKey, set);
+  }
+
+  Future<List<SavedLibraryItem>> _loadKnowledgeBookmarks(
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) async {
+    final items = <SavedLibraryItem>[];
+
+    final tafsirIds =
+        await _knowledgeProgress.loadBookmarks(KnowledgeProgressKeys.tafsirBookmarks);
+    for (final id in tafsirIds) {
+      items.add(_ayahTafsirItem(id, meta, now));
+    }
+
+    final wordIds =
+        await _knowledgeProgress.loadBookmarks(KnowledgeProgressKeys.wordBookmarks);
+    for (final id in wordIds) {
+      items.add(_wordItem(id, meta, now));
+    }
+
+    final sectionIds = await _knowledgeProgress
+        .loadBookmarks(KnowledgeProgressKeys.surahSectionBookmarks);
+    for (final id in sectionIds) {
+      items.add(_surahSectionItem(id, meta, now));
+    }
+
+    final prophetIds = await _knowledgeProgress
+        .loadBookmarks(KnowledgeProgressKeys.prophetChapterBookmarks);
+    for (final id in prophetIds) {
+      items.add(_prophetChapterItem(id, meta, now));
+    }
+
+    final seerahIds = await _knowledgeProgress
+        .loadBookmarks(KnowledgeProgressKeys.seerahChapterBookmarks);
+    for (final id in seerahIds) {
+      items.add(_seerahChapterItem(id, meta, now));
+    }
+
+    return items;
+  }
+
+  SavedLibraryItem _ayahTafsirItem(
+    String id,
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) {
+    final key = SavedLibraryItem.keyFor(SavedContentType.ayahTafsir, id);
+    final stamp = meta[key]?.savedAt ?? now;
+    final parsed = KnowledgeIds.parseAyahId(id);
+    String titleEn = 'Ayah tafsir';
+    String titleAr = 'تفسير آية';
+    var available = parsed != null;
+    if (parsed != null) {
+      for (final s in QuranData.surahs) {
+        if (s.number == parsed.surahId) {
+          titleEn = '${s.englishName} · ${parsed.ayahNumber}';
+          titleAr = '${s.name} · ${parsed.ayahNumber}';
+          break;
+        }
+      }
+    }
+    return SavedLibraryItem(
+      type: SavedContentType.ayahTafsir,
+      sourceId: id,
+      libraryKey: key,
+      titleEn: titleEn,
+      titleAr: titleAr,
+      subtitleEn: 'Bookmarked ayah explanation',
+      subtitleAr: 'تفسير آية محفوظ',
+      available: available,
+      savedAt: stamp,
+      lastViewedAt: meta[key]?.lastViewedAt,
+      routeArgs: {
+        if (parsed != null) 'surahId': '${parsed.surahId}',
+        if (parsed != null) 'ayahNumber': '${parsed.ayahNumber}',
+      },
+    );
+  }
+
+  SavedLibraryItem _wordItem(
+    String id,
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) {
+    final key = SavedLibraryItem.keyFor(SavedContentType.wordExplanation, id);
+    final stamp = meta[key]?.savedAt ?? now;
+    final parsed = KnowledgeIds.parseWordId(id);
+    return SavedLibraryItem(
+      type: SavedContentType.wordExplanation,
+      sourceId: id,
+      libraryKey: key,
+      titleEn: parsed == null
+          ? 'Word explanation'
+          : 'Word ${parsed.surahId}:${parsed.ayahNumber}:${parsed.wordIndex}',
+      titleAr: parsed == null
+          ? 'شرح كلمة'
+          : 'كلمة ${parsed.surahId}:${parsed.ayahNumber}:${parsed.wordIndex}',
+      subtitleEn: 'Bookmarked word explanation',
+      subtitleAr: 'شرح كلمة محفوظ',
+      available: parsed != null,
+      savedAt: stamp,
+      lastViewedAt: meta[key]?.lastViewedAt,
+      routeArgs: {
+        if (parsed != null) 'surahId': '${parsed.surahId}',
+        if (parsed != null) 'ayahNumber': '${parsed.ayahNumber}',
+        if (parsed != null) 'wordIndex': '${parsed.wordIndex}',
+      },
+    );
+  }
+
+  SavedLibraryItem _surahSectionItem(
+    String id,
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) {
+    final key = SavedLibraryItem.keyFor(SavedContentType.surahSection, id);
+    final stamp = meta[key]?.savedAt ?? now;
+    final surahId = int.tryParse(id.split(':').first) ?? 0;
+    String titleEn = 'Surah section';
+    String titleAr = 'قسم سورة';
+    for (final s in QuranData.surahs) {
+      if (s.number == surahId) {
+        titleEn = '${s.englishName} · section';
+        titleAr = '${s.name} · قسم';
+        break;
+      }
+    }
+    return SavedLibraryItem(
+      type: SavedContentType.surahSection,
+      sourceId: id,
+      libraryKey: key,
+      titleEn: titleEn,
+      titleAr: titleAr,
+      subtitleEn: 'Bookmarked surah explanation section',
+      subtitleAr: 'قسم شرح سورة محفوظ',
+      available: surahId >= 1 && surahId <= 114,
+      savedAt: stamp,
+      lastViewedAt: meta[key]?.lastViewedAt,
+      routeArgs: {
+        'surahId': '$surahId',
+        'sectionId': id,
+      },
+    );
+  }
+
+  SavedLibraryItem _prophetChapterItem(
+    String id,
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) {
+    final key = SavedLibraryItem.keyFor(SavedContentType.prophetChapter, id);
+    final stamp = meta[key]?.savedAt ?? now;
+    final prophetId = id.contains(':ch:') ? id.split(':ch:').first : id;
+    final entry = ProphetsCatalog.byId(prophetId);
+    return SavedLibraryItem(
+      type: SavedContentType.prophetChapter,
+      sourceId: id,
+      libraryKey: key,
+      titleEn: entry?.nameEn ?? prophetId,
+      titleAr: entry?.nameAr ?? prophetId,
+      subtitleEn: 'Bookmarked prophet chapter',
+      subtitleAr: 'فصل نبي محفوظ',
+      available: entry != null,
+      savedAt: stamp,
+      lastViewedAt: meta[key]?.lastViewedAt,
+      routeArgs: {
+        'prophetId': prophetId,
+        'chapterId': id,
+      },
+    );
+  }
+
+  SavedLibraryItem _seerahChapterItem(
+    String id,
+    Map<String, SavedLibraryMeta> meta,
+    DateTime now,
+  ) {
+    final key = SavedLibraryItem.keyFor(SavedContentType.seerahChapter, id);
+    final stamp = meta[key]?.savedAt ?? now;
+    final periodId = id.contains(':ch:') ? id.split(':ch:').first : id;
+    final entry = SeerahCatalog.byId(periodId);
+    return SavedLibraryItem(
+      type: SavedContentType.seerahChapter,
+      sourceId: id,
+      libraryKey: key,
+      titleEn: entry?.titleEn ?? periodId,
+      titleAr: entry?.titleAr ?? periodId,
+      subtitleEn: 'Bookmarked Seerah chapter',
+      subtitleAr: 'فصل سيرة محفوظ',
+      available: entry != null,
+      savedAt: stamp,
+      lastViewedAt: meta[key]?.lastViewedAt,
+      routeArgs: {
+        'periodId': periodId,
+        'chapterId': id,
+      },
+    );
   }
 
   SavedLibraryItem _hadithItem(
